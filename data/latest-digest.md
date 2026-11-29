@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-11-29T01:14:42Z
+> Feed updated: 2026-11-29T13:23:19Z
 
 ## Overview
 
-- Total signals: **177**
+- Total signals: **174**
 - Projects represented: **3**
 - Confirmed source-origin items: **120**
-- Unconfirmed items: **57**
+- Unconfirmed items: **54**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 5
-- News: 164
+- Airdrop: 4
+- News: 162
 - Partnership: 7
 - Points: 1
 

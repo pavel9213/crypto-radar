@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:14:42Z",
+  "updated_at": "2026-11-29T13:23:19Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -483,21 +483,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-dfeb1c2ed71dff720107",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Chainlink Quarterly Review: Q2, 2026 - Chainlink",
-      "status": "Unconfirmed",
-      "date": "2026-07-24",
-      "publishedAt": "2026-07-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OXhzTXRmY1pJeU11eXVMamJseU5PQlBHRWFBWkg4RWE2TXh1MWxpTzBEU3Ntd2FLSVdIMGFtQTVMMkNNc0tYbmlRVE9lUms4NTd1VlBVV2F0aHBF?oc=5",
-      "sourceName": "Chainlink",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Chainlink); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-1d7eff35e7bcbdf33d5a",
       "projectId": "base",
       "project": "Base",
@@ -558,6 +543,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-8968de729675d33954c5",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Nado (Spot) Statistics: Markets, Trading Volume & Trust Score - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2026-06-17",
+      "publishedAt": "2026-06-17T09:19:35Z",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUlVyaXlmakROLTNyNGgySnBFLWJsVFhEd0dMN1B0Z2g4R3gwSXVTdEhtRElFLWJQMGdSQ1h2R1VWZS1iM3ZRVDJkQUFscTRzdWdLQjE2N00zVF9R?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1643a7dc2e4dec2e1edc",
       "projectId": "ink",
       "project": "Ink",
@@ -616,21 +616,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-7a1562b5423dec0d3f22",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "How to Farm the Base Airdrop in 2026: A Step-by-Step Guide - Bitget",
-      "status": "Unconfirmed",
-      "date": "2026-05-12",
-      "publishedAt": "2026-05-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITUlYekpPcTBuM1ROQWtvVC1IQ242UVJpbFJuTllLOUFHaTM2ano4Nm5BdnZLNWlpS0E5RWlRRUtRaEZjejE1U29zRmVLVW9lbjB4UV9IR3BkMlZPVWc?oc=5",
-      "sourceName": "Bitget",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-7a05f46b5ac7d5f23db3",
@@ -1353,21 +1338,6 @@
       "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-768446623cd29fa41881",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Animoca Brands partners with Soneium by Sony Block Solutions Labs to develop Moca Network’s identity layer and launch San FranTokyo’s anime initiatives on Soneium - Animoca Brands",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT1JsM0NEMHJZclExOVZrWXJRakM1N25QcTVXUVk0YURKd3BDbE1CT1ZFaGJURk9JTWxjM0RvcURZVVNoQmVwRFA2VktTeVBfZFhqUVF2X09ZZlJkalNuMVdjUGFlQmtscVNwU0dQTVBKNllLa1U2Q3VvMWFKeDNJMDE2YUllWXp5a3I4cGxnQnZkTGM1MkFSZ3pkLVpMNEplY015eWVYeEFfdmdRZzdCZXAxYk5VR2pZSFRzQU1oWlE5anFsRTBoR1NGNmF0RVpfODVHU3VCOXB2Tk9QbnBzeGNHMFZsYmoybTdYT2dROG13VzhfMHRMV3VWbkVVa0puY0N0eVJjWkM3b3pwcFNHVWlITi1WUUVwM0p4T0FCT2t0dXhWTTdlS3VJNA?oc=5",
-      "sourceName": "Animoca Brands",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Animoca Brands); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-6d010a0601f3534b276b",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1636,21 +1606,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-bbd17af9d001c1b73c4a",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Squidswap Statistics: Markets, Trading Volume & Trust Score - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2025-01-10",
-      "publishedAt": "2025-01-10T10:45:37Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUHloemVqcENFVW5IWXhLQnMtRzJoM0RmNTRhTVE1ci0zbEtxLS1wSHZ5aWNMV2dUSHFFV0oyVVhNV2Z0YTVkR0EzcDRSeFlsS0k0WHM1OXZYTXhW?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-4484ac7184089d77cc14",
