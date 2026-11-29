@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:52:57Z",
+  "updated_at": "2026-11-29T01:14:42Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -136,21 +136,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-f19e1502b987ed8fa96c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches global onchain entertainment incubation programme - grafa.com",
-      "status": "Unconfirmed",
-      "date": "2026-10-29",
-      "publishedAt": "2026-10-29T06:53:22Z",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVktUbWgyUU9uc1NRVFZlYXZPWXlUajVXdHlocDhiM2VTZ2VSZEVMODhhMUpUZ1U2WDlzWHZzMGhHaGloZkRsRnc5bFVTblg1eXFTY2QzeGJFRkVqdjVVaUk0TnR1QUtjbUM1bDdhdWhyZFpMS1pMRnpXcmQ3V0tmVWRDVmNwVFA5OEZOaVFpcGtqcWxKcVJDejEtMDM?oc=5",
-      "sourceName": "grafa.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (grafa.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-066d138e2926f4ab5f22",
@@ -301,6 +286,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (TradingView); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-70192480a4d067ac58d1",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-32ce3c8c0d0b449020b9",
@@ -558,21 +558,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-8968de729675d33954c5",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Nado (Spot) Statistics: Markets, Trading Volume & Trust Score - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2026-06-17",
-      "publishedAt": "2026-06-17T09:19:35Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zUlVyaXlmakROLTNyNGgySnBFLWJsVFhEd0dMN1B0Z2g4R3gwSXVTdEhtRElFLWJQMGdSQ1h2R1VWZS1iM3ZRVDJkQUFscTRzdWdLQjE2N00zVF9R?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-1643a7dc2e4dec2e1edc",
       "projectId": "ink",
       "project": "Ink",
@@ -781,21 +766,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-510f8d0e7bf234ef6ca6",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony doubles down on Soneium after first year of mainnet activity - TradingView",
-      "status": "Unconfirmed",
-      "date": "2026-01-29",
-      "publishedAt": "2026-01-29T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXJmMEx5UGgzanc0d1J2VnNxUUx1MnJ2bzN3dXNabDQ1cUdGVVIwcGY3bHFPZG5feENNVUV2M1A2Z054UGVDLVZUbnUteTkxVk53RXItT2JyemZpRXJGM3lydEtQemM4bTdZM0pLcEtxUkxtbGN4djdhaF90a09qUnVkWC0xbF9GeVRMaVNFbHJuVVF6M1FkREVqSVRhVzBEalh1TkhaTzB2cmtrXzNmTHJOZnRkTkJWT2MxdVVGSFQtdHM0TGFObg?oc=5",
-      "sourceName": "TradingView",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (TradingView); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b7b1f679e527e13623d4",
@@ -1171,6 +1141,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-c02c8cc68cdfc49d8033",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Surge in Activity on Kraken’s Ink Network Ahead of Token Airdrop - ForkLog",
+      "status": "Unconfirmed",
+      "date": "2025-06-23",
+      "publishedAt": "2025-06-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS28xbTQzcjZFdEdOYWJtLVZoWHFMdGdWeFk2UDJXbUtrTW5KVU8yR2pVTkhhYTNKREFPcndaTThPN083c21rSkhZcnR5WTlzTTd3SEdDcE0yeGQ4cFdQb2JBcTlaSjYzOU45S1R1QkNVbFE1RnRoRGw5RkN6RlpVYlRzOFNYczVMNjIyS05SV1A?oc=5",
+      "sourceName": "ForkLog",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5d95e9d077c2f9d633a3",
@@ -1593,21 +1578,6 @@
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-9fd3570c775aa3d6befd",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Launches Ethereum Network Soneium: Will It Bring Blockchain to PlayStation? - Binance",
-      "status": "Unconfirmed",
-      "date": "2025-01-18",
-      "publishedAt": "2025-01-18T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYQUx5OFJIeURtTVRDOC1BWklweGc4NUVERzVrRk1vZm56aE1zRWpsdG5GSnJxeU9GMl9FU05kTnZYN3M4U29XdHBLNUtUeHdwOF82am9EdVBKOHBCNUhob0NDVQ?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-5ec80fc80ea0029c4ca3",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1666,6 +1636,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-bbd17af9d001c1b73c4a",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Squidswap Statistics: Markets, Trading Volume & Trust Score - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2025-01-10",
+      "publishedAt": "2025-01-10T10:45:37Z",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUHloemVqcENFVW5IWXhLQnMtRzJoM0RmNTRhTVE1ci0zbEtxLS1wSHZ5aWNMV2dUSHFFV0oyVVhNV2Z0YTVkR0EzcDRSeFlsS0k0WHM1OXZYTXhW?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-4484ac7184089d77cc14",
@@ -1981,21 +1966,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-7a0572e0bda8c1cc9587",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Enters the Blockchain World with Soneium - PhoneWorld",
-      "status": "Unconfirmed",
-      "date": "2024-08-23",
-      "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV8zcFZmNmgycGpscnBJM3BBSEJGUnJwcTNhS0ExVHBDMlFzUG5IVEhhdFBDbzI2OExJTmVsU1I4YTEySnhjcGx4bkJSZXpLUjFKcTZDSXpaREMyQUowREhYekp2MlBhbVN1WlBUUWszNExLUmFEQWlqZnFndmxadzBR?oc=5",
-      "sourceName": "PhoneWorld",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PhoneWorld); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-480374903b4966a9d608",
