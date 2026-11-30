@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:40:15Z",
+  "updated_at": "2026-11-30T08:20:42Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -136,21 +136,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-f19e1502b987ed8fa96c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches global onchain entertainment incubation programme - grafa.com",
-      "status": "Unconfirmed",
-      "date": "2026-10-29",
-      "publishedAt": "2026-10-29T06:53:22Z",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVktUbWgyUU9uc1NRVFZlYXZPWXlUajVXdHlocDhiM2VTZ2VSZEVMODhhMUpUZ1U2WDlzWHZzMGhHaGloZkRsRnc5bFVTblg1eXFTY2QzeGJFRkVqdjVVaUk0TnR1QUtjbUM1bDdhdWhyZFpMS1pMRnpXcmQ3V0tmVWRDVmNwVFA5OEZOaVFpcGtqcWxKcVJDejEtMDM?oc=5",
-      "sourceName": "grafa.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (grafa.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-066d138e2926f4ab5f22",
@@ -348,21 +333,6 @@
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-1c4c331ce783c50211ac",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase switches BLUECHIP-USD trading pair to limit-only mode - Crypto Briefing",
-      "status": "Unconfirmed",
-      "date": "2026-09-16",
-      "publishedAt": "2026-09-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmaEE3bnR6cWtnV1AzaU5LLWFTcHFaTmpWLU8yMGRCQWQ0QWZhY203NW9makZjemNOQXNnTmJlWVZZbGVudTk2bWxSZVVueTVrdTBVZ2EwclF4Zk5pMjVpQnZUNnF1R0xyX1NMRW1vZXB6UDQ?oc=5",
-      "sourceName": "Crypto Briefing",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto Briefing); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-ea6f9ae6a4c707930066",
       "projectId": "base",
       "project": "Base",
@@ -376,21 +346,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Crypto Briefing); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-5b763ce14236dd3d7acb",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
-      "status": "Unconfirmed",
-      "date": "2026-09-15",
-      "publishedAt": "2026-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
-      "sourceName": "BigGo Finance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a631e08ef1de8cf8a103",
@@ -1623,6 +1578,21 @@
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-bbd17af9d001c1b73c4a",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Squidswap Statistics: Markets, Trading Volume & Trust Score - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2025-01-10",
+      "publishedAt": "2025-01-10T10:45:37Z",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUHloemVqcENFVW5IWXhLQnMtRzJoM0RmNTRhTVE1ci0zbEtxLS1wSHZ5aWNMV2dUSHFFV0oyVVhNV2Z0YTVkR0EzcDRSeFlsS0k0WHM1OXZYTXhW?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-4484ac7184089d77cc14",
       "projectId": "base",
       "project": "Base",
@@ -1728,6 +1698,21 @@
       "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-18c917770878fe4c4a68",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Just In: Kraken To Launch Its Own Blockchain in 2025 - CoinGape",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2R0Q4UTh5OE5PTkVzV0RybGJiVGo2ZUFxX0JTZEtIeklNaDJaOEhDYlhBQ1YwTTFVeTluS0N3TVJIZ09kRG51QXAxUHo3SGJrZE5xYlcxN2tLRGNSWHhSSHo2T3U1SzZDSldBN3ZrQzRNUm9jY21FSWt5NWpTZw?oc=5",
+      "sourceName": "CoinGape",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-8380ab48038c1dab4668",
       "projectId": "ink",
       "project": "Ink",
@@ -1816,21 +1801,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-c78e13327fc2fe0b6044",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium blockchain partners with Transak for fiat on-ramp services - CoinJournal",
-      "status": "Unconfirmed",
-      "date": "2024-08-29",
-      "publishedAt": "2024-08-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0lIcVRTY0ZpbDExQ0ZhM1Bwdkl5NDlGS3JmZzNxWHljTmFXWTZOOXE2cGNHb3htT0NheGVBYmt6ZlBpOFlWcU9WZkJiX2FNVVlkM3hFaklmdFllbVM0OEVGTzdFRE5ZeHFNSTd5cjJJUlZ6WWpNMS0yRGRVMk8xLVVMZjhtb3Q3NnZ0YUdRSUxvTGxzb1YtbTFDd3Vzd0cxNEhLZA?oc=5",
-      "sourceName": "CoinJournal",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinJournal); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-54f5fd0df2791336947a",
@@ -2011,6 +1981,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-1e948c74e3478fd235a2",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
+      "status": "Unconfirmed",
+      "date": "2024-07-24",
+      "publishedAt": "2024-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
+      "sourceName": "PYMNTS.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
