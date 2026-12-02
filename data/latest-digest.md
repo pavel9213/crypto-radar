@@ -1,25 +1,27 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-01T22:38:21Z
+> Feed updated: 2026-12-02T21:33:29Z
 
 ## Overview
 
-- Total signals: **175**
+- Total signals: **172**
 - Projects represented: **3**
 - Confirmed source-origin items: **121**
-- Unconfirmed items: **54**
+- Unconfirmed items: **51**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 4
-- News: 165
+- Airdrop: 3
+- News: 163
 - Partnership: 6
 
 ## Latest signals
 
 - **[Confirmed] Base · News · 2026-12-01** — How Bankr helps builders launch and fund projects on Base
   Source: <https://www.base.org/customers/bankr>
+- **[Unconfirmed] Ink · News · 2026-11-30** — ICAT Coin: what is Ink Cat? Crypto token analysis and Overview (Rank: #8752) - Holder.io
+  Source: <https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03cW54dXRGZTBEMG9mOVJybFhzdUZxSkFBOFJCSHpwOHBsS3UxTTlEaHJ0ajQ3ejlwWlhBZk5wNUc2V0U?oc=5>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
   Source: <https://www.base.org/blog/secured-in-layers>
 - **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
@@ -56,8 +58,6 @@
   Source: <https://www.base.org/customers/ethos>
 - **[Confirmed] Base · News · 2026-09-30** — Introducing Base Cobalt
   Source: <https://www.base.org/blog/cobalt>
-- **[Unconfirmed] Soneium · News · 2026-09-29** — BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView
-  Source: <https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
