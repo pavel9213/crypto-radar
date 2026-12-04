@@ -1,23 +1,25 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-04T13:52:44Z
+> Feed updated: 2026-12-04T23:14:45Z
 
 ## Overview
 
 - Total signals: **174**
 - Projects represented: **3**
-- Confirmed source-origin items: **121**
-- Unconfirmed items: **53**
+- Confirmed source-origin items: **122**
+- Unconfirmed items: **52**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 163
-- Partnership: 7
+- News: 164
+- Partnership: 6
 
 ## Latest signals
 
+- **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027
+  Source: <https://www.base.org/blog/post-quantum-roadmap>
 - **[Unconfirmed] Ink · News · 2026-12-03** — Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News
   Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5>
 - **[Unconfirmed] Ink · News · 2026-12-03** — Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News
@@ -38,6 +40,8 @@
   Source: <https://www.base.org/customers/spiko>
 - **[Confirmed] Base · News · 2026-11-03** — Meet the Base Batches 004 cohort
   Source: <https://www.base.org/blog/base-batches-004-cohort>
+- **[Unconfirmed] Soneium · News · 2026-10-29** — Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx
+  Source: <https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5>
 - **[Confirmed] Base · News · 2026-10-29** — How Shopify brought stablecoin payments to checkout on Base
   Source: <https://www.base.org/customers/shopify>
 - **[Unconfirmed] Soneium · News · 2026-10-28** — Sony launches Soneium incubation program for creators - Crypto News
@@ -54,10 +58,6 @@
   Source: <https://www.base.org/customers/tuyo>
 - **[Confirmed] Base · News · 2026-10-07** — How Ethos makes reputation portable on Base
   Source: <https://www.base.org/customers/ethos>
-- **[Confirmed] Base · News · 2026-09-30** — Introducing Base Cobalt
-  Source: <https://www.base.org/blog/cobalt>
-- **[Unconfirmed] Soneium · News · 2026-09-29** — BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView
-  Source: <https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.

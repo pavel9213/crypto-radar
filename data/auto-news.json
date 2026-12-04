@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04T13:52:44Z",
+  "updated_at": "2026-12-04T23:14:45Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-62c83869196d6f07bc5f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "How Base Is Moving to Post-Quantum Security in 2027",
+      "status": "Confirmed",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "https://www.base.org/blog/post-quantum-roadmap",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
     {
       "id": "auto-10b0c795be6acf76b1cb",
       "projectId": "ink",
@@ -151,6 +166,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f093718bd4e0aa1584e3",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx",
+      "status": "Unconfirmed",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5",
+      "sourceName": "OneBullEx",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-066d138e2926f4ab5f22",
@@ -1233,21 +1263,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-9fb83723c0a9713c1e88",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-04-30",
-      "publishedAt": "2025-04-30T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-f9707eff4e0da6322218",
       "projectId": "base",
       "project": "Base",
@@ -1426,21 +1441,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5cd0cb34bf7604d59c89",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
-      "sourceName": "Digital Music News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-eb2e6dafae692c32686b",
