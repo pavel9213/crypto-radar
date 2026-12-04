@@ -1,27 +1,29 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-02T21:33:29Z
+> Feed updated: 2026-12-04T01:04:33Z
 
 ## Overview
 
-- Total signals: **172**
+- Total signals: **171**
 - Projects represented: **3**
 - Confirmed source-origin items: **121**
-- Unconfirmed items: **51**
+- Unconfirmed items: **50**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 3
-- News: 163
+- News: 162
 - Partnership: 6
 
 ## Latest signals
 
+- **[Unconfirmed] Ink · News · 2026-12-03** — Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News
+  Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5>
+- **[Unconfirmed] Ink · News · 2026-12-03** — Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News
+  Source: <https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5>
 - **[Confirmed] Base · News · 2026-12-01** — How Bankr helps builders launch and fund projects on Base
   Source: <https://www.base.org/customers/bankr>
-- **[Unconfirmed] Ink · News · 2026-11-30** — ICAT Coin: what is Ink Cat? Crypto token analysis and Overview (Rank: #8752) - Holder.io
-  Source: <https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03cW54dXRGZTBEMG9mOVJybFhzdUZxSkFBOFJCSHpwOHBsS3UxTTlEaHJ0ajQ3ejlwWlhBZk5wNUc2V0U?oc=5>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
   Source: <https://www.base.org/blog/secured-in-layers>
 - **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
@@ -30,16 +32,12 @@
   Source: <https://www.base.org/customers/wintermute>
 - **[Confirmed] Base · News · 2026-11-12** — How Exa lets AI agents buy search on demand
   Source: <https://www.base.org/customers/exa>
-- **[Unconfirmed] Base · News · 2026-11-06** — Base Launches Upgrade to Make Transactions Faster and More Reliable - Indianweb2.com
-  Source: <https://news.google.com/rss/articles/CBMieEFVX3lxTE43TGx6RzZNdlVlUWw3QmpMSWloeDRrWE8zdU1HWDNYa09heHBzOG9iNlNnZHp0TDU5cFRzYkt4OXJWNUlnQ1FWTXpuV3ZvS3BVWWd5S1BhM09YLTk0dmY1aEFVanVUUUo1NFFka1NWNUNWaEFiT1BNcQ?oc=5>
 - **[Confirmed] Base · News · 2026-11-05** — Introducing Base Denim
   Source: <https://www.base.org/blog/denim>
 - **[Confirmed] Base · News · 2026-11-04** — How Spiko makes yield universal on Base
   Source: <https://www.base.org/customers/spiko>
 - **[Confirmed] Base · News · 2026-11-03** — Meet the Base Batches 004 cohort
   Source: <https://www.base.org/blog/base-batches-004-cohort>
-- **[Unconfirmed] Soneium · News · 2026-10-29** — Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx
-  Source: <https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5>
 - **[Confirmed] Base · News · 2026-10-29** — How Shopify brought stablecoin payments to checkout on Base
   Source: <https://www.base.org/customers/shopify>
 - **[Unconfirmed] Soneium · News · 2026-10-28** — Sony launches Soneium incubation program for creators - Crypto News
@@ -58,6 +56,8 @@
   Source: <https://www.base.org/customers/ethos>
 - **[Confirmed] Base · News · 2026-09-30** — Introducing Base Cobalt
   Source: <https://www.base.org/blog/cobalt>
+- **[Unconfirmed] Soneium · News · 2026-09-29** — BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView
+  Source: <https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.

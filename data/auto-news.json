@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-02T21:33:29Z",
+  "updated_at": "2026-12-04T01:04:33Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-10b0c795be6acf76b1cb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News",
+      "status": "Unconfirmed",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:42:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5",
+      "sourceName": "Blockchain News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchain News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5eabd5a517b1d5071388",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News",
+      "status": "Unconfirmed",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:12:00Z",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5",
+      "sourceName": "Blockchain News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchain News); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-a29ee76e28d7867e9317",
       "projectId": "base",
@@ -16,21 +46,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-8b0160ef81ef49953191",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "ICAT Coin: what is Ink Cat? Crypto token analysis and Overview (Rank: #8752) - Holder.io",
-      "status": "Unconfirmed",
-      "date": "2026-11-30",
-      "publishedAt": "2026-11-30T16:51:08Z",
-      "source": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03cW54dXRGZTBEMG9mOVJybFhzdUZxSkFBOFJCSHpwOHBsS3UxTTlEaHJ0ajQ3ejlwWlhBZk5wNUc2V0U?oc=5",
-      "sourceName": "Holder.io",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Holder.io); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-7ee22e69b4fe0f4bd946",
@@ -93,21 +108,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-b010b548473dbf199fd4",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Base Launches Upgrade to Make Transactions Faster and More Reliable - Indianweb2.com",
-      "status": "Unconfirmed",
-      "date": "2026-11-06",
-      "publishedAt": "2026-11-06T07:54:00Z",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43TGx6RzZNdlVlUWw3QmpMSWloeDRrWE8zdU1HWDNYa09heHBzOG9iNlNnZHp0TDU5cFRzYkt4OXJWNUlnQ1FWTXpuV3ZvS3BVWWd5S1BhM09YLTk0dmY1aEFVanVUUUo1NFFka1NWNUNWaEFiT1BNcQ?oc=5",
-      "sourceName": "Indianweb2.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Indianweb2.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-62c6e624d30cbf39616e",
       "projectId": "base",
       "project": "Base",
@@ -151,21 +151,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-f093718bd4e0aa1584e3",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx",
-      "status": "Unconfirmed",
-      "date": "2026-10-29",
-      "publishedAt": "2026-10-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5",
-      "sourceName": "OneBullEx",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-066d138e2926f4ab5f22",
@@ -526,6 +511,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-29cfc5e301a9bc29ac75",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Agentic AI & ‘crypto’: Chocolate & peanut butter, or nuts & gum? - CoinGeek",
+      "status": "Unconfirmed",
+      "date": "2026-06-16",
+      "publishedAt": "2026-06-16T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVuY3NyZ2x5N1pYdXpWNVVoY0VUZUpXdjl2NTI0Qkx5Q0QzU2x4NFlFMmFzNXZUbkJ5VVY0NGJ4NUFSZ01RRGdOaW1TYnphYzJTanB5NjUzU2hfdE9aTUprVzh6RHBUb2lVTWI5cEVwYXdLUGtxeWlHUDJta1lPQw?oc=5",
+      "sourceName": "CoinGeek",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1643a7dc2e4dec2e1edc",
@@ -1563,21 +1563,6 @@
       "notes": "Secondary source (CoinMarketCap); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-4902f363ca339c070c26",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches its Soneium blockchain - Ledger Insights",
-      "status": "Unconfirmed",
-      "date": "2025-01-14",
-      "publishedAt": "2025-01-14T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bkJIdlIxN0RncXlXUEoyaE0xenlZcG5zelRRR2REMXhZRVFrY2ZYcC1uS3VLenVfclcwanBIQU0tYWVmSWdxMXg3US05SFk5ZUFBalJoaElKMGlZUVd3VUhwb09yOFJpdGVyQWFVaFZzbC1TYUdR?oc=5",
-      "sourceName": "Ledger Insights",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-bbd17af9d001c1b73c4a",
       "projectId": "ink",
       "project": "Ink",
@@ -1846,6 +1831,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (The Hollywood Reporter); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-dc0f4e0b48cc65f7e380",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
+      "status": "Unconfirmed",
+      "date": "2024-08-27",
+      "publishedAt": "2024-08-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
+      "sourceName": "BitPinas",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-377f22c41d52940e8ed0",
@@ -2386,21 +2386,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-8be209dd045f3b046a9e",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "opBNB: Funding, Investors, Team and Key Events - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2023-06-22",
-      "publishedAt": "2023-06-22T19:21:38Z",
-      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAweWR4TVh0ZFNPaG9JMU83bHNXbzJfRGFvcGppTHBDMGQwNkx4UU5TdFlHQS12Q2xPcGRUSDYtNHQ4Rm9qdnNMbg?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6f21c907452bfc93fd87",
