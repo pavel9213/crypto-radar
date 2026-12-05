@@ -1,6 +1,6 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-04T23:14:45Z
+> Feed updated: 2026-12-05T07:44:34Z
 
 ## Overview
 
@@ -13,8 +13,8 @@
 ## Categories
 
 - Airdrop: 4
-- News: 164
-- Partnership: 6
+- News: 163
+- Partnership: 7
 
 ## Latest signals
 

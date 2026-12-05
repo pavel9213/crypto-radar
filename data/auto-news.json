@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:14:45Z",
+  "updated_at": "2026-12-05T07:44:34Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -1263,6 +1263,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-9fb83723c0a9713c1e88",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-04-30",
+      "publishedAt": "2025-04-30T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-f9707eff4e0da6322218",
       "projectId": "base",
       "project": "Base",
@@ -1531,21 +1546,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-9fd3570c775aa3d6befd",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Launches Ethereum Network Soneium: Will It Bring Blockchain to PlayStation? - Binance",
-      "status": "Unconfirmed",
-      "date": "2025-01-18",
-      "publishedAt": "2025-01-18T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYQUx5OFJIeURtTVRDOC1BWklweGc4NUVERzVrRk1vZm56aE1zRWpsdG5GSnJxeU9GMl9FU05kTnZYN3M4U29XdHBLNUtUeHdwOF82am9EdVBKOHBCNUhob0NDVQ?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5ec80fc80ea0029c4ca3",
