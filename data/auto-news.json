@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:44:34Z",
+  "updated_at": "2026-12-05T17:13:18Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -213,6 +213,21 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-31ef3ce2e4dfd0a34096",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
+      "status": "Unconfirmed",
+      "date": "2026-10-27",
+      "publishedAt": "2026-10-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
+      "sourceName": "BeInCrypto",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-06128ce3a8b777ded6a1",
       "projectId": "soneium",
       "project": "Soneium",
@@ -226,21 +241,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-76d4dfb5f0c2147b620c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance",
-      "status": "Unconfirmed",
-      "date": "2026-10-26",
-      "publishedAt": "2026-10-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5",
-      "sourceName": "Yahoo Finance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -663,21 +663,6 @@
       "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-7a05f46b5ac7d5f23db3",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Farming the INK airdrop in the Kraken ecosystem: a complete guide - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-04-23",
-      "publishedAt": "2026-04-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04c2FJUHk3YmhscHQyWkQ1aXFVVWM0RXZQX2FsNjNHNDBVLVZ3RVBhcTBUMDMyVWhDNkxLamVnRU83UWVWM1hWS19MY2ZNUQ?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-0c8cd77c34f80a6cd3a8",
       "projectId": "base",
       "project": "Base",
@@ -1038,6 +1023,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-197d4dc709e1ed968b45",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony's Soneium rolls out scoring system to track and incentivize user activity on its blockchain - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-08-28",
+      "publishedAt": "2025-08-28T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVZKNUJUYmdYOTFrT3A0RXppWTVsN1lYbUFhNHFncmtTZHhnRjc0MFprUFJuMkswVEZpMkNuQTVRc0dYOWo0RFJ6VUlJVnZKa1g0Vm5HZGNHa3BtZWFKMjRnVTgxNWVWeHJqcUxKanFBSjlYVWdlRTdPSm1qaEtJbXlmR3B5MmR4Z19zS0RYR0RSWlh0Tm1jM1Rn?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-6564b50c26ccd0ef872c",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1366,36 +1366,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-2768355c21c82f199df3",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Soneium Blockchain Integrates Mini-Apps Into LINE, Targeting 200 Million Users in Web3 Push - blockhead.co",
-      "status": "Unconfirmed",
-      "date": "2025-03-12",
-      "publishedAt": "2025-03-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjRaR2M3YkkzRnlONmt4SGgzNWZ5Vm1HWWFTTXFCdTA1U0xVOWxpYU1JWDVablV0WnQ0N0JVVWtQUlR2R1d2aTUya0RXNnBYbXlQdXRVLUFnVjJ5ZXZ0SThtYURVa3IxLUlRY1FteGpBaE00bmRIdlgyRV9oZlZTTlc4OW9GSDBZaFVLWkZDMndnbUxUR3lTX3JjXzllOTYxTjVCdmdtMUpPYkhQSExseWpMVFhaTkhSak1vLUlyNTY5Vl9WR1lFUWdVelUzMm9S?oc=5",
-      "sourceName": "blockhead.co",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (blockhead.co); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-b1246c47f6adf44a690f",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Japanese Tech Giants Sony and LINE Join Forces in Blockchain Deal - CoinDesk",
-      "status": "Unconfirmed",
-      "date": "2025-03-12",
-      "publishedAt": "2025-03-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRiWmlsS20wd3FoRWV2WWtFZ0t1UXFQMzNVNHkyNGhfLUc0MFkySmE4dUhzS293TFFZTGQwQVd3ZGRTSHZzcERrdGRGZ0xoR01CSm9zR3JyUkR1UUR0UXpYNjNRTXl4R0hWN3p3UWdjaEJtRDJsMXBqQVplTkFjaTl2aVpzZ0V6TG1hWnExYVJING94RUQ1ODRGZW9yYk81ZjMyT2NvNHRpdw?oc=5",
-      "sourceName": "CoinDesk",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinDesk); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0c61ee2749098f218fef",
