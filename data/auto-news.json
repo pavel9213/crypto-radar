@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:13:18Z",
+  "updated_at": "2026-12-06T01:41:07Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -37,15 +37,15 @@
       "projectId": "ink",
       "project": "Ink",
       "category": "News",
-      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News",
+      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - blockchain.news",
       "status": "Unconfirmed",
       "date": "2026-12-03",
       "publishedAt": "2026-12-03T17:12:00Z",
       "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5",
-      "sourceName": "Blockchain News",
+      "sourceName": "blockchain.news",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (Blockchain News); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (blockchain.news); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a29ee76e28d7867e9317",
@@ -121,6 +121,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-b010b548473dbf199fd4",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Base Launches Upgrade to Make Transactions Faster and More Reliable - Indianweb2.com",
+      "status": "Unconfirmed",
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-06T07:54:00Z",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43TGx6RzZNdlVlUWw3QmpMSWloeDRrWE8zdU1HWDNYa09heHBzOG9iNlNnZHp0TDU5cFRzYkt4OXJWNUlnQ1FWTXpuV3ZvS3BVWWd5S1BhM09YLTk0dmY1aEFVanVUUUo1NFFka1NWNUNWaEFiT1BNcQ?oc=5",
+      "sourceName": "Indianweb2.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Indianweb2.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-62c6e624d30cbf39616e",
@@ -213,21 +228,6 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-31ef3ce2e4dfd0a34096",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
-      "status": "Unconfirmed",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
-      "sourceName": "BeInCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-06128ce3a8b777ded6a1",
       "projectId": "soneium",
       "project": "Soneium",
@@ -241,6 +241,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-76d4dfb5f0c2147b620c",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5",
+      "sourceName": "Yahoo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -376,21 +391,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-a631e08ef1de8cf8a103",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Introduces Yield-Earning Vaults for Tokenized Nvidia (NVDA) Shares and ETFs - Blockonomi",
-      "status": "Unconfirmed",
-      "date": "2026-09-15",
-      "publishedAt": "2026-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0pIcGNYdVlzRlppMF9HdjM3UVYyUDRpR3pNR2JGRmNqUUxsLUc3LXZNM3RMVkZ3SUpzc3g3dW8wYkFzazVTTUh6a3lRcXNDTUdWSlZPM2RXZE1pTml6U0dqMjlqY21teTZtaklOR2pFaWctelFtX25TTFVjZjFCVXZxVEI1RWd4NEYwYWtWc2NsOFpQRk5jUk51UU94bkp3QkJBNm1CSQ?oc=5",
-      "sourceName": "Blockonomi",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -1038,21 +1038,6 @@
       "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-6564b50c26ccd0ef872c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium Blockchain Launches Reward Program for Users - The Crypto Times",
-      "status": "Unconfirmed",
-      "date": "2025-08-28",
-      "publishedAt": "2025-08-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0ZIaWpPSkt3VGVVZWhrdnJTcFB3M29Cd2lVQndMQ3c0YzBrUzczQWlTaW1sSHEwTzlEb0tieE1QODNibUhHNnJ2bzlraHY4QUR1ZlBvRWZVWm54ZmRGc0xJYWlvVXgtSFNWSDJlMDJTdzhfaU5IZzgxVWRQWElpeW1ma2xpZW9od1BOS1phbFZBYVRlYXFocUpwR3J1dw?oc=5",
-      "sourceName": "The Crypto Times",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Crypto Times); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-03f8ed3fadc39fc501dd",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1186,6 +1171,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f6d26ced4012041e1ece",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken's Ethereum Layer-2 Ink Network Is Launching a Token - Decrypt",
+      "status": "Unconfirmed",
+      "date": "2025-06-17",
+      "publishedAt": "2025-06-17T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sczRMeTBqbmhFZjU3QUNUX0JWYnNsak5lQldZcHRlZ01xV0VHUEtLcVFUX1dJSzBJWkVBZTNUeWZQaUVwRURyc0g5dTZWWkxubjVLM3lCWGRsVFYxZ0VxalBpWlNFR0RKN3dmQm1fWW5id0RlcTNWNA?oc=5",
+      "sourceName": "Decrypt",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f8a7518394738cc27b13",
@@ -1563,6 +1563,21 @@
       "notes": "Secondary source (CoinMarketCap); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-8a449df9ec059c7d9006",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Soneium blockchain launches as Sony dives deeper into NFT and crypto space - CryptoSlate",
+      "status": "Unconfirmed",
+      "date": "2025-01-14",
+      "publishedAt": "2025-01-14T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTlwSDFUbzhZekhFWHFqLTRfdGlJLUM1cmNCVkR3eGFGQ1JFZWFPTXBWSWpsVFBQRlRJVXBZYl9hSlJUMXY1bmNXYUNaN3RDNlRidV8tLUdfY1E3YVFXZUdmeGtvWWhCcnBvY2ZENFltOUdPVDV3VTE3aVlhaEd0NVBIaGhaWlcwUlUxMlloalYwZF8wbUpreEgwT0xJcklh?oc=5",
+      "sourceName": "CryptoSlate",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-377e8419709937608e31",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1696,6 +1711,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-18c917770878fe4c4a68",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Just In: Kraken To Launch Its Own Blockchain in 2025 - CoinGape",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2R0Q4UTh5OE5PTkVzV0RybGJiVGo2ZUFxX0JTZEtIeklNaDJaOEhDYlhBQ1YwTTFVeTluS0N3TVJIZ09kRG51QXAxUHo3SGJrZE5xYlcxN2tLRGNSWHhSSHo2T3U1SzZDSldBN3ZrQzRNUm9jY21FSWt5NWpTZw?oc=5",
+      "sourceName": "CoinGape",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8380ab48038c1dab4668",
@@ -1936,21 +1966,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-1e948c74e3478fd235a2",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
-      "status": "Unconfirmed",
-      "date": "2024-07-24",
-      "publishedAt": "2024-07-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
-      "sourceName": "PYMNTS.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
@@ -2386,21 +2401,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-8be209dd045f3b046a9e",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "opBNB: Funding, Investors, Team and Key Events - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2023-06-22",
-      "publishedAt": "2023-06-22T19:21:38Z",
-      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAweWR4TVh0ZFNPaG9JMU83bHNXbzJfRGFvcGppTHBDMGQwNkx4UU5TdFlHQS12Q2xPcGRUSDYtNHQ4Rm9qdnNMbg?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6f21c907452bfc93fd87",
