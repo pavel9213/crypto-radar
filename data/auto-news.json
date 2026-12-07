@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:47:00Z",
+  "updated_at": "2026-12-07T08:09:20Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -676,21 +676,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-7a05f46b5ac7d5f23db3",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Farming the INK airdrop in the Kraken ecosystem: a complete guide - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-04-23",
-      "publishedAt": "2026-04-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04c2FJUHk3YmhscHQyWkQ1aXFVVWM0RXZQX2FsNjNHNDBVLVZ3RVBhcTBUMDMyVWhDNkxLamVnRU83UWVWM1hWS19MY2ZNUQ?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0c8cd77c34f80a6cd3a8",
@@ -1878,21 +1863,6 @@
       "notes": "Secondary source (CoinJournal); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-4d68b235d1ff0fcd070d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony bets on Web3 with Soneium blockchain and incubation programme - Developer Tech News",
-      "status": "Unconfirmed",
-      "date": "2024-08-28",
-      "publishedAt": "2024-08-28T11:31:54Z",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVJRWE9yNktIZVczWEZBZHg4RXNYckJ4ckFLdnlCbzVSNHlXb2tib1A5M3Q2S3U1LUJTcFpINnBfNFJOT1hBYUt3eGNpcmJUcURkXzBsVzJGZzRYaTFBUjlwWmdIcjNfWkVqaFU3c2RkMTdQWjYwRVJubVpJdWlPeC1TYzh2VmJPbE5oaGtEUVJpcE51Q0liWDNuSQ?oc=5",
-      "sourceName": "Developer Tech News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Developer Tech News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-54f5fd0df2791336947a",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1966,6 +1936,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-173aeb82fe738ffa035b",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Announces Development of “Soneium” Blockchain - DIGIT.FYI",
+      "status": "Unconfirmed",
+      "date": "2024-08-23",
+      "publishedAt": "2024-08-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EQ0l6SG1vSVVzYUNvZExlVVpONkxnZS0tX2FSNGhscFQyNVZfZDl2TGlHQ1k3VUc3M3FKcEpidlN2bnZrZ19FTXUybUlMcE5KRm5vYkhZc0Z4RTQyVFVBd20zNWxudnFzNHQxc1JxWUVOd2Q4Nmt1VFZJSQ?oc=5",
+      "sourceName": "DIGIT.FYI",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (DIGIT.FYI); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-c961480f7bfd040c650c",
