@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-07T08:09:20Z",
+  "updated_at": "2026-12-07T21:53:01Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-b6e0dd2337a8d8c99268",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Payward Secures OCC Conditional Approval for National Trust Bank Charter - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T20:15:00Z",
+      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGNfck43QzZsNGJnM1JUYm9rZ3h0bVc4SGFYR3VvOVlxNFJpZENnNUE3VElub3VpREU4R0pxZEhEd2F6MEo0V29qZWxMSlp1VmpJMGNVM2llSWhBa1ZZY3VFbjV6TWJVWVg3VWthbkFsem56N2Y4cjVLS1ZkUnlsTmVmNnRtLVNkV2ZDWkpXYXpVLXlrczA3a2JEQXNKWm5XeEhwYzZJeXRCTVI4R2ZxVS1B?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-dbc13e26e40b9ac8f7b1",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "How Venice is building private AI on Base",
+      "status": "Confirmed",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "https://www.base.org/customers/venice",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
     {
       "id": "auto-31ef3ce2e4dfd0a34096",
       "projectId": "soneium",
@@ -27,6 +57,21 @@
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T00:00:00Z",
       "source": "https://www.base.org/blog/post-quantum-roadmap",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-701a5422441ff677346f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "This Week on Base: Tokenized stocks, B20, and milestones",
+      "status": "Confirmed",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "https://www.base.org/blog/weekly-update-2026-12-04",
       "sourceName": "www.base.org",
       "sourceType": "official",
       "automatic": true,
@@ -136,21 +181,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-b010b548473dbf199fd4",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Base Launches Upgrade to Make Transactions Faster and More Reliable - Indianweb2.com",
-      "status": "Unconfirmed",
-      "date": "2026-11-06",
-      "publishedAt": "2026-11-06T07:54:00Z",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43TGx6RzZNdlVlUWw3QmpMSWloeDRrWE8zdU1HWDNYa09heHBzOG9iNlNnZHp0TDU5cFRzYkt4OXJWNUlnQ1FWTXpuV3ZvS3BVWWd5S1BhM09YLTk0dmY1aEFVanVUUUo1NFFka1NWNUNWaEFiT1BNcQ?oc=5",
-      "sourceName": "Indianweb2.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Indianweb2.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-62c6e624d30cbf39616e",
@@ -678,6 +708,21 @@
       "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-7a05f46b5ac7d5f23db3",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Farming the INK airdrop in the Kraken ecosystem: a complete guide - Incrypted",
+      "status": "Unconfirmed",
+      "date": "2026-04-23",
+      "publishedAt": "2026-04-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04c2FJUHk3YmhscHQyWkQ1aXFVVWM0RXZQX2FsNjNHNDBVLVZ3RVBhcTBUMDMyVWhDNkxLamVnRU83UWVWM1hWS19MY2ZNUQ?oc=5",
+      "sourceName": "Incrypted",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-0c8cd77c34f80a6cd3a8",
       "projectId": "base",
       "project": "Base",
@@ -1203,6 +1248,21 @@
       "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-f8a7518394738cc27b13",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "JPMorgan Chase Says Deposit Token Offers ‘Superior Alternative’ to Stablecoins - PYMNTS.com",
+      "status": "Unconfirmed",
+      "date": "2025-06-17",
+      "publishedAt": "2025-06-17T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTR5QlZ4YUxBaTFnS2l0bU1Fbk9oUDJDUnNDR19IV20tZHctcFplUGh0U3hmcXI0ZnZpS1p0bWJiTFNQVkNicy1jZmotX1FHWTd5eDl6QzFZQ1dtbTBqeHlPSkFIbTE5cjVMZWRzVkQyU3FmUkhlVUJyb0g2aU45dHMzdU5CeHF1cEZrQXN0ai02bHoya1pIa3VLY3daRTZBUk83QTZsaUYxRG90bi1SemJFVUtVc2c?oc=5",
+      "sourceName": "PYMNTS.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-a54c08e23c6f0d52698c",
       "projectId": "base",
       "project": "Base",
@@ -1366,6 +1426,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-b1246c47f6adf44a690f",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Japanese Tech Giants Sony and LINE Join Forces in Blockchain Deal - CoinDesk",
+      "status": "Unconfirmed",
+      "date": "2025-03-12",
+      "publishedAt": "2025-03-12T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRiWmlsS20wd3FoRWV2WWtFZ0t1UXFQMzNVNHkyNGhfLUc0MFkySmE4dUhzS293TFFZTGQwQVd3ZGRTSHZzcERrdGRGZ0xoR01CSm9zR3JyUkR1UUR0UXpYNjNRTXl4R0hWN3p3UWdjaEJtRDJsMXBqQVplTkFjaTl2aVpzZ0V6TG1hWnExYVJING94RUQ1ODRGZW9yYk81ZjMyT2NvNHRpdw?oc=5",
+      "sourceName": "CoinDesk",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinDesk); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0c61ee2749098f218fef",
@@ -1623,6 +1698,21 @@
       "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-96751fb7bc49946b93c7",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony launches Soneium mainnet to power fan-driven web3 experiences - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2025-01-13",
+      "publishedAt": "2025-01-13T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XYU9UajFQc245bDl0X3cyZElnczdOZHhGb2x5dHV1Y3hMSzZ6cXlZMFZ5U29zMGxGOGhZSkNYT1NYamhUQlFpall0Uk9CM1JxVl9UandYUW1VUXR6a2xfdVdR?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-bbd17af9d001c1b73c4a",
       "projectId": "ink",
       "project": "Ink",
@@ -1863,6 +1953,21 @@
       "notes": "Secondary source (CoinJournal); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-4d68b235d1ff0fcd070d",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony bets on Web3 with Soneium blockchain and incubation programme - Developer Tech News",
+      "status": "Unconfirmed",
+      "date": "2024-08-28",
+      "publishedAt": "2024-08-28T11:31:54Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVJRWE9yNktIZVczWEZBZHg4RXNYckJ4ckFLdnlCbzVSNHlXb2tib1A5M3Q2S3U1LUJTcFpINnBfNFJOT1hBYUt3eGNpcmJUcURkXzBsVzJGZzRYaTFBUjlwWmdIcjNfWkVqaFU3c2RkMTdQWjYwRVJubVpJdWlPeC1TYzh2VmJPbE5oaGtEUVJpcE51Q0liWDNuSQ?oc=5",
+      "sourceName": "Developer Tech News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Developer Tech News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-54f5fd0df2791336947a",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1876,21 +1981,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-1ef7fd0578009a599805",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Why is Sony Launching Its Own Blockchain Platform? - Technology Magazine",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0ZHdGUxSTRTcEN2Z29NdnhyQ0FDZFlwc0w4SEs4RWxVVmMzUzRMc05NMGRtWmU5RkdyUHBhVnB3c1Y3NnlpUkliT0lEMlJxY0lVeGZ4bnRKejg0QjBsaTdYV3RvbDRtNHhqVmZpSkZiQTNOVVpjVGplZE5SdzMxZktTNFlmUzBRcEs2Y3owWHJwR28?oc=5",
-      "sourceName": "Technology Magazine",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Technology Magazine); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-c22b4d2b2f83e5979015",
@@ -1966,6 +2056,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-0a1cb2afae10a8f2eecf",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Ethereum price prediction as Sony launches Soneium L2 - Finbold",
+      "status": "Unconfirmed",
+      "date": "2024-08-23",
+      "publishedAt": "2024-08-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kRE0xVEtRUk10a2pwZTRxcU12SDRhMVdUckdVeElWZDVMamJwT3J6Q3VHY29ESkl1THlYQUM2dHBldmFnbk5qNWRSaGw4NldmdFAxZW1ocXlUNGQ0TTQ5VnFmTHp0VER0Nk0ySnR1VHJ5Sjhta0FzMFBJR29STGs?oc=5",
+      "sourceName": "Finbold",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-480374903b4966a9d608",

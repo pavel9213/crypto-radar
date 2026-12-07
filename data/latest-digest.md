@@ -1,27 +1,33 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-07T08:09:20Z
+> Feed updated: 2026-12-07T21:53:01Z
 
 ## Overview
 
-- Total signals: **176**
+- Total signals: **183**
 - Projects represented: **3**
-- Confirmed source-origin items: **122**
-- Unconfirmed items: **54**
+- Confirmed source-origin items: **124**
+- Unconfirmed items: **59**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 3
-- News: 166
+- Airdrop: 4
+- News: 172
 - Partnership: 7
 
 ## Latest signals
 
+- **[Unconfirmed] Ink · News · 2026-12-07** — Payward Secures OCC Conditional Approval for National Trust Bank Charter - FF News
+  Source: <https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGNfck43QzZsNGJnM1JUYm9rZ3h0bVc4SGFYR3VvOVlxNFJpZENnNUE3VElub3VpREU4R0pxZEhEd2F6MEo0V29qZWxMSlp1VmpJMGNVM2llSWhBa1ZZY3VFbjV6TWJVWVg3VWthbkFsem56N2Y4cjVLS1ZkUnlsTmVmNnRtLVNkV2ZDWkpXYXpVLXlrczA3a2JEQXNKWm5XeEhwYzZJeXRCTVI4R2ZxVS1B?oc=5>
+- **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
+  Source: <https://www.base.org/customers/venice>
 - **[Unconfirmed] Soneium · News · 2026-12-04** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
 - **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027
   Source: <https://www.base.org/blog/post-quantum-roadmap>
+- **[Confirmed] Base · News · 2026-12-04** — This Week on Base: Tokenized stocks, B20, and milestones
+  Source: <https://www.base.org/blog/weekly-update-2026-12-04>
 - **[Unconfirmed] Ink · News · 2026-12-03** — Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News
   Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5>
 - **[Unconfirmed] Ink · News · 2026-12-03** — Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - blockchain.news
@@ -36,8 +42,6 @@
   Source: <https://www.base.org/customers/wintermute>
 - **[Confirmed] Base · News · 2026-11-12** — How Exa lets AI agents buy search on demand
   Source: <https://www.base.org/customers/exa>
-- **[Unconfirmed] Base · News · 2026-11-06** — Base Launches Upgrade to Make Transactions Faster and More Reliable - Indianweb2.com
-  Source: <https://news.google.com/rss/articles/CBMieEFVX3lxTE43TGx6RzZNdlVlUWw3QmpMSWloeDRrWE8zdU1HWDNYa09heHBzOG9iNlNnZHp0TDU5cFRzYkt4OXJWNUlnQ1FWTXpuV3ZvS3BVWWd5S1BhM09YLTk0dmY1aEFVanVUUUo1NFFka1NWNUNWaEFiT1BNcQ?oc=5>
 - **[Confirmed] Base · News · 2026-11-05** — Introducing Base Denim
   Source: <https://www.base.org/blog/denim>
 - **[Confirmed] Base · News · 2026-11-04** — How Spiko makes yield universal on Base
@@ -54,10 +58,6 @@
   Source: <https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5>
 - **[Confirmed] Base · News · 2026-10-22** — How Aave unlocked stock-backed loans on Base
   Source: <https://www.base.org/customers/aave>
-- **[Unconfirmed] Base · News · 2026-10-21** — The Coinbase Bull Case Comes Down to One Very Big Number - 24/7 Wall St.
-  Source: <https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFRZS3hEZGdTd3p0SzdSUTlHVVRJVjRNQk1mdjNrVXZmbU9telJRV3pndGdhM0E2YXpERXVnQklMaW9iNTN3SUJjV0RmZHBiWXRUb3ZTWGlSQzNNMVdfNGg5YlAwdXJpZzZFRlJpT0pEOW9sUlA0bjdIQ2ZQb3IxS0NfeHJsSWVFejVfQ1dOTWhLQkxleUM3TVp5cnJhajZXOUE?oc=5>
-- **[Confirmed] Base · News · 2026-10-15** — How Tuyo brought spending and earning together on Base
-  Source: <https://www.base.org/customers/tuyo>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
