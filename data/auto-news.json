@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-08T10:55:25Z",
+  "updated_at": "2026-12-08T23:32:45Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-f25cbd5809e82cce1019",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Fave launches fan IP licensing platform built on Soneium - Finbold",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5",
+      "sourceName": "Finbold",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-d6d6acfc00b26dd16547",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:39:43Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
       "projectId": "base",
@@ -46,21 +76,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-10b0c795be6acf76b1cb",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News",
-      "status": "Unconfirmed",
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T17:42:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5",
-      "sourceName": "Blockchain News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchain News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5eabd5a517b1d5071388",
@@ -348,6 +363,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-d9b1f5ada42d15185c91",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Soneium Brings K-Pop IP to Blockchain Ecosystem With Dayonedream - Bitcoin News",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGJ1aVp5S0p3WDdBQjJFMWwyOWc4YzFqc1JvV1RoVDF2aGhhSjRTUndSQVZNamtiR05aOWM1TndXTVAwdmd3eWFEVmtfRUNnUGFiZWhqQThXcDF2bDhqYmgtMGFWT0xKMnpQT1JfQzJHamFlQ09Xbi1FbllDcXRFaE5weDVQaDJQSV90N1FmQUZKRzZ0WF80OVY3eS1Kd0FEMTlZ?oc=5",
+      "sourceName": "Bitcoin News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Bitcoin News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-8ccbd79ec4c5f349320b",
       "projectId": "soneium",
       "project": "Soneium",
@@ -558,6 +588,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-e589424eb0d4349a01d2",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Partnership",
+      "title": "Elliptic and Circle Partner to Pioneer AI-Driven Agentic Compliance for Digital Assets - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-07-10",
+      "publishedAt": "2026-07-10T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemx1UjdETGhnYkJTWkF6RHNpRDNldWl3Q1h2ak1yeXZwb1pPTmxJRDloTG9VakxqZ1BtMTFfNF9yUnpCejZMVmpUeGZTN2NnZENVUEJTSmplVkF2X01UUjVWcUk4b0tVNndlSHc0cm5jTjB0OV85WkZ1aGZvNDcyYWdUaE9MLTZ2TENXWmd4R3RSWXFlSmdMaU1sS2NxOVU2dF9lZDJUT1RCX2xqR0Jn?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-c65eb8d8702c90dd7310",
       "projectId": "base",
       "project": "Base",
@@ -663,6 +708,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-7a1562b5423dec0d3f22",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "How to Farm the Base Airdrop in 2026: A Step-by-Step Guide - Bitget",
+      "status": "Unconfirmed",
+      "date": "2026-05-12",
+      "publishedAt": "2026-05-12T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITUlYekpPcTBuM1ROQWtvVC1IQ242UVJpbFJuTllLOUFHaTM2ano4Nm5BdnZLNWlpS0E5RWlRRUtRaEZjejE1U29zRmVLVW9lbjB4UV9IR3BkMlZPVWc?oc=5",
+      "sourceName": "Bitget",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-9e36283414180c9c0ce7",
       "projectId": "ink",
       "project": "Ink",
@@ -706,6 +766,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-5707222400c55108db13",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "The Financial Techniques of Crypto Giant Kraken - Binance",
+      "status": "Unconfirmed",
+      "date": "2026-04-19",
+      "publishedAt": "2026-04-19T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVUp5WmZuTm9VYTNoMXNaY05DTkt2UGZOeWlOdWdkTFdoSVVzUUlndFlfQk1qS2RVVERxSGg0RFNSdk1ZVzlaSFF1YmthZ08zbzVOSEhVYkE3aFhJU1RjWkJfR2w?oc=5",
+      "sourceName": "Binance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ed537061cc7dae94fe29",
@@ -2491,6 +2566,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-8be209dd045f3b046a9e",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "opBNB: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2023-06-22",
+      "publishedAt": "2023-06-22T19:21:38Z",
+      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAweWR4TVh0ZFNPaG9JMU83bHNXbzJfRGFvcGppTHBDMGQwNkx4UU5TdFlHQS12Q2xPcGRUSDYtNHQ4Rm9qdnNMbg?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6f21c907452bfc93fd87",
