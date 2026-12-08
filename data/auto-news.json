@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-07T21:53:01Z",
+  "updated_at": "2026-12-08T10:55:25Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
-    {
-      "id": "auto-b6e0dd2337a8d8c99268",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Payward Secures OCC Conditional Approval for National Trust Bank Charter - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-07T20:15:00Z",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGNfck43QzZsNGJnM1JUYm9rZ3h0bVc4SGFYR3VvOVlxNFJpZENnNUE3VElub3VpREU4R0pxZEhEd2F6MEo0V29qZWxMSlp1VmpJMGNVM2llSWhBa1ZZY3VFbjV6TWJVWVg3VWthbkFsem56N2Y4cjVLS1ZkUnlsTmVmNnRtLVNkV2ZDWkpXYXpVLXlrczA3a2JEQXNKWm5XeEhwYzZJeXRCTVI4R2ZxVS1B?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
       "projectId": "base",
@@ -31,21 +16,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-31ef3ce2e4dfd0a34096",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
-      "status": "Unconfirmed",
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T03:04:00Z",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
-      "sourceName": "BeInCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-62c83869196d6f07bc5f",
@@ -286,6 +256,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-76d4dfb5f0c2147b620c",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5",
+      "sourceName": "Yahoo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -678,21 +663,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-7a1562b5423dec0d3f22",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "How to Farm the Base Airdrop in 2026: A Step-by-Step Guide - Bitget",
-      "status": "Unconfirmed",
-      "date": "2026-05-12",
-      "publishedAt": "2026-05-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITUlYekpPcTBuM1ROQWtvVC1IQ242UVJpbFJuTllLOUFHaTM2ano4Nm5BdnZLNWlpS0E5RWlRRUtRaEZjejE1U29zRmVLVW9lbjB4UV9IR3BkMlZPVWc?oc=5",
-      "sourceName": "Bitget",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-9e36283414180c9c0ce7",
       "projectId": "ink",
       "project": "Ink",
@@ -963,21 +933,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-b5e2d711584f0bde8f89",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "What is PING Crypto? Complete Guide to x402 Protocol's First Token - MEXC",
-      "status": "Unconfirmed",
-      "date": "2025-10-23",
-      "publishedAt": "2025-10-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmxibjhXcWlaM2NlSmJEX25ONl9pSm8wTmEyUGVLRHVEVjM2T0tTTVJoYWZSNmY2VHczR01HTlJJVzVXUTRqek9LTG5uYW9vZ1hPM1hVY2h5SlhDTC15STlrM1hWMXFhQkpyVjhvYkhwZjJWWldVckdtOV9lWlZHYXpIUTNrQjBYNTlVS0Rob1U1dEpwSHhQOExfSkgwLWVnR3VB?oc=5",
-      "sourceName": "MEXC",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (MEXC); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-63deab66b69fea67ad3f",
       "projectId": "base",
       "project": "Base",
@@ -1173,21 +1128,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f51b3ba3cbf5fb0450e9",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken wants to pay users to name its new mascot for the Ink L2 using JokeRace - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-07-04",
-      "publishedAt": "2025-07-04T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLV9YcEVLdlBnLTZ1WTNqamkzdXplb19ob1B2Y05pbVBRZk1VRGVMQWVtclE0UlpQSTkyRUFlZkVacE1Ld3dXLUVpbnRLcjhjWnVJRDRuWlhDNnZJTzN3dHhPNUpFajN2MUFFa3hITk51MGJZbUxOU0k3OGJyYldjNlZsYlpKeGRkQjNvN0V5OFkyRllDVE9Vbzhpcm1kYW9WWVNvTEtlZjd4bTk1ZXp0Y0RqeUxkdEdhQkZRZEQ0Sl9kaVpVVXhmRlB3?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d25fdf1979d03651df8a",
       "projectId": "base",
       "project": "Base",
@@ -1323,19 +1263,19 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-9fb83723c0a9713c1e88",
+      "id": "auto-f2dfe124f1c0b7e6e67b",
       "projectId": "soneium",
       "project": "Soneium",
-      "category": "Partnership",
-      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
+      "category": "News",
+      "title": "Sony’s Soneium blockchain to offer tokenized Treasuries, private credit via Plume link - Ledger Insights",
       "status": "Unconfirmed",
       "date": "2025-04-30",
       "publishedAt": "2025-04-30T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
-      "sourceName": "The Block",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFZmbmplNDhjSEg0Ml9LQkN1RF9vOTc4ZU1VSGNWbnVWVllkMlFVN3lfS0prLWEwTm50dDUwREVsQXFsQXBpdGtsUjZ6bHB6d2RkZkg3OVAwSnhBNVlaNlBHbGtJWU5FVEZoVEsza1M1elFEUGMxdW5WMm00OW45b2NhLTc3Wks1eVl4X01MNGxZMGxqVTN3MEF6M1lGTTZLblNmaVN2U1BpUU1wNV9vcGFuSTJrN1E?oc=5",
+      "sourceName": "Ledger Insights",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f9707eff4e0da6322218",
@@ -1683,21 +1623,6 @@
       "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-377e8419709937608e31",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s public blockchain platform Soneium launches on mainnet - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-01-13",
-      "publishedAt": "2025-01-13T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGZCSjVHaE9sOFVFTjZ1ek92VW15YjRnVlp6SnRvdEZybUtwdHlfMlFFQnV4Q0dLUzA2S192RlBUWlVQa0VWUWRMU3NiTkR0LWxjaEZsTW9rT0J2c2UwZFk0ZE5ReVJ6STJWeHZyYVZhMXA3czRna0tib1A2MkpGT3JyQmJ0OTFGbFNJT0FfdVZCZzVWS1hnU0FwcnV0UlpCd1hIeUh2N1NsbDZGNmFJVGx1dEE2T1U?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-96751fb7bc49946b93c7",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1998,21 +1923,6 @@
       "notes": "Secondary source (The Hollywood Reporter); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-dc0f4e0b48cc65f7e380",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
-      "sourceName": "BitPinas",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-377f22c41d52940e8ed0",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2131,6 +2041,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-1e948c74e3478fd235a2",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
+      "status": "Unconfirmed",
+      "date": "2024-07-24",
+      "publishedAt": "2024-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
+      "sourceName": "PYMNTS.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
