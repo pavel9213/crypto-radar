@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:32:45Z",
+  "updated_at": "2026-12-09T11:20:32Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -76,21 +76,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5eabd5a517b1d5071388",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - blockchain.news",
-      "status": "Unconfirmed",
-      "date": "2026-12-03",
-      "publishedAt": "2026-12-03T17:12:00Z",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5",
-      "sourceName": "blockchain.news",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (blockchain.news); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a29ee76e28d7867e9317",
@@ -363,21 +348,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-d9b1f5ada42d15185c91",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium Brings K-Pop IP to Blockchain Ecosystem With Dayonedream - Bitcoin News",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGJ1aVp5S0p3WDdBQjJFMWwyOWc4YzFqc1JvV1RoVDF2aGhhSjRTUndSQVZNamtiR05aOWM1TndXTVAwdmd3eWFEVmtfRUNnUGFiZWhqQThXcDF2bDhqYmgtMGFWT0xKMnpQT1JfQzJHamFlQ09Xbi1FbllDcXRFaE5weDVQaDJQSV90N1FmQUZKRzZ0WF80OVY3eS1Kd0FEMTlZ?oc=5",
-      "sourceName": "Bitcoin News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitcoin News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-8ccbd79ec4c5f349320b",
       "projectId": "soneium",
       "project": "Soneium",
@@ -451,6 +421,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Crypto Briefing); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-a631e08ef1de8cf8a103",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Introduces Yield-Earning Vaults for Tokenized Nvidia (NVDA) Shares and ETFs - Blockonomi",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0pIcGNYdVlzRlppMF9HdjM3UVYyUDRpR3pNR2JGRmNqUUxsLUc3LXZNM3RMVkZ3SUpzc3g3dW8wYkFzazVTTUh6a3lRcXNDTUdWSlZPM2RXZE1pTml6U0dqMjlqY21teTZtaklOR2pFaWctelFtX25TTFVjZjFCVXZxVEI1RWd4NEYwYWtWc2NsOFpQRk5jUk51UU94bkp3QkJBNm1CSQ?oc=5",
+      "sourceName": "Blockonomi",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -541,6 +526,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-a844d38d99520e5e373c",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Thunes Expands Web3 Infrastructure with EURC for Instant Euro Treasury Funding - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-08-14",
+      "publishedAt": "2026-08-14T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWVpRW1hRllBS2IyM0h6anczTmhBZ1lwYnZQQW52aFNtQlRENjg0WFlCRnBkSzBjY2k0d1A0MkNQb0NJWmI4aklCREZIM3lnTWZnVzg1Y3ZSenpQbVN6VUs5bENvdnE2eENxeWZoMm1icXpmblhjZDE1Y1Z1NXROOHY1TzFJV1pncFJQTXVxN3F6anJuM1oxc0pTeXZ0TXVramxBVEJkQ2tITGw4dEJTS3dIRQ?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-81af1b874e2888d2ac3b",
@@ -648,21 +648,6 @@
       "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-1643a7dc2e4dec2e1edc",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Nado Statistics: Markets, Trading Volume & Trust Score - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2026-06-10",
-      "publishedAt": "2026-06-10T03:09:21Z",
-      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GenhwMWNjYUphS2ZKbVhLMEpCSGJiekFxYVBUZTBOdzd2eXN4LUV4ZmczMWNTTkdSclZfUkxmRlU0T2xFb0tpZUJoTE9FWjFXLTZQM0hn?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-6dd9d72e893ae716affd",
       "projectId": "base",
       "project": "Base",
@@ -706,21 +691,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-7a1562b5423dec0d3f22",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "How to Farm the Base Airdrop in 2026: A Step-by-Step Guide - Bitget",
-      "status": "Unconfirmed",
-      "date": "2026-05-12",
-      "publishedAt": "2026-05-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITUlYekpPcTBuM1ROQWtvVC1IQ242UVJpbFJuTllLOUFHaTM2ano4Nm5BdnZLNWlpS0E5RWlRRUtRaEZjejE1U29zRmVLVW9lbjB4UV9IR3BkMlZPVWc?oc=5",
-      "sourceName": "Bitget",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-9e36283414180c9c0ce7",
@@ -1173,6 +1143,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-8bb730a423eb6c8b9cd2",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Kraken to Integrate $INK Token and Ink Layer-2 Protocols Into Core Products, INK Airdrop to Follow - FF News",
+      "status": "Unconfirmed",
+      "date": "2025-07-24",
+      "publishedAt": "2025-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZWJRbzdUSzRreTlFMzdTaWdFN3pSX3NqVlBMdXV1ZVZCNGtaOU1feUlNbXVtRWZyWkZDMTVMZGJJbXUzN0dPUzRCVG9LRWExRHd1eFFqXzZPQlU?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-0f4761b3da15050dc34c",
       "projectId": "base",
       "project": "Base",
@@ -1531,21 +1516,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-eb2e6dafae692c32686b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Soneium Blockchain Surpasses $45 Million in TVL - games.gg",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRFBMakNTMG1rejFWUkJOYWc2UWx3ci1nWDRKd2gtNEZOczhVdEJqNXVzU2VXNy15MDh5RFZDSzdsb3dCUFM4c0JNX1ZTR2dBQ3hiYmxyOEhVdw?oc=5",
-      "sourceName": "games.gg",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (games.gg); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1847f492ef95884c66f3",

@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-08T23:32:45Z
+> Feed updated: 2026-12-09T11:20:32Z
 
 ## Overview
 
-- Total signals: **184**
+- Total signals: **182**
 - Projects represented: **3**
 - Confirmed source-origin items: **124**
-- Unconfirmed items: **60**
+- Unconfirmed items: **58**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 173
+- News: 171
 - Partnership: 7
 
 ## Latest signals
@@ -28,8 +28,6 @@
   Source: <https://www.base.org/blog/post-quantum-roadmap>
 - **[Confirmed] Base · News · 2026-12-04** — This Week on Base: Tokenized stocks, B20, and milestones
   Source: <https://www.base.org/blog/weekly-update-2026-12-04>
-- **[Unconfirmed] Ink · News · 2026-12-03** — Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - blockchain.news
-  Source: <https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5>
 - **[Confirmed] Base · News · 2026-12-01** — How Bankr helps builders launch and fund projects on Base
   Source: <https://www.base.org/customers/bankr>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
@@ -58,6 +56,8 @@
   Source: <https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5>
 - **[Confirmed] Base · News · 2026-10-22** — How Aave unlocked stock-backed loans on Base
   Source: <https://www.base.org/customers/aave>
+- **[Unconfirmed] Base · News · 2026-10-21** — The Coinbase Bull Case Comes Down to One Very Big Number - 24/7 Wall St.
+  Source: <https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFRZS3hEZGdTd3p0SzdSUTlHVVRJVjRNQk1mdjNrVXZmbU9telJRV3pndGdhM0E2YXpERXVnQklMaW9iNTN3SUJjV0RmZHBiWXRUb3ZTWGlSQzNNMVdfNGg5YlAwdXJpZzZFRlJpT0pEOW9sUlA0bjdIQ2ZQb3IxS0NfeHJsSWVFejVfQ1dOTWhLQkxleUM3TVp5cnJhajZXOUE?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
