@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-10T02:59:52Z",
+  "updated_at": "2026-12-10T19:41:14Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-61c3f889f5ad5c012ff0",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust",
+      "status": "Unconfirmed",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T07:52:28Z",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5",
+      "sourceName": "CoinTrust",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinTrust); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-b580d61194fbe6067d77",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "How AWS lets AI agents transact on Base",
+      "status": "Confirmed",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "https://www.base.org/customers/aws",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
     {
       "id": "auto-f25cbd5809e82cce1019",
       "projectId": "soneium",
@@ -16,21 +46,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-d6d6acfc00b26dd16547",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T14:39:43Z",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -556,6 +571,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-a844d38d99520e5e373c",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Thunes Expands Web3 Infrastructure with EURC for Instant Euro Treasury Funding - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-08-14",
+      "publishedAt": "2026-08-14T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWVpRW1hRllBS2IyM0h6anczTmhBZ1lwYnZQQW52aFNtQlRENjg0WFlCRnBkSzBjY2k0d1A0MkNQb0NJWmI4aklCREZIM3lnTWZnVzg1Y3ZSenpQbVN6VUs5bENvdnE2eENxeWZoMm1icXpmblhjZDE1Y1Z1NXROOHY1TzFJV1pncFJQTXVxN3F6anJuM1oxc0pTeXZ0TXVramxBVEJkQ2tITGw4dEJTS3dIRQ?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-81af1b874e2888d2ac3b",
@@ -1098,21 +1128,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-197d4dc709e1ed968b45",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Soneium rolls out scoring system to track and incentivize user activity on its blockchain - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-08-28",
-      "publishedAt": "2025-08-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVZKNUJUYmdYOTFrT3A0RXppWTVsN1lYbUFhNHFncmtTZHhnRjc0MFprUFJuMkswVEZpMkNuQTVRc0dYOWo0RFJ6VUlJVnZKa1g0Vm5HZGNHa3BtZWFKMjRnVTgxNWVWeHJqcUxKanFBSjlYVWdlRTdPSm1qaEtJbXlmR3B5MmR4Z19zS0RYR0RSWlh0Tm1jM1Rn?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-03f8ed3fadc39fc501dd",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1306,6 +1321,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f2a26d058cb9c86912b6",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Aave goes live on Sony’s Soneium - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2025-06-10",
+      "publishedAt": "2025-06-10T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZmswU1lLYTdyMUsxRy1uY1QwWkVLR1MxWHNJRkc5TVQ0TkdRTGUtZm1MT2I5eGg5cUpCV0VkVC1qWG85aU9xWDlvNXMtYW9wRUh0aUJCVUlib2NSTjUzYWFB?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8ef08fabc39beb4abe15",
@@ -1606,21 +1636,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-9fd3570c775aa3d6befd",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Launches Ethereum Network Soneium: Will It Bring Blockchain to PlayStation? - Binance",
-      "status": "Unconfirmed",
-      "date": "2025-01-18",
-      "publishedAt": "2025-01-18T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYQUx5OFJIeURtTVRDOC1BWklweGc4NUVERzVrRk1vZm56aE1zRWpsdG5GSnJxeU9GMl9FU05kTnZYN3M4U29XdHBLNUtUeHdwOF82am9EdVBKOHBCNUhob0NDVQ?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5ec80fc80ea0029c4ca3",
@@ -1968,19 +1983,19 @@
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-c22b4d2b2f83e5979015",
+      "id": "auto-dc0f4e0b48cc65f7e380",
       "projectId": "soneium",
       "project": "Soneium",
       "category": "News",
-      "title": "Sony Pictures and Music to Help Launch Incubator for Web3 Push - The Hollywood Reporter",
+      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
       "status": "Unconfirmed",
       "date": "2024-08-27",
       "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzlNVE9RRnFkVjRhQ0pHN2pid0pwSk1jVkxLRTlJTGJUUXZPc2xqSTdSWWQ2aTRKWF8wamwtNXFZMnhsdUp3UXBfSjZZcUQwMzByM1Q1aVZYRDJXQlJnVkdualZtWll1dkdCdC1MX0tqS0hkMktISnE2Ti1aQ2hDLXZKcFpicy1EZ3A0U1ZId0c4QTE1RkhPQi1rZV9NVVBBeG1PMlVVa0J3cWRKaTVHbUp2bWNhaThHdjczNU5fY2w?oc=5",
-      "sourceName": "The Hollywood Reporter",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
+      "sourceName": "BitPinas",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (The Hollywood Reporter); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-377f22c41d52940e8ed0",
