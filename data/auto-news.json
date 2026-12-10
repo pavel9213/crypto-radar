@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:20:32Z",
+  "updated_at": "2026-12-10T02:59:52Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -243,6 +243,21 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-e2d3680acc06ffdd900e",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Ramps Up Soneium Ecosystem: Launches Global On-Chain Entertainment Incubation Program, Opens Music, Film & TV, and… - 深潮TechFlow",
+      "status": "Unconfirmed",
+      "date": "2026-10-28",
+      "publishedAt": "2026-10-28T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03M09RZi1FSTk3Y2l2alNUUWd0TWFSblN6TUg5ZDgzaldhTmFVZFlsX1R0VUNMOTdpRXgyZ2s1Y3FXdjRablp4YUpHUDJsa0pIVEpIRlFTTjFKUXkz?oc=5",
+      "sourceName": "深潮TechFlow",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-06128ce3a8b777ded6a1",
       "projectId": "soneium",
       "project": "Soneium",
@@ -376,6 +391,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-d9b1f5ada42d15185c91",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Soneium Brings K-Pop IP to Blockchain Ecosystem With Dayonedream - Bitcoin News",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGJ1aVp5S0p3WDdBQjJFMWwyOWc4YzFqc1JvV1RoVDF2aGhhSjRTUndSQVZNamtiR05aOWM1TndXTVAwdmd3eWFEVmtfRUNnUGFiZWhqQThXcDF2bDhqYmgtMGFWT0xKMnpQT1JfQzJHamFlQ09Xbi1FbllDcXRFaE5weDVQaDJQSV90N1FmQUZKRzZ0WF80OVY3eS1Kd0FEMTlZ?oc=5",
+      "sourceName": "Bitcoin News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Bitcoin News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-32ce3c8c0d0b449020b9",
@@ -528,21 +558,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-a844d38d99520e5e373c",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Thunes Expands Web3 Infrastructure with EURC for Instant Euro Treasury Funding - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-08-14",
-      "publishedAt": "2026-08-14T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWVpRW1hRllBS2IyM0h6anczTmhBZ1lwYnZQQW52aFNtQlRENjg0WFlCRnBkSzBjY2k0d1A0MkNQb0NJWmI4aklCREZIM3lnTWZnVzg1Y3ZSenpQbVN6VUs5bENvdnE2eENxeWZoMm1icXpmblhjZDE1Y1Z1NXROOHY1TzFJV1pncFJQTXVxN3F6anJuM1oxc0pTeXZ0TXVramxBVEJkQ2tITGw4dEJTS3dIRQ?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-81af1b874e2888d2ac3b",
       "projectId": "base",
       "project": "Base",
@@ -588,21 +603,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-e589424eb0d4349a01d2",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Partnership",
-      "title": "Elliptic and Circle Partner to Pioneer AI-Driven Agentic Compliance for Digital Assets - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-07-10",
-      "publishedAt": "2026-07-10T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemx1UjdETGhnYkJTWkF6RHNpRDNldWl3Q1h2ak1yeXZwb1pPTmxJRDloTG9VakxqZ1BtMTFfNF9yUnpCejZMVmpUeGZTN2NnZENVUEJTSmplVkF2X01UUjVWcUk4b0tVNndlSHc0cm5jTjB0OV85WkZ1aGZvNDcyYWdUaE9MLTZ2TENXWmd4R3RSWXFlSmdMaU1sS2NxOVU2dF9lZDJUT1RCX2xqR0Jn?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-c65eb8d8702c90dd7310",
       "projectId": "base",
       "project": "Base",
@@ -646,6 +646,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-7469873a965276cf139c",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken, xStocks, and Ink to Support Incrypted Conference 2026 - Incrypted",
+      "status": "Unconfirmed",
+      "date": "2026-06-06",
+      "publishedAt": "2026-06-06T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2kzNXgtX21JWlZ0S29fS29iVlhlX1hEeksxNnVPWWUxTnhfMUx1Z01aMURHMTJ1REhBQ01EMXhvWGc1MWd5bUNWUDhhNnV2V05OdW11TVNOOTlfRFhKallmUHZ5UXA3d1JERDJMWUJZQjFYQlJleU1XdlBBcUY2REIzVEhIVk55UGtIZ0p3?oc=5",
+      "sourceName": "Incrypted",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6dd9d72e893ae716affd",
@@ -1188,6 +1203,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-f51b3ba3cbf5fb0450e9",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken wants to pay users to name its new mascot for the Ink L2 using JokeRace - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-07-04",
+      "publishedAt": "2025-07-04T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLV9YcEVLdlBnLTZ1WTNqamkzdXplb19ob1B2Y05pbVBRZk1VRGVMQWVtclE0UlpQSTkyRUFlZkVacE1Ld3dXLUVpbnRLcjhjWnVJRDRuWlhDNnZJTzN3dHhPNUpFajN2MUFFa3hITk51MGJZbUxOU0k3OGJyYldjNlZsYlpKeGRkQjNvN0V5OFkyRllDVE9Vbzhpcm1kYW9WWVNvTEtlZjd4bTk1ZXp0Y0RqeUxkdEdhQkZRZEQ0Sl9kaVpVVXhmRlB3?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-d25fdf1979d03651df8a",
       "projectId": "base",
       "project": "Base",
@@ -1501,21 +1531,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5cd0cb34bf7604d59c89",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
-      "sourceName": "Digital Music News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1847f492ef95884c66f3",
