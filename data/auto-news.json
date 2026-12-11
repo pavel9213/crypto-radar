@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-10T19:41:14Z",
+  "updated_at": "2026-12-11T10:14:50Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-5c1eec567a110fa8a7ae",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Boosts xStocks Vault Yields to 5% APY for SPYx, QQQx and NVDAx - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T23:00:22Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR09VV2VJb2llay05WUZYWEsxTUFhbkZ2clJYeEpISGZDZm0wc29zWlY1OHlaUGVoOW1RdzZjNVZZRVhSMm9Gc1BFQ3ZCeG9KS0t2SlkxSkNkbzBUMFJnb1ZmNnQ2ZTRobnhRbnBMZTlLaHZoLVd2dEdvMFZZVkkwS21YQ0p5OUFjb2poaThLWGFqb1RWZ1lOaU5yOA?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-61c3f889f5ad5c012ff0",
       "projectId": "soneium",
@@ -378,21 +393,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-8ccbd79ec4c5f349320b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5",
-      "sourceName": "TradingView",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (TradingView); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-70192480a4d067ac58d1",
       "projectId": "soneium",
       "project": "Soneium",
@@ -535,7 +535,7 @@
       "title": "Ink Chain Guide for Beginners: How to Get Started With Kraken’s Ethereum Layer 2 - Gizmo Times",
       "status": "Unconfirmed",
       "date": "2026-08-24",
-      "publishedAt": "2026-08-24T04:56:30Z",
+      "publishedAt": "2026-08-24T07:00:00Z",
       "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRF9TNzc2TE1wc01lRU9ucHBDT0VOSDhqRFplaFduNDdiNWdoTkw2QWkwRU81ZExHcEN4YlM2WGg2N250RzRBS2VEb1NQb0VVNkFHckpTY0hiVGVFOVBTXzNUQzFlYldHaExXWUhIY3pHRnl3QWNvUWUzQ21jM2h1TXYwQWdsdGdpcGgza1F4bnBxdw?oc=5",
       "sourceName": "Gizmo Times",
       "sourceType": "news-index",
@@ -736,21 +736,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-9e36283414180c9c0ce7",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Artemis Report: Is Kraken, Valued at $2 Billion, Undervalued? - 深潮TechFlow",
-      "status": "Unconfirmed",
-      "date": "2026-04-27",
-      "publishedAt": "2026-04-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NlV1Yld3NUwzTDBfQ3hpQ0pZWEl5UjBBWVhvSUxnNVpOUUl2T1psYXpKQXRJRzdsLXFHb0U3ZmZjX1dKOHRCT2d3YU1xdzF5ejVjb19fS29JYWNQ?oc=5",
-      "sourceName": "深潮TechFlow",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-7a05f46b5ac7d5f23db3",
@@ -1563,6 +1548,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-5cd0cb34bf7604d59c89",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
+      "status": "Unconfirmed",
+      "date": "2025-02-26",
+      "publishedAt": "2025-02-26T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
+      "sourceName": "Digital Music News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1847f492ef95884c66f3",
       "projectId": "base",
       "project": "Base",
@@ -1696,21 +1696,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-96751fb7bc49946b93c7",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches Soneium mainnet to power fan-driven web3 experiences - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2025-01-13",
-      "publishedAt": "2025-01-13T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XYU9UajFQc245bDl0X3cyZElnczdOZHhGb2x5dHV1Y3hMSzZ6cXlZMFZ5U29zMGxGOGhZSkNYT1NYamhUQlFpall0Uk9CM1JxVl9UandYUW1VUXR6a2xfdVdR?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bbd17af9d001c1b73c4a",
@@ -1938,21 +1923,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-c78e13327fc2fe0b6044",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium blockchain partners with Transak for fiat on-ramp services - CoinJournal",
-      "status": "Unconfirmed",
-      "date": "2024-08-29",
-      "publishedAt": "2024-08-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0lIcVRTY0ZpbDExQ0ZhM1Bwdkl5NDlGS3JmZzNxWHljTmFXWTZOOXE2cGNHb3htT0NheGVBYmt6ZlBpOFlWcU9WZkJiX2FNVVlkM3hFaklmdFllbVM0OEVGTzdFRE5ZeHFNSTd5cjJJUlZ6WWpNMS0yRGRVMk8xLVVMZjhtb3Q3NnZ0YUdRSUxvTGxzb1YtbTFDd3Vzd0cxNEhLZA?oc=5",
-      "sourceName": "CoinJournal",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinJournal); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-4d68b235d1ff0fcd070d",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2043,19 +2013,19 @@
       "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-0a1cb2afae10a8f2eecf",
+      "id": "auto-7a0572e0bda8c1cc9587",
       "projectId": "soneium",
       "project": "Soneium",
       "category": "News",
-      "title": "Ethereum price prediction as Sony launches Soneium L2 - Finbold",
+      "title": "Sony Enters the Blockchain World with Soneium - PhoneWorld",
       "status": "Unconfirmed",
       "date": "2024-08-23",
       "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kRE0xVEtRUk10a2pwZTRxcU12SDRhMVdUckdVeElWZDVMamJwT3J6Q3VHY29ESkl1THlYQUM2dHBldmFnbk5qNWRSaGw4NldmdFAxZW1ocXlUNGQ0TTQ5VnFmTHp0VER0Nk0ySnR1VHJ5Sjhta0FzMFBJR29STGs?oc=5",
-      "sourceName": "Finbold",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV8zcFZmNmgycGpscnBJM3BBSEJGUnJwcTNhS0ExVHBDMlFzUG5IVEhhdFBDbzI2OExJTmVsU1I4YTEySnhjcGx4bkJSZXpLUjFKcTZDSXpaREMyQUowREhYekp2MlBhbVN1WlBUUWszNExLUmFEQWlqZnFndmxadzBR?oc=5",
+      "sourceName": "PhoneWorld",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (PhoneWorld); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-480374903b4966a9d608",
