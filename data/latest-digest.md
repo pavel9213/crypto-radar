@@ -1,31 +1,31 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-11T10:14:50Z
+> Feed updated: 2026-12-12T05:52:55Z
 
 ## Overview
 
-- Total signals: **182**
+- Total signals: **183**
 - Projects represented: **3**
 - Confirmed source-origin items: **125**
-- Unconfirmed items: **57**
+- Unconfirmed items: **58**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 172
+- News: 173
 - Partnership: 6
 
 ## Latest signals
 
 - **[Unconfirmed] Ink · News · 2026-12-10** — Kraken Boosts xStocks Vault Yields to 5% APY for SPYx, QQQx and NVDAx - FF News
   Source: <https://news.google.com/rss/articles/CBMimwFBVV95cUxPR09VV2VJb2llay05WUZYWEsxTUFhbkZ2clJYeEpISGZDZm0wc29zWlY1OHlaUGVoOW1RdzZjNVZZRVhSMm9Gc1BFQ3ZCeG9KS0t2SlkxSkNkbzBUMFJnb1ZmNnQ2ZTRobnhRbnBMZTlLaHZoLVd2dEdvMFZZVkkwS21YQ0p5OUFjb2poaThLWGFqb1RWZ1lOaU5yOA?oc=5>
-- **[Unconfirmed] Soneium · News · 2026-12-10** — Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust
-  Source: <https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
   Source: <https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5>
+- **[Unconfirmed] Ink · News · 2026-12-08** — BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News
+  Source: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
   Source: <https://www.base.org/customers/venice>
 - **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027

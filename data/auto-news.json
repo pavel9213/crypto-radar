@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:14:50Z",
+  "updated_at": "2026-12-12T05:52:55Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -16,21 +16,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-61c3f889f5ad5c012ff0",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust",
-      "status": "Unconfirmed",
-      "date": "2026-12-10",
-      "publishedAt": "2026-12-10T07:52:28Z",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5",
-      "sourceName": "CoinTrust",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinTrust); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -61,6 +46,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-d6d6acfc00b26dd16547",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:39:43Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -393,21 +393,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-70192480a4d067ac58d1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d9b1f5ada42d15185c91",
       "projectId": "soneium",
       "project": "Soneium",
@@ -421,6 +406,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Bitcoin News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-70192480a4d067ac58d1",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-32ce3c8c0d0b449020b9",
@@ -573,21 +573,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-a844d38d99520e5e373c",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Thunes Expands Web3 Infrastructure with EURC for Instant Euro Treasury Funding - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-08-14",
-      "publishedAt": "2026-08-14T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWVpRW1hRllBS2IyM0h6anczTmhBZ1lwYnZQQW52aFNtQlRENjg0WFlCRnBkSzBjY2k0d1A0MkNQb0NJWmI4aklCREZIM3lnTWZnVzg1Y3ZSenpQbVN6VUs5bENvdnE2eENxeWZoMm1icXpmblhjZDE1Y1Z1NXROOHY1TzFJV1pncFJQTXVxN3F6anJuM1oxc0pTeXZ0TXVramxBVEJkQ2tITGw4dEJTS3dIRQ?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-81af1b874e2888d2ac3b",
       "projectId": "base",
       "project": "Base",
@@ -601,6 +586,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-4399ff14e0c1a8b72206",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2026-07-21",
+      "publishedAt": "2026-07-21T02:54:42Z",
+      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1d7eff35e7bcbdf33d5a",
@@ -1563,6 +1563,21 @@
       "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-eb2e6dafae692c32686b",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Soneium Blockchain Surpasses $45 Million in TVL - games.gg",
+      "status": "Unconfirmed",
+      "date": "2025-02-26",
+      "publishedAt": "2025-02-26T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRFBMakNTMG1rejFWUkJOYWc2UWx3ci1nWDRKd2gtNEZOczhVdEJqNXVzU2VXNy15MDh5RFZDSzdsb3dCUFM4c0JNX1ZTR2dBQ3hiYmxyOEhVdw?oc=5",
+      "sourceName": "games.gg",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (games.gg); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1847f492ef95884c66f3",
       "projectId": "base",
       "project": "Base",
@@ -1818,21 +1833,6 @@
       "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-18c917770878fe4c4a68",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Just In: Kraken To Launch Its Own Blockchain in 2025 - CoinGape",
-      "status": "Unconfirmed",
-      "date": "2024-10-24",
-      "publishedAt": "2024-10-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2R0Q4UTh5OE5PTkVzV0RybGJiVGo2ZUFxX0JTZEtIeklNaDJaOEhDYlhBQ1YwTTFVeTluS0N3TVJIZ09kRG51QXAxUHo3SGJrZE5xYlcxN2tLRGNSWHhSSHo2T3U1SzZDSldBN3ZrQzRNUm9jY21FSWt5NWpTZw?oc=5",
-      "sourceName": "CoinGape",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-8380ab48038c1dab4668",
       "projectId": "ink",
       "project": "Ink",
@@ -1846,6 +1846,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5633ad06a0b2d04e8369",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Vitalik Buterin Applauds Sony’s Ethereum L2 Soneium — ‘Great for Businesses and Users’ - CCN.com",
+      "status": "Unconfirmed",
+      "date": "2024-10-14",
+      "publishedAt": "2024-10-14T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazV5X3dHSEl1N3UyR3NRSXNSMnp0RUhUamtPbEJVZDc3dzNOQkIzOGZpN2dOTGpXVDdHcjJqMU1FU2tMcGp3b0doa0RGSGgyMU8tTWpIVkcwbWZyWUdYYmI3dFd6TjVKcEFTbkp3S2ZkWlhaeVk4SlFBXzBDeDVTUU5UME03RzVlRnRzLUZUSjFCQkQ3VjBoN2o2allxRHhfMkZVM1NaSzJMZjctZWhOR0w3VQ?oc=5",
+      "sourceName": "CCN.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bfe599cf7e3680937df7",
