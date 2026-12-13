@@ -1,31 +1,27 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-12T05:52:55Z
+> Feed updated: 2026-12-13T00:07:12Z
 
 ## Overview
 
-- Total signals: **183**
+- Total signals: **184**
 - Projects represented: **3**
 - Confirmed source-origin items: **125**
-- Unconfirmed items: **58**
+- Unconfirmed items: **59**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 173
+- News: 174
 - Partnership: 6
 
 ## Latest signals
 
-- **[Unconfirmed] Ink · News · 2026-12-10** — Kraken Boosts xStocks Vault Yields to 5% APY for SPYx, QQQx and NVDAx - FF News
-  Source: <https://news.google.com/rss/articles/CBMimwFBVV95cUxPR09VV2VJb2llay05WUZYWEsxTUFhbkZ2clJYeEpISGZDZm0wc29zWlY1OHlaUGVoOW1RdzZjNVZZRVhSMm9Gc1BFQ3ZCeG9KS0t2SlkxSkNkbzBUMFJnb1ZmNnQ2ZTRobnhRbnBMZTlLaHZoLVd2dEdvMFZZVkkwS21YQ0p5OUFjb2poaThLWGFqb1RWZ1lOaU5yOA?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
-- **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
-  Source: <https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5>
-- **[Unconfirmed] Ink · News · 2026-12-08** — BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News
-  Source: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5>
+- **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Cryptonews.net
+  Source: <https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
   Source: <https://www.base.org/customers/venice>
 - **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027
@@ -58,6 +54,10 @@
   Source: <https://news.google.com/rss/articles/CBMiXEFVX3lxTE03M09RZi1FSTk3Y2l2alNUUWd0TWFSblN6TUg5ZDgzaldhTmFVZFlsX1R0VUNMOTdpRXgyZ2s1Y3FXdjRablp4YUpHUDJsa0pIVEpIRlFTTjFKUXkz?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-10-27** — Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon
   Source: <https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5>
+- **[Unconfirmed] Soneium · News · 2026-10-26** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance
+  Source: <https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5>
+- **[Confirmed] Base · News · 2026-10-22** — How Aave unlocked stock-backed loans on Base
+  Source: <https://www.base.org/customers/aave>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
