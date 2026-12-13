@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:07:12Z",
+  "updated_at": "2026-12-13T13:27:43Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -16,21 +16,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-3fb3204e2fd6929ea4de",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Fave launches fan IP licensing platform built on Soneium - Cryptonews.net",
-      "status": "Unconfirmed",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T20:34:13Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5",
-      "sourceName": "Cryptonews.net",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Cryptonews.net); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -198,21 +183,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f093718bd4e0aa1584e3",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx",
-      "status": "Unconfirmed",
-      "date": "2026-10-29",
-      "publishedAt": "2026-10-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5",
-      "sourceName": "OneBullEx",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-066d138e2926f4ab5f22",
       "projectId": "base",
       "project": "Base",
@@ -228,66 +198,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-cc6a1dfbdd1f11f0e1d1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches Soneium incubation program for creators - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-10-28",
-      "publishedAt": "2026-10-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11VkNjdlA3bkh2X3VFZWN3SEVDOEhyaFlhbU9Fai1XeGZMeEtOOUJrdkZjZ0NranFpQV9vNVFEeE92ejl6dHVqclU3dkk2c0hUUHI0MDRxTmpraGJMTDVGakZJNE5yVjc4UC1lNmU3SDA2X0dYM2VzTUFDSVhBVXM?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-e2d3680acc06ffdd900e",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Ramps Up Soneium Ecosystem: Launches Global On-Chain Entertainment Incubation Program, Opens Music, Film & TV, and… - 深潮TechFlow",
-      "status": "Unconfirmed",
-      "date": "2026-10-28",
-      "publishedAt": "2026-10-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03M09RZi1FSTk3Y2l2alNUUWd0TWFSblN6TUg5ZDgzaldhTmFVZFlsX1R0VUNMOTdpRXgyZ2s1Y3FXdjRablp4YUpHUDJsa0pIVEpIRlFTTjFKUXkz?oc=5",
-      "sourceName": "深潮TechFlow",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-06128ce3a8b777ded6a1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon",
-      "status": "Unconfirmed",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5",
-      "sourceName": "HackerNoon",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-76d4dfb5f0c2147b620c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance",
-      "status": "Unconfirmed",
-      "date": "2026-10-26",
-      "publishedAt": "2026-10-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5",
-      "sourceName": "Yahoo Finance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-ec005ae3f1085d170524",
       "projectId": "base",
       "project": "Base",
@@ -301,21 +211,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-fe0b906f66bf4dde9e3e",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "The Coinbase Bull Case Comes Down to One Very Big Number - 24/7 Wall St.",
-      "status": "Unconfirmed",
-      "date": "2026-10-21",
-      "publishedAt": "2026-10-21T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFRZS3hEZGdTd3p0SzdSUTlHVVRJVjRNQk1mdjNrVXZmbU9telJRV3pndGdhM0E2YXpERXVnQklMaW9iNTN3SUJjV0RmZHBiWXRUb3ZTWGlSQzNNMVdfNGg5YlAwdXJpZzZFRlJpT0pEOW9sUlA0bjdIQ2ZQb3IxS0NfeHJsSWVFejVfQ1dOTWhLQkxleUM3TVp5cnJhajZXOUE?oc=5",
-      "sourceName": "24/7 Wall St.",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (24/7 Wall St.); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-3e0da202b12ce3a265d2",
@@ -363,21 +258,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-70192480a4d067ac58d1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-32ce3c8c0d0b449020b9",
       "projectId": "base",
       "project": "Base",
@@ -391,51 +271,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-0270c6e73a0f99dda335",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony-Backed Soneium Partners With DayOneDream to Tokenize K-Pop Revenue - unchainedcrypto.com",
-      "status": "Unconfirmed",
-      "date": "2026-09-28",
-      "publishedAt": "2026-09-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajBkQmRXWmx5Z3BaZ3kwMWZCQW5rSkREbWMzN3pibU5IVFFadXJCWHFzeVFWaW1uOHVSTFRjZXNuMnFDQlFlSHJUWlZHR09iVWczb0U3LVl0TEtfTERYbl9WcDdITndMa1FMdmU0U0RZYTZPd0tBOHFBSTJaaG1hUkh1ak5qWEZEa3p4RjdtTVRFVW15RmRIMDYxc0pNWGNJYmc?oc=5",
-      "sourceName": "unchainedcrypto.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-1c4c331ce783c50211ac",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase switches BLUECHIP-USD trading pair to limit-only mode - Crypto Briefing",
-      "status": "Unconfirmed",
-      "date": "2026-09-16",
-      "publishedAt": "2026-09-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmaEE3bnR6cWtnV1AzaU5LLWFTcHFaTmpWLU8yMGRCQWQ0QWZhY203NW9makZjemNOQXNnTmJlWVZZbGVudTk2bWxSZVVueTVrdTBVZ2EwclF4Zk5pMjVpQnZUNnF1R0xyX1NMRW1vZXB6UDQ?oc=5",
-      "sourceName": "Crypto Briefing",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto Briefing); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-a631e08ef1de8cf8a103",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Introduces Yield-Earning Vaults for Tokenized Nvidia (NVDA) Shares and ETFs - Blockonomi",
-      "status": "Unconfirmed",
-      "date": "2026-09-15",
-      "publishedAt": "2026-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0pIcGNYdVlzRlppMF9HdjM3UVYyUDRpR3pNR2JGRmNqUUxsLUc3LXZNM3RMVkZ3SUpzc3g3dW8wYkFzazVTTUh6a3lRcXNDTUdWSlZPM2RXZE1pTml6U0dqMjlqY21teTZtaklOR2pFaWctelFtX25TTFVjZjFCVXZxVEI1RWd4NEYwYWtWc2NsOFpQRk5jUk51UU94bkp3QkJBNm1CSQ?oc=5",
-      "sourceName": "Blockonomi",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -483,21 +318,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-295bc901fe94190c430e",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Ink Chain Guide for Beginners: How to Get Started With Kraken’s Ethereum Layer 2 - Gizmo Times",
-      "status": "Unconfirmed",
-      "date": "2026-08-24",
-      "publishedAt": "2026-08-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRF9TNzc2TE1wc01lRU9ucHBDT0VOSDhqRFplaFduNDdiNWdoTkw2QWkwRU81ZExHcEN4YlM2WGg2N250RzRBS2VEb1NQb0VVNkFHckpTY0hiVGVFOVBTXzNUQzFlYldHaExXWUhIY3pHRnl3QWNvUWUzQ21jM2h1TXYwQWdsdGdpcGgza1F4bnBxdw?oc=5",
-      "sourceName": "Gizmo Times",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Gizmo Times); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-3de6f01df90931a300bd",
       "projectId": "base",
       "project": "Base",
@@ -541,21 +361,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-4399ff14e0c1a8b72206",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2026-07-21",
-      "publishedAt": "2026-07-21T02:54:42Z",
-      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1d7eff35e7bcbdf33d5a",
@@ -618,36 +423,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-29cfc5e301a9bc29ac75",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Agentic AI & ‘crypto’: Chocolate & peanut butter, or nuts & gum? - CoinGeek",
-      "status": "Unconfirmed",
-      "date": "2026-06-16",
-      "publishedAt": "2026-06-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVuY3NyZ2x5N1pYdXpWNVVoY0VUZUpXdjl2NTI0Qkx5Q0QzU2x4NFlFMmFzNXZUbkJ5VVY0NGJ4NUFSZ01RRGdOaW1TYnphYzJTanB5NjUzU2hfdE9aTUprVzh6RHBUb2lVTWI5cEVwYXdLUGtxeWlHUDJta1lPQw?oc=5",
-      "sourceName": "CoinGeek",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-7469873a965276cf139c",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken, xStocks, and Ink to Support Incrypted Conference 2026 - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-06-06",
-      "publishedAt": "2026-06-06T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2kzNXgtX21JWlZ0S29fS29iVlhlX1hEeksxNnVPWWUxTnhfMUx1Z01aMURHMTJ1REhBQ01EMXhvWGc1MWd5bUNWUDhhNnV2V05OdW11TVNOOTlfRFhKallmUHZ5UXA3d1JERDJMWUJZQjFYQlJleU1XdlBBcUY2REIzVEhIVk55UGtIZ0p3?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-6dd9d72e893ae716affd",
       "projectId": "base",
       "project": "Base",
@@ -693,21 +468,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-7a05f46b5ac7d5f23db3",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Farming the INK airdrop in the Kraken ecosystem: a complete guide - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-04-23",
-      "publishedAt": "2026-04-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04c2FJUHk3YmhscHQyWkQ1aXFVVWM0RXZQX2FsNjNHNDBVLVZ3RVBhcTBUMDMyVWhDNkxLamVnRU83UWVWM1hWS19MY2ZNUQ?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-0c8cd77c34f80a6cd3a8",
       "projectId": "base",
       "project": "Base",
@@ -721,36 +481,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5707222400c55108db13",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "The Financial Techniques of Crypto Giant Kraken - Binance",
-      "status": "Unconfirmed",
-      "date": "2026-04-19",
-      "publishedAt": "2026-04-19T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVUp5WmZuTm9VYTNoMXNaY05DTkt2UGZOeWlOdWdkTFdoSVVzUUlndFlfQk1qS2RVVERxSGg0RFNSdk1ZVzlaSFF1YmthZ08zbzVOSEhVYkE3aFhJU1RjWkJfR2w?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-ed537061cc7dae94fe29",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Tydro — active in the project with a focus on the INK airdrop - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-04-19",
-      "publishedAt": "2026-04-19T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLb1lfNnF3QWVvWUZQOXNLdEJpbldvT0c0ay1XMFBDYVpIdHlzeU1ETkNtSEo1cVcxc2ZUZFlSOFNhMHJKTWlreXdXX245N2g2cFE?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5c904f6c256413c00640",
@@ -826,21 +556,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5722be7507b78a7c1c3c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
-      "status": "Unconfirmed",
-      "date": "2026-01-28",
-      "publishedAt": "2026-01-28T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b7b1f679e527e13623d4",
@@ -933,21 +648,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-eaf3c136f42888a0f447",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "S&P cuts Tether’s stability score to the lowest tier - ForkLog",
-      "status": "Unconfirmed",
-      "date": "2025-11-27",
-      "publishedAt": "2025-11-27T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbTF4VGNjc291cF9KaUlTeG1IODZ3UndlbU5wN25iaUFIVUp5Y2VIWmhUMl9vcWV2VThCUnRWSEd1cjJmazZPWWJtbE55QmR3eXRHTWVxMWhUd0J6UTVqcXduMGFhb2N5WFlIbmZOTk4tdFd1cW01WXNxRmdXdWs?oc=5",
-      "sourceName": "ForkLog",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-60ffa80e4738ef9abb19",
       "projectId": "base",
       "project": "Base",
@@ -1023,36 +723,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-4c704abfc63b0a4897c8",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Toshi (TOSHI) Crypto Price Prediction 2025–2030: Latest News, Analysis & How to Buy - Bitget",
-      "status": "Unconfirmed",
-      "date": "2025-09-20",
-      "publishedAt": "2025-09-20T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1JSaDlBY2cyR3paV2NoQTEwcEtURDNLRmtfUXJEeFFzbExNNmZ6RzdILVNxNWp0clZPRUs4Tkx4RVplbkg4UEVSdlhGWXJkczdJRDVrZTU4N3l6MkJzekdLTGgxSno2Q1RzWVpMcUVVQm1pS1dvcThNYVNMR2pfMkJ5Q2Mtb21lVFpkYjBtWkllNkE?oc=5",
-      "sourceName": "Bitget",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-1def45c7c167448c4c60",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Coinbase-incubated Base network 'beginning to explore' native token, creator Jesse Pollak says - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-09-15",
-      "publishedAt": "2025-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWGRPdGdCemRWeG1CejdXQ1NSVUJNUVFtRTN5T1AwUUVGbU1yTzQ5dV9CV1RZUFM4NGVyYnZnYloxSnFBSzY5WHRDSUVWNFotczhxQmd5RXZyd1Q5Znc2SmFJRzR5N2dJTnpIanY1QTAtWV9CZG5hYnM4aEpMVTB4Z3E5Yl82eUswNUl4MzNuN1l6a2ZLTXdnYUpqMlVQUFJzbUFTT3MzWklfRDVvcVBJOU1RQk9rUEVrUlhfQjAwWXZUN3QzXzJJV1FOS1phaGlXZ2VfdHdmeXRHZG1UbFZyb2VkRQ?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-b6da4f33473e97fd05fb",
       "projectId": "base",
       "project": "Base",
@@ -1098,21 +768,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-03f8ed3fadc39fc501dd",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Entertainment Robot Aibo Joins Web3 with Soneium Blockchain - NFT Plazas",
-      "status": "Unconfirmed",
-      "date": "2025-08-26",
-      "publishedAt": "2025-08-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOU9iNi01UXo1T0lrRlF0QVJ4WWE1OHdJVmk2SGh4ZVdiNkR4ZmxkMDhCN3M2N2ZoaEJHMndaVnE5U0IwMzZ5TDEweGRsaG5yXzlHcVdyeVdyUUQxaXBIeXhBNGxYWWZXMnk2SWoyNmFMRmQ5Q1ZSNGVZeXFyb2hDdThCVEZWUGRoaGc?oc=5",
-      "sourceName": "NFT Plazas",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (NFT Plazas); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-fec155d0565aa62d6a81",
       "projectId": "base",
       "project": "Base",
@@ -1141,36 +796,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-e16cff9672dcd1967001",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "What is BRETT coin​ and how high can it go by 2030? - AMBCrypto",
-      "status": "Unconfirmed",
-      "date": "2025-07-26",
-      "publishedAt": "2025-07-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTF92a0RpZ2NVN2NPekQ3Tkd0VHdnbnkycWF2OTdXd0h5UUplNGFWYldPTUFiNFdOZTNfOGZmT2JiS29KMjU3cWVVUFBSZVZzTW4xWEFUaHVzNjA5TkdyS2xJRWFzOXo2c1pWS0I1RjBUZEhzZXl6SUlPUms?oc=5",
-      "sourceName": "AMBCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (AMBCrypto); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-8bb730a423eb6c8b9cd2",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Kraken to Integrate $INK Token and Ink Layer-2 Protocols Into Core Products, INK Airdrop to Follow - FF News",
-      "status": "Unconfirmed",
-      "date": "2025-07-24",
-      "publishedAt": "2025-07-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZWJRbzdUSzRreTlFMzdTaWdFN3pSX3NqVlBMdXV1ZVZCNGtaOU1feUlNbXVtRWZyWkZDMTVMZGJJbXUzN0dPUzRCVG9LRWExRHd1eFFqXzZPQlU?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0f4761b3da15050dc34c",
@@ -1203,21 +828,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f51b3ba3cbf5fb0450e9",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken wants to pay users to name its new mascot for the Ink L2 using JokeRace - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-07-04",
-      "publishedAt": "2025-07-04T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLV9YcEVLdlBnLTZ1WTNqamkzdXplb19ob1B2Y05pbVBRZk1VRGVMQWVtclE0UlpQSTkyRUFlZkVacE1Ld3dXLUVpbnRLcjhjWnVJRDRuWlhDNnZJTzN3dHhPNUpFajN2MUFFa3hITk51MGJZbUxOU0k3OGJyYldjNlZsYlpKeGRkQjNvN0V5OFkyRllDVE9Vbzhpcm1kYW9WWVNvTEtlZjd4bTk1ZXp0Y0RqeUxkdEdhQkZRZEQ0Sl9kaVpVVXhmRlB3?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d25fdf1979d03651df8a",
       "projectId": "base",
       "project": "Base",
@@ -1231,21 +841,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5d95e9d077c2f9d633a3",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Kraken’s INK Foundation Airdrop Confirmed: Here’s How to Qualify For Free INK Token - CoinGape",
-      "status": "Unconfirmed",
-      "date": "2025-06-18",
-      "publishedAt": "2025-06-18T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWRFRGhNZ0VabkFxVDJwZGhxYzkwLWI0UGIyamRpV2N6SVd4QjgybkVEOEdwbU04OEhiZkxzYUJjTUFnX3JuUVBLbExKTVNMQ3pndGV1dU04MXNLbWhOWm5YTmlDYjlFRnJhZ1BTYXNYTnJJSU1WUUl4UjJkM09hdXZuWUR2enZyN3p5bGJvZXFqT0Ywa2hiU2pSM1hiRlNub2IyNWUwZUJpZVRLdEhDMA?oc=5",
-      "sourceName": "CoinGape",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-fad30668147f81217087",
@@ -1263,36 +858,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f6d26ced4012041e1ece",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken's Ethereum Layer-2 Ink Network Is Launching a Token - Decrypt",
-      "status": "Unconfirmed",
-      "date": "2025-06-17",
-      "publishedAt": "2025-06-17T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sczRMeTBqbmhFZjU3QUNUX0JWYnNsak5lQldZcHRlZ01xV0VHUEtLcVFUX1dJSzBJWkVBZTNUeWZQaUVwRURyc0g5dTZWWkxubjVLM3lCWGRsVFYxZ0VxalBpWlNFR0RKN3dmQm1fWW5id0RlcTNWNA?oc=5",
-      "sourceName": "Decrypt",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-f8a7518394738cc27b13",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "JPMorgan Chase Says Deposit Token Offers ‘Superior Alternative’ to Stablecoins - PYMNTS.com",
-      "status": "Unconfirmed",
-      "date": "2025-06-17",
-      "publishedAt": "2025-06-17T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTR5QlZ4YUxBaTFnS2l0bU1Fbk9oUDJDUnNDR19IV20tZHctcFplUGh0U3hmcXI0ZnZpS1p0bWJiTFNQVkNicy1jZmotX1FHWTd5eDl6QzFZQ1dtbTBqeHlPSkFIbTE5cjVMZWRzVkQyU3FmUkhlVUJyb0g2aU45dHMzdU5CeHF1cEZrQXN0ai02bHoya1pIa3VLY3daRTZBUk83QTZsaUYxRG90bi1SemJFVUtVc2c?oc=5",
-      "sourceName": "PYMNTS.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-a54c08e23c6f0d52698c",
       "projectId": "base",
       "project": "Base",
@@ -1306,21 +871,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-f2a26d058cb9c86912b6",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Aave goes live on Sony’s Soneium - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2025-06-10",
-      "publishedAt": "2025-06-10T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZmswU1lLYTdyMUsxRy1uY1QwWkVLR1MxWHNJRkc5TVQ0TkdRTGUtZm1MT2I5eGg5cUpCV0VkVC1qWG85aU9xWDlvNXMtYW9wRUh0aUJCVUlib2NSTjUzYWFB?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8ef08fabc39beb4abe15",
@@ -1368,21 +918,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f2dfe124f1c0b7e6e67b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium blockchain to offer tokenized Treasuries, private credit via Plume link - Ledger Insights",
-      "status": "Unconfirmed",
-      "date": "2025-04-30",
-      "publishedAt": "2025-04-30T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFZmbmplNDhjSEg0Ml9LQkN1RF9vOTc4ZU1VSGNWbnVWVllkMlFVN3lfS0prLWEwTm50dDUwREVsQXFsQXBpdGtsUjZ6bHB6d2RkZkg3OVAwSnhBNVlaNlBHbGtJWU5FVEZoVEsza1M1elFEUGMxdW5WMm00OW45b2NhLTc3Wks1eVl4X01MNGxZMGxqVTN3MEF6M1lGTTZLblNmaVN2U1BpUU1wNV9vcGFuSTJrN1E?oc=5",
-      "sourceName": "Ledger Insights",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-f9707eff4e0da6322218",
       "projectId": "base",
       "project": "Base",
@@ -1428,36 +963,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-e5fe31c124a7d3dc63cb",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium blockchain teams up with Animoca Brands - GamesBeat",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDJmWnc4cDN3ZE5FSjJpMlk0aE5EbGZ0eWxFUzlmcWlpWGxCbF83dWxUc29CeHJzSW1maHBTYXVucm9qVmZkUnZCZElsMlk0UnBoRHZ2TEEzRlBYMmVEUWE2d0pmNVFrMUhGNXpnVmFKMW9wV3ZxUFJ1anZQSDFLWVVB?oc=5",
-      "sourceName": "GamesBeat",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-768446623cd29fa41881",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Animoca Brands partners with Soneium by Sony Block Solutions Labs to develop Moca Network’s identity layer and launch San FranTokyo’s anime initiatives on Soneium - Animoca Brands",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT1JsM0NEMHJZclExOVZrWXJRakM1N25QcTVXUVk0YURKd3BDbE1CT1ZFaGJURk9JTWxjM0RvcURZVVNoQmVwRFA2VktTeVBfZFhqUVF2X09ZZlJkalNuMVdjUGFlQmtscVNwU0dQTVBKNllLa1U2Q3VvMWFKeDNJMDE2YUllWXp5a3I4cGxnQnZkTGM1MkFSZ3pkLVpMNEplY015eWVYeEFfdmdRZzdCZXAxYk5VR2pZSFRzQU1oWlE5anFsRTBoR1NGNmF0RVpfODVHU3VCOXB2Tk9QbnBzeGNHMFZsYmoybTdYT2dROG13VzhfMHRMV3VWbkVVa0puY0N0eVJjWkM3b3pwcFNHVWlITi1WUUVwM0p4T0FCT2t0dXhWTTdlS3VJNA?oc=5",
-      "sourceName": "Animoca Brands",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Animoca Brands); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-69abb1ef0bbed2723cea",
       "projectId": "base",
       "project": "Base",
@@ -1486,21 +991,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-b1246c47f6adf44a690f",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Japanese Tech Giants Sony and LINE Join Forces in Blockchain Deal - CoinDesk",
-      "status": "Unconfirmed",
-      "date": "2025-03-12",
-      "publishedAt": "2025-03-12T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRiWmlsS20wd3FoRWV2WWtFZ0t1UXFQMzNVNHkyNGhfLUc0MFkySmE4dUhzS293TFFZTGQwQVd3ZGRTSHZzcERrdGRGZ0xoR01CSm9zR3JyUkR1UUR0UXpYNjNRTXl4R0hWN3p3UWdjaEJtRDJsMXBqQVplTkFjaTl2aVpzZ0V6TG1hWnExYVJING94RUQ1ODRGZW9yYk81ZjMyT2NvNHRpdw?oc=5",
-      "sourceName": "CoinDesk",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinDesk); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0c61ee2749098f218fef",
@@ -1563,36 +1053,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-5cd0cb34bf7604d59c89",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
-      "sourceName": "Digital Music News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-eb2e6dafae692c32686b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Soneium Blockchain Surpasses $45 Million in TVL - games.gg",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRFBMakNTMG1rejFWUkJOYWc2UWx3ci1nWDRKd2gtNEZOczhVdEJqNXVzU2VXNy15MDh5RFZDSzdsb3dCUFM4c0JNX1ZTR2dBQ3hiYmxyOEhVdw?oc=5",
-      "sourceName": "games.gg",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (games.gg); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-1847f492ef95884c66f3",
       "projectId": "base",
       "project": "Base",
@@ -1653,36 +1113,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-8d3d5e5f44034046a003",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase CEO Meets Philippine Finance Chief in Davos to Explore PH Expansion - BitPinas",
-      "status": "Unconfirmed",
-      "date": "2025-01-22",
-      "publishedAt": "2025-01-22T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Q3ptbzNEZER4NXMwUjdwZ1Vkb3Rzb0NZM29UZy1OdWktSnhPanI5RG1sOVBOTU80WGVSekJyVXljbmxYM1J4NVc0OFR4X3I5UVVhNE9hVkp6Mk9TTHZJOTVGcU5wM2JVS28tUmNwdlJvYU1YOGZOQ2FuRHVKc28?oc=5",
-      "sourceName": "BitPinas",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-5ec80fc80ea0029c4ca3",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium Blockchain: Coins, NFTs, Exchanges & More - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2025-01-17",
-      "publishedAt": "2025-01-17T07:49:30Z",
-      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1QlJKb2JJclZfUS1ZVEJOY2ZDVXpPVWN2YlREelRMNGxxb25QZ3BBZGxNNnV3OUtRNVZ1ZmNCVHU3MUtRN1hQNkx3Z1dNRG9IbXJhWk93?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-c95d66f8c6ef9359552a",
       "projectId": "base",
       "project": "Base",
@@ -1698,51 +1128,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-952116bb243f30d2bbc3",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Backlash Over Blacklisting of Meme Coins on Sony’s Soneium Blockchain - CoinMarketCap",
-      "status": "Unconfirmed",
-      "date": "2025-01-14",
-      "publishedAt": "2025-01-14T13:52:11Z",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWhqWHAxMXFYTlFFMkNVZzVicnZHbDREY3R4dXZTdU8wZlR1X0xQLUs3bXozM3R3N1lCZ1VMTDk0dTYzbmhZZHRwbzl0Y3ZRODlzRjlQV0c5TFpUQV81NFNUckVMWFVSTG1yekgyVU96ZWp1OWtDX3JLNFJjRmpsZDBCSE8yWlRiU1pTUTk4TlhuaUR2WGxZcmZaWkpreWV3SlJNR2dmMTVySWRJTFVZ?oc=5",
-      "sourceName": "CoinMarketCap",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinMarketCap); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-8a449df9ec059c7d9006",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium blockchain launches as Sony dives deeper into NFT and crypto space - CryptoSlate",
-      "status": "Unconfirmed",
-      "date": "2025-01-14",
-      "publishedAt": "2025-01-14T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTlwSDFUbzhZekhFWHFqLTRfdGlJLUM1cmNCVkR3eGFGQ1JFZWFPTXBWSWpsVFBQRlRJVXBZYl9hSlJUMXY1bmNXYUNaN3RDNlRidV8tLUdfY1E3YVFXZUdmeGtvWWhCcnBvY2ZENFltOUdPVDV3VTE3aVlhaEd0NVBIaGhaWlcwUlUxMlloalYwZF8wbUpreEgwT0xJcklh?oc=5",
-      "sourceName": "CryptoSlate",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-bbd17af9d001c1b73c4a",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Squidswap Statistics: Markets, Trading Volume & Trust Score - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2025-01-10",
-      "publishedAt": "2025-01-10T10:45:37Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUHloemVqcENFVW5IWXhLQnMtRzJoM0RmNTRhTVE1ci0zbEtxLS1wSHZ5aWNMV2dUSHFFV0oyVVhNV2Z0YTVkR0EzcDRSeFlsS0k0WHM1OXZYTXhW?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-4484ac7184089d77cc14",
       "projectId": "base",
       "project": "Base",
@@ -1756,21 +1141,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-aca3d8414bd5fa11e0bf",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Ink Blockchain: Coins, NFTs, Exchanges & More - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2024-12-20",
-      "publishedAt": "2024-12-20T09:21:50Z",
-      "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91RlpJSnB3RnFxbjVEekNkYjkwQUJyVGt5cjlqdUphNi11SGg3cjBIdW5uQnAzYkszRlhxbkJDYk4xeGtweUVZU3F3ZzJuV2NC?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-653de286c200044124ea",
@@ -1833,51 +1203,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-1e751b1f9c106750b8f0",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken unveils new Ethereum L2 built on Optimism’s Superchain - Blockworks",
-      "status": "Unconfirmed",
-      "date": "2024-10-24",
-      "publishedAt": "2024-10-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pYy1DQnhCQVB3LWNCU3h4bmhuNFp2cnlFT2tKZmxjUHJ1UWFaMGZGaE9KdTFTT2F0VDhsSnFFU2dwSWZLN01zSEtPZ0ZZTFJnU1FZUlBiTm1ZNk9ISF9JWkFDeW5vQ09wakkzcXVMQQ?oc=5",
-      "sourceName": "Blockworks",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-8380ab48038c1dab4668",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken set to launch blockchain ‘ink’ for decentralized finance applications - Dimsum Daily",
-      "status": "Unconfirmed",
-      "date": "2024-10-24",
-      "publishedAt": "2024-10-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlNGYnBzN3BYSUhPc2N6QkxMU1N4SFJ3SVAtRk9ONnZyQUtfeEc4NVdTZ25pVUhRYzRFazVNSUxOYjVoa0JBSzdKcFo2S29Bakg3NnZCR3NsbjhkOFdmNUlXYlVxbUJ5WHV3YXN2eDlKQXFHT2d1VWRVRUl5WnRQOW43SVQ5LUtQcU9DdFlUY1Rkbi1qUVUwbC1BN0xKc0lVTUxSdQ?oc=5",
-      "sourceName": "Dimsum Daily",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-5633ad06a0b2d04e8369",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Vitalik Buterin Applauds Sony’s Ethereum L2 Soneium — ‘Great for Businesses and Users’ - CCN.com",
-      "status": "Unconfirmed",
-      "date": "2024-10-14",
-      "publishedAt": "2024-10-14T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazV5X3dHSEl1N3UyR3NRSXNSMnp0RUhUamtPbEJVZDc3dzNOQkIzOGZpN2dOTGpXVDdHcjJqMU1FU2tMcGp3b0doa0RGSGgyMU8tTWpIVkcwbWZyWUdYYmI3dFd6TjVKcEFTbkp3S2ZkWlhaeVk4SlFBXzBDeDVTUU5UME03RzVlRnRzLUZUSjFCQkQ3VjBoN2o2allxRHhfMkZVM1NaSzJMZjctZWhOR0w3VQ?oc=5",
-      "sourceName": "CCN.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-bfe599cf7e3680937df7",
       "projectId": "base",
       "project": "Base",
@@ -1906,21 +1231,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-4c3bbc826f04c01a0af7",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "What Is Soneium? A Beginner’s Guide To Sony’s Blockchain - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2024-09-20",
-      "publishedAt": "2024-09-20T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTlBQYXZPeVE3OUtJZjg3UVplZDNIZnhQNmQ3dHlWODBqOW9ldGFRM2xjNElXR2V0enp5ejUyTGZQZVBWNnVnYWdBbzJEQjcwUlVGNFRZNGRyNXRBZEFZNWs1aEVtQ1V2SGR3?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8d60aeaa191cc31a4ff6",
@@ -1953,111 +1263,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-4d68b235d1ff0fcd070d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony bets on Web3 with Soneium blockchain and incubation programme - Developer Tech News",
-      "status": "Unconfirmed",
-      "date": "2024-08-28",
-      "publishedAt": "2024-08-28T11:31:54Z",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVJRWE9yNktIZVczWEZBZHg4RXNYckJ4ckFLdnlCbzVSNHlXb2tib1A5M3Q2S3U1LUJTcFpINnBfNFJOT1hBYUt3eGNpcmJUcURkXzBsVzJGZzRYaTFBUjlwWmdIcjNfWkVqaFU3c2RkMTdQWjYwRVJubVpJdWlPeC1TYzh2VmJPbE5oaGtEUVJpcE51Q0liWDNuSQ?oc=5",
-      "sourceName": "Developer Tech News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Developer Tech News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-54f5fd0df2791336947a",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Pyth Network First to Integrate High-Fidelity Price Feed Infrastructure into Sony Group's Soneium Blockchain - PR Newswire",
-      "status": "Unconfirmed",
-      "date": "2024-08-28",
-      "publishedAt": "2024-08-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzF1ZXpFM2hRWkZvTUQ1UVdPbWJZV1hpUjAzcWF2YXBrdmI5bnhGVW5xNnRkZHpIbm9FRVNKbWR1RFpHekZTTEwyRU5QRmpaUjlYc1dPbHJCS1NPMGdrYzRLanlhYThhbkxqRkRWbXJadE5zUWxPRDVGZ2hNM01uN2lpbFloUVdGOEY2M0dRZGZ5YjV1MWE2dXYyTmNjVWJCTzR3ZFJ6NDdCQ2prUzhHRVl0NzB6Y0hmc0lXbkhSNGF6UmR2U2lHVmVSa3FFUDI5aHkwZHpFeXRMUFJSZXlNZGJLMUpqSkplZF9abEQtclBxV1ZrZUE?oc=5",
-      "sourceName": "PR Newswire",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-dc0f4e0b48cc65f7e380",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
-      "sourceName": "BitPinas",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-377f22c41d52940e8ed0",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Rolls Out Testnet for It’s Soneium Blockchain - Binance",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Ul9ONG5wdlU5TkU0bXpJTlYzVUtkdGhYbWR1VFQ0MU1yOGtGZ3lwS1JjTVRJQ3czUWNXbFBNN0hpRlhSXzFrUnNCcW85bVpFbXRQUDVyVlpFRFU3eV9XTFNyX1Z2ZUE?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-173aeb82fe738ffa035b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Announces Development of “Soneium” Blockchain - DIGIT.FYI",
-      "status": "Unconfirmed",
-      "date": "2024-08-23",
-      "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EQ0l6SG1vSVVzYUNvZExlVVpONkxnZS0tX2FSNGhscFQyNVZfZDl2TGlHQ1k3VUc3M3FKcEpidlN2bnZrZ19FTXUybUlMcE5KRm5vYkhZc0Z4RTQyVFVBd20zNWxudnFzNHQxc1JxWUVOd2Q4Nmt1VFZJSQ?oc=5",
-      "sourceName": "DIGIT.FYI",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (DIGIT.FYI); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-c961480f7bfd040c650c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Group and Startale unveil Soneium blockchain to accelerate Web3 innovation - GamesBeat",
-      "status": "Unconfirmed",
-      "date": "2024-08-23",
-      "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDVYYUNlWTc0QklSOEdIVlNXTkkyTV92UGNMY1NCMEM4Q0Q3WHptUDh2amlYd0N6SmFJYUFJdjFyWmxBWEdWanE0LUtKSHlQTUtQcjFxaUVwX0dJWTBkaFR3UFM2dmZtcVpuZUl5eVRnRjRMbnVMMEN2WGo0TTB6WVRZc0V0dUVvazBqQURDdDBURktWUVZXMGhqMmxHbHJreTE5Zw?oc=5",
-      "sourceName": "GamesBeat",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (GamesBeat); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-7a0572e0bda8c1cc9587",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Enters the Blockchain World with Soneium - PhoneWorld",
-      "status": "Unconfirmed",
-      "date": "2024-08-23",
-      "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV8zcFZmNmgycGpscnBJM3BBSEJGUnJwcTNhS0ExVHBDMlFzUG5IVEhhdFBDbzI2OExJTmVsU1I4YTEySnhjcGx4bkJSZXpLUjFKcTZDSXpaREMyQUowREhYekp2MlBhbVN1WlBUUWszNExLUmFEQWlqZnFndmxadzBR?oc=5",
-      "sourceName": "PhoneWorld",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PhoneWorld); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-480374903b4966a9d608",
       "projectId": "base",
       "project": "Base",
@@ -2086,21 +1291,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-1a48707ba52d68229587",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Doodles: Bridging the Future of NFTs with Base and Coinbase - nft culture",
-      "status": "Unconfirmed",
-      "date": "2024-07-31",
-      "publishedAt": "2024-07-31T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEpzSlJ1MTZlWHZ0Um5uV3VsZk5qY3FLb1VaMGVmc2VMMDl1Q0NXWWNqRlQta0wtN1JaZDN6XzZRTGlYeGRBN1lpUUJFaUJSakZqWlZXRUNRTzlOSmFFZ3JRX0NLVU5oTW5yN2dGWkMzcF9QaEVOTDEyVkhyMjhEVTl2NmZQNDh1RVFEQzU2LWFPVU9nTjMtVkhGVdIBowFBVV95cUxOTEh4SWRJRnZLLVM5d2VlX1hnT0Uya3hGMXhDTFJENnpHampYMlNMc3NsMGVrTk1wRXlpTDVpWXNZSXRhYktTZEp0ZmItZldzdDVMVENQTk9FNEdmQUppekZwYTdiajBFeDQ2UE4weWFaZjBURWtJUDJLbmtfY2lMeXRhb29CVEdwb2ZBdkl2QVpxOEFtRkVKUzBqdmtXM2s5WjM0?oc=5",
-      "sourceName": "nft culture",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (nft culture); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-e88f79ae616303806bad",
@@ -2388,36 +1578,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-0b1304b9deba3b63ac6b",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Progresses European Expansion, Secures EU E-Money License - FF News",
-      "status": "Unconfirmed",
-      "date": "2023-09-26",
-      "publishedAt": "2023-09-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlpZ2JIMmg5eFk0R3pleVpmSzBENGFEbG1SZmowQmx3YUVkSnR0UWowOGpfdjJhanNNN3RMTmE4RHFqMlRia1ZDWkVlQjZKaXRyUFdid1A5REMyc0tQbWljV2QwOUtSUVBxUHphS0wya2t2WG1IMzBJZ28zcTd5R0lfLVBLQ3BwVElfV2ZtblY?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-94b3007ff85166c687e3",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "What is Base Blockchain and How Does It Work? - Bitget",
-      "status": "Unconfirmed",
-      "date": "2023-09-25",
-      "publishedAt": "2023-09-25T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YX1hQN01ENmJTSTBfenVHZDhiRTRTY0hWa2dOWTVIbERheWh0TVRzbU9iUG5DeWlxd0kyRDcydEJ2M19OZFRYRE9xczZOc29JRmJOX1lQNHl4ckhfTFJzRTdqWVBvUG1aVEE?oc=5",
-      "sourceName": "Bitget",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-9b09947c2be6cb47d89e",
       "projectId": "base",
       "project": "Base",
@@ -2493,21 +1653,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-d02c60c801a0da8a734d",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "More Than 500 Scam Tokens Detected on Coinbase’s Base Blockchain - PYMNTS.com",
-      "status": "Unconfirmed",
-      "date": "2023-08-16",
-      "publishedAt": "2023-08-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMC15d3pETXZxc0tGeWZ0VnYwUDFwanFwY1FjZnh6M0pLTXBUT2dWZnBvbUlueHJhdVhfOE1HT2piOWVjazd2c09nWjZwanI1YVZXbHdGY2tPWjdaUVJPSUQwWDBBczRVc2lDclAyM1g3ZzVQaWpfeE5ZSXJYQlpEdnU0OVR4NGFIUTlIUFowcERLWTFFbGpudlVQaFR1aGxiS0NtNFVEenhyN1k?oc=5",
-      "sourceName": "PYMNTS.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-68f4335959fa4abfe8b7",
       "projectId": "base",
       "project": "Base",
@@ -2566,21 +1711,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-8be209dd045f3b046a9e",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "opBNB: Funding, Investors, Team and Key Events - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2023-06-22",
-      "publishedAt": "2023-06-22T19:21:38Z",
-      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAweWR4TVh0ZFNPaG9JMU83bHNXbzJfRGFvcGppTHBDMGQwNkx4UU5TdFlHQS12Q2xPcGRUSDYtNHQ4Rm9qdnNMbg?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6f21c907452bfc93fd87",
@@ -2746,21 +1876,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-1ffd3ec16ffeb0dff099",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Project Overview ‹ Invisible Ink - MIT Media Lab",
-      "status": "Unconfirmed",
-      "date": "2016-12-20",
-      "publishedAt": "2016-12-20T06:36:25Z",
-      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SZlNMSUp6SjJKZzBhY1BqMkNrZzY1MFd6em1US2pVMDhMcjk4X3NtcHBxWERvdlJub2xQZjhneDRyc2YxN3lzbWNLcTg3cTZiVGx3b3FBRkxqVzhpczNwbWt4MDlCV19sbGc?oc=5",
-      "sourceName": "MIT Media Lab",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (MIT Media Lab); not an official confirmation. Verify with the project before acting."
     }
   ]
 }
