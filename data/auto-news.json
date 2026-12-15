@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:26:23Z",
+  "updated_at": "2026-12-15T05:06:31Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -31,6 +31,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Cryptonews.net); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-d6d6acfc00b26dd16547",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:39:43Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -348,21 +363,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-70192480a4d067ac58d1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-32ce3c8c0d0b449020b9",
       "projectId": "base",
       "project": "Base",
@@ -511,21 +511,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-4399ff14e0c1a8b72206",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2026-07-21",
-      "publishedAt": "2026-07-21T02:54:42Z",
-      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1d7eff35e7bcbdf33d5a",
@@ -783,21 +768,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-5722be7507b78a7c1c3c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
-      "status": "Unconfirmed",
-      "date": "2026-01-28",
-      "publishedAt": "2026-01-28T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-b7b1f679e527e13623d4",
       "projectId": "base",
       "project": "Base",
@@ -826,6 +796,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-bf97152bca8e695c3838",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Z.ink Airdrop Season O.rigin Open for Active Blockchain Gamers - eGamers.io",
+      "status": "Unconfirmed",
+      "date": "2025-12-17",
+      "publishedAt": "2025-12-17T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFJwVWxDOXBUVy1Yem1tMUF0R1BFcFdEc2FuNDNqSWh2UXR3azFjRDFLY2o0OWtYWjZjcEgtTEVsYXhkWlZBdmFXenU1MTB2U3F4Ui0xQnZuaU9qT1l0alNiOHp0bURlTGUtRUpZYllvU2pEYldjeXVHbFNaeEJ5R3R2aDJMbHlCZnc?oc=5",
+      "sourceName": "eGamers.io",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (eGamers.io); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-60f71fb9f76f2d51d38a",
@@ -1173,21 +1158,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f51b3ba3cbf5fb0450e9",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken wants to pay users to name its new mascot for the Ink L2 using JokeRace - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-07-04",
-      "publishedAt": "2025-07-04T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLV9YcEVLdlBnLTZ1WTNqamkzdXplb19ob1B2Y05pbVBRZk1VRGVMQWVtclE0UlpQSTkyRUFlZkVacE1Ld3dXLUVpbnRLcjhjWnVJRDRuWlhDNnZJTzN3dHhPNUpFajN2MUFFa3hITk51MGJZbUxOU0k3OGJyYldjNlZsYlpKeGRkQjNvN0V5OFkyRllDVE9Vbzhpcm1kYW9WWVNvTEtlZjd4bTk1ZXp0Y0RqeUxkdEdhQkZRZEQ0Sl9kaVpVVXhmRlB3?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d25fdf1979d03651df8a",
       "projectId": "base",
       "project": "Base",
@@ -1398,6 +1368,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-1281879b08957dba15e7",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Animoca Brands Partners With Soneium by Sony Block Solutions Labs to Develop Moca Network’s Identity Layer - FF News",
+      "status": "Unconfirmed",
+      "date": "2025-03-28",
+      "publishedAt": "2025-03-28T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXZWbjFuMFk2T0d5X1ROWEk2NFJ2RGxrS3dYU3ZZcDdGclE5YWVFWXNBWlNjRjdLUlRNRHJ0d2R6djEyMVd2UmpPeU0yeGFfMjVreUs1ZW81Q08tS0JVVlI4WlpjaHpwdDROMzFUNUNVNDVSd3NnTXZWU2d1Z1FCR3BQQW5KdEpxdVAzZUtldnNHYVZaOThuU3N3bW94VFNfWjZFdVhXWXBKYW5pblBYbllFeFpSWUVZZXUwSG5TcmlsaXhFdXllYQ?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-e5fe31c124a7d3dc63cb",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1546,21 +1531,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5cd0cb34bf7604d59c89",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
-      "sourceName": "Digital Music News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-eb2e6dafae692c32686b",
