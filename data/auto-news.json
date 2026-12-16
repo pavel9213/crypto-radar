@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-16T15:23:22Z",
+  "updated_at": "2026-12-16T23:02:41Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-1852fc425179c46b856f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors - CoinDesk",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
+      "sourceName": "CoinDesk",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinDesk); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-d4a4fc96c26076d28620",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "TGE",
+      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:37:53Z",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5",
+      "sourceName": "The Defiant",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-b580d61194fbe6067d77",
       "projectId": "base",
@@ -18,19 +48,19 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-3fb3204e2fd6929ea4de",
-      "projectId": "soneium",
-      "project": "Soneium",
+      "id": "auto-d6d6acfc00b26dd16547",
+      "projectId": "ink",
+      "project": "Ink",
       "category": "News",
-      "title": "Fave launches fan IP licensing platform built on Soneium - Cryptonews.net",
+      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
       "status": "Unconfirmed",
       "date": "2026-12-08",
-      "publishedAt": "2026-12-08T20:34:13Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5",
-      "sourceName": "Cryptonews.net",
+      "publishedAt": "2026-12-08T14:39:43Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
+      "sourceName": "FF News",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (Cryptonews.net); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -346,6 +376,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-8ccbd79ec4c5f349320b",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5",
+      "sourceName": "TradingView",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (TradingView); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-32ce3c8c0d0b449020b9",
@@ -1381,6 +1426,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-0175a89ad0f5b6eaf89d",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Soneium Partners with Animoca Brands to Bring Anime Fans to the Sony-backed Layer 2 - The Defiant",
+      "status": "Unconfirmed",
+      "date": "2025-03-27",
+      "publishedAt": "2025-03-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGZ1UlN2Z00yd1JzSnBUUW44ZHI4SkU4NXVYTjJrcDBkbGk2QkYzZlkxRHYtMWowRF9HaUFlOTFFYlJzT3R3Y19nSmxkZGk4d21telc5TzVWZ3gtTi1TV3NwNlowbDh0cG9KOVUyZHlYdl9aVjRmLThzWldHc2Z1MUUzR1dkNTFPNTJmYmIwdTl1QVdPWTI0cHNrYVlYSFVSR1VvTEJ1N3IyYVdLUnJwYnZ1RkxPQV93ZXd4aklfUTlSQQ?oc=5",
+      "sourceName": "The Defiant",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-69abb1ef0bbed2723cea",
