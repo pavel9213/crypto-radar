@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:43:36Z",
+  "updated_at": "2026-12-16T15:23:22Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -348,21 +348,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-8ccbd79ec4c5f349320b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "BTOB, Lee Chae Yeon and More: K-POP IP Goes Onchain With Sony Crypto - TradingView",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTQ1ZlFoSFIyUHJLcVVmdXBiMjZmaEFqNktwbTdsbDBfcmRvNUprTFQzd0ZEeEJmN2daaVA5dV9UWXRMd3VXalBST0x1RUY2SkdvTHFrNUV4aV8taE5OOTBzLVNTT3FsbUZIN28wYVBJbEpwNFU3dGJVUDRLWjdVLXk2OGM4YUJOVjJNdDBvcmxoLThIdmwxVjNPS3k1VjRvTTRETzkta1lpU2NrVEZpYkFaY3JhS2p4cllvSlVSR1NEY0N2dVE?oc=5",
-      "sourceName": "TradingView",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (TradingView); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-32ce3c8c0d0b449020b9",
       "projectId": "base",
       "project": "Base",
@@ -676,6 +661,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-5707222400c55108db13",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "The Financial Techniques of Crypto Giant Kraken - Binance",
+      "status": "Unconfirmed",
+      "date": "2026-04-19",
+      "publishedAt": "2026-04-19T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVUp5WmZuTm9VYTNoMXNaY05DTkt2UGZOeWlOdWdkTFdoSVVzUUlndFlfQk1qS2RVVERxSGg0RFNSdk1ZVzlaSFF1YmthZ08zbzVOSEhVYkE3aFhJU1RjWkJfR2w?oc=5",
+      "sourceName": "Binance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ed537061cc7dae94fe29",
@@ -1143,21 +1143,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f51b3ba3cbf5fb0450e9",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken wants to pay users to name its new mascot for the Ink L2 using JokeRace - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-07-04",
-      "publishedAt": "2025-07-04T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLV9YcEVLdlBnLTZ1WTNqamkzdXplb19ob1B2Y05pbVBRZk1VRGVMQWVtclE0UlpQSTkyRUFlZkVacE1Ld3dXLUVpbnRLcjhjWnVJRDRuWlhDNnZJTzN3dHhPNUpFajN2MUFFa3hITk51MGJZbUxOU0k3OGJyYldjNlZsYlpKeGRkQjNvN0V5OFkyRllDVE9Vbzhpcm1kYW9WWVNvTEtlZjd4bTk1ZXp0Y0RqeUxkdEdhQkZRZEQ0Sl9kaVpVVXhmRlB3?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d25fdf1979d03651df8a",
       "projectId": "base",
       "project": "Base",
@@ -1171,21 +1156,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5d95e9d077c2f9d633a3",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Kraken’s INK Foundation Airdrop Confirmed: Here’s How to Qualify For Free INK Token - CoinGape",
-      "status": "Unconfirmed",
-      "date": "2025-06-18",
-      "publishedAt": "2025-06-18T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWRFRGhNZ0VabkFxVDJwZGhxYzkwLWI0UGIyamRpV2N6SVd4QjgybkVEOEdwbU04OEhiZkxzYUJjTUFnX3JuUVBLbExKTVNMQ3pndGV1dU04MXNLbWhOWm5YTmlDYjlFRnJhZ1BTYXNYTnJJSU1WUUl4UjJkM09hdXZuWUR2enZyN3p5bGJvZXFqT0Ywa2hiU2pSM1hiRlNub2IyNWUwZUJpZVRLdEhDMA?oc=5",
-      "sourceName": "CoinGape",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-fad30668147f81217087",
@@ -1246,21 +1216,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-f2a26d058cb9c86912b6",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Aave goes live on Sony’s Soneium - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2025-06-10",
-      "publishedAt": "2025-06-10T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZmswU1lLYTdyMUsxRy1uY1QwWkVLR1MxWHNJRkc5TVQ0TkdRTGUtZm1MT2I5eGg5cUpCV0VkVC1qWG85aU9xWDlvNXMtYW9wRUh0aUJCVUlib2NSTjUzYWFB?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8ef08fabc39beb4abe15",
