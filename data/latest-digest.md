@@ -1,22 +1,26 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-17T05:51:15Z
+> Feed updated: 2026-12-17T15:04:25Z
 
 ## Overview
 
-- Total signals: **160**
-- Projects represented: **2**
+- Total signals: **180**
+- Projects represented: **3**
 - Confirmed source-origin items: **125**
-- Unconfirmed items: **35**
+- Unconfirmed items: **55**
 - Rumors: **0**
 
 ## Categories
 
-- News: 155
-- Partnership: 5
+- Airdrop: 4
+- News: 169
+- Partnership: 6
+- TGE: 1
 
 ## Latest signals
 
+- **[Unconfirmed] Ink · TGE · 2026-12-16** — Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant
+  Source: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
@@ -55,8 +59,6 @@
   Source: <https://www.base.org/customers/aave>
 - **[Unconfirmed] Base · News · 2026-10-21** — The Coinbase Bull Case Comes Down to One Very Big Number - 24/7 Wall St.
   Source: <https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFRZS3hEZGdTd3p0SzdSUTlHVVRJVjRNQk1mdjNrVXZmbU9telJRV3pndGdhM0E2YXpERXVnQklMaW9iNTN3SUJjV0RmZHBiWXRUb3ZTWGlSQzNNMVdfNGg5YlAwdXJpZzZFRlJpT0pEOW9sUlA0bjdIQ2ZQb3IxS0NfeHJsSWVFejVfQ1dOTWhLQkxleUM3TVp5cnJhajZXOUE?oc=5>
-- **[Confirmed] Base · News · 2026-10-15** — How Tuyo brought spending and earning together on Base
-  Source: <https://www.base.org/customers/tuyo>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
