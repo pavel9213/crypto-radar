@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-17T15:04:25Z",
+  "updated_at": "2026-12-17T20:33:45Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-6bc03dc759171d23b9fc",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Introducing the Base Post-Quantum Working Group",
+      "status": "Confirmed",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "https://www.base.org/blog/post-quantum-working-group",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
     {
       "id": "auto-d4a4fc96c26076d28620",
       "projectId": "ink",
@@ -573,21 +588,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-29cfc5e301a9bc29ac75",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Agentic AI & ‘crypto’: Chocolate & peanut butter, or nuts & gum? - CoinGeek",
-      "status": "Unconfirmed",
-      "date": "2026-06-16",
-      "publishedAt": "2026-06-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVuY3NyZ2x5N1pYdXpWNVVoY0VUZUpXdjl2NTI0Qkx5Q0QzU2x4NFlFMmFzNXZUbkJ5VVY0NGJ4NUFSZ01RRGdOaW1TYnphYzJTanB5NjUzU2hfdE9aTUprVzh6RHBUb2lVTWI5cEVwYXdLUGtxeWlHUDJta1lPQw?oc=5",
-      "sourceName": "CoinGeek",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-7469873a965276cf139c",
       "projectId": "ink",
       "project": "Ink",
@@ -766,6 +766,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-4ae9992c1ae81999ea7f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "USDC To Become Coinbase’s Biggest Profit Engine, Analysts Sees 7x Upside — Here's Why - CCN.com",
+      "status": "Unconfirmed",
+      "date": "2026-02-24",
+      "publishedAt": "2026-02-24T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yZmswbDhKemdfeGJ6UXRVQjU2YXpZdmd1ZXEwMW5panM1QTIydmg0dFBOU25MS05WVU83ajVFSTVDQXlNZWNiWUdwajJSdjB2RGEtRFRpSi1TcWxOaEp0alJEQUdDUmNiUXpJNWNUaHhhWkExZnl3LTdn?oc=5",
+      "sourceName": "CCN.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bf2c9b94b630e988ad7a",
@@ -1876,6 +1891,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5633ad06a0b2d04e8369",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Vitalik Buterin Applauds Sony’s Ethereum L2 Soneium — ‘Great for Businesses and Users’ - CCN.com",
+      "status": "Unconfirmed",
+      "date": "2024-10-14",
+      "publishedAt": "2024-10-14T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazV5X3dHSEl1N3UyR3NRSXNSMnp0RUhUamtPbEJVZDc3dzNOQkIzOGZpN2dOTGpXVDdHcjJqMU1FU2tMcGp3b0doa0RGSGgyMU8tTWpIVkcwbWZyWUdYYmI3dFd6TjVKcEFTbkp3S2ZkWlhaeVk4SlFBXzBDeDVTUU5UME03RzVlRnRzLUZUSjFCQkQ3VjBoN2o2allxRHhfMkZVM1NaSzJMZjctZWhOR0w3VQ?oc=5",
+      "sourceName": "CCN.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bfe599cf7e3680937df7",
