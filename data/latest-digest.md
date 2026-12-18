@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-18T15:00:02Z
+> Feed updated: 2026-12-18T20:31:19Z
 
 ## Overview
 
-- Total signals: **183**
+- Total signals: **173**
 - Projects represented: **3**
 - Confirmed source-origin items: **126**
-- Unconfirmed items: **57**
+- Unconfirmed items: **47**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 4
-- News: 172
+- Airdrop: 3
+- News: 163
 - Partnership: 7
 
 ## Latest signals
@@ -22,6 +22,8 @@
   Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVh3aTBXblVyaHNUQ1NLeTJwWmJSa0F5aXpEd0NLSERoc0wxaVYyZ1g0bHE1aFk1dHJBNkZhMjJJWlJHZnhrTmZETWZGRW84dWJGY3JzckNCX0RtOHhqVzdHOWpkZVVaXzhCb0NMTHpHc21PUXRJNFpjeWFVNWItNG13?oc=5>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
   Source: <https://www.base.org/blog/post-quantum-working-group>
+- **[Unconfirmed] Soneium · News · 2026-12-11** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
+  Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Cryptonews.net
@@ -56,8 +58,6 @@
   Source: <https://news.google.com/rss/articles/CBMinAFBVV95cUxPVktUbWgyUU9uc1NRVFZlYXZPWXlUajVXdHlocDhiM2VTZ2VSZEVMODhhMUpUZ1U2WDlzWHZzMGhHaGloZkRsRnc5bFVTblg1eXFTY2QzeGJFRkVqdjVVaUk0TnR1QUtjbUM1bDdhdWhyZFpMS1pMRnpXcmQ3V0tmVWRDVmNwVFA5OEZOaVFpcGtqcWxKcVJDejEtMDM?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-10-27** — Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon
   Source: <https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5>
-- **[Unconfirmed] Soneium · News · 2026-10-26** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance
-  Source: <https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
