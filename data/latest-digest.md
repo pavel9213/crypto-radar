@@ -1,28 +1,27 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-18T05:21:57Z
+> Feed updated: 2026-12-18T15:00:02Z
 
 ## Overview
 
-- Total signals: **182**
+- Total signals: **183**
 - Projects represented: **3**
 - Confirmed source-origin items: **126**
-- Unconfirmed items: **56**
+- Unconfirmed items: **57**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 171
-- Partnership: 6
-- TGE: 1
+- News: 172
+- Partnership: 7
 
 ## Latest signals
 
+- **[Unconfirmed] Base · News · 2026-12-18** — Binance Post-Quantum Roadmap: Jan. 31 Deadline - Blockchainreporter
+  Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVh3aTBXblVyaHNUQ1NLeTJwWmJSa0F5aXpEd0NLSERoc0wxaVYyZ1g0bHE1aFk1dHJBNkZhMjJJWlJHZnhrTmZETWZGRW84dWJGY3JzckNCX0RtOHhqVzdHOWpkZVVaXzhCb0NMTHpHc21PUXRJNFpjeWFVNWItNG13?oc=5>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
   Source: <https://www.base.org/blog/post-quantum-working-group>
-- **[Unconfirmed] Ink · TGE · 2026-12-16** — Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant
-  Source: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Cryptonews.net

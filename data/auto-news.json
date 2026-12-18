@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18T05:21:57Z",
+  "updated_at": "2026-12-18T15:00:02Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-be09f6a5314204203ca4",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Binance Post-Quantum Roadmap: Jan. 31 Deadline - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:04:41Z",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVh3aTBXblVyaHNUQ1NLeTJwWmJSa0F5aXpEd0NLSERoc0wxaVYyZ1g0bHE1aFk1dHJBNkZhMjJJWlJHZnhrTmZETWZGRW84dWJGY3JzckNCX0RtOHhqVzdHOWpkZVVaXzhCb0NMTHpHc21PUXRJNFpjeWFVNWItNG13?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-6bc03dc759171d23b9fc",
       "projectId": "base",
@@ -16,21 +31,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-d4a4fc96c26076d28620",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "TGE",
-      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant",
-      "status": "Unconfirmed",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T20:24:29Z",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5",
-      "sourceName": "The Defiant",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -378,6 +378,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-f0f03131e8dffe80dd6d",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Soneium and DayOneDream partner to bring K-pop IP onchain - The Next Web",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2Zyclh0R19NNWROSnFvS1ViX2dZTWI3bHpSYVUyclZCZG9CNVJzd0JsaEowZEdUc2xqNjBDeFFVcEdqeE1ZUGNuVENPaWVOZGlPb1RqcjBZd2g5QllMV0pySUpUbG9EVVkwazRmWXZKR2hBT1NkaHNtbXU4NFNZV3JfLVVHc0Zv?oc=5",
+      "sourceName": "The Next Web",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Next Web); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-8ccbd79ec4c5f349320b",
       "projectId": "soneium",
       "project": "Soneium",
@@ -543,6 +558,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-4399ff14e0c1a8b72206",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2026-07-21",
+      "publishedAt": "2026-07-21T02:54:42Z",
+      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1d7eff35e7bcbdf33d5a",
       "projectId": "base",
       "project": "Base",
@@ -661,21 +691,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-d2a317e65cb8ae9fb1ce",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase Stock Forecast 2040, 2050: How High Can COIN Go? - CoinCodex",
-      "status": "Unconfirmed",
-      "date": "2026-05-15",
-      "publishedAt": "2026-05-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tdXUzSGhnaENIMy1nZmtvVWVlMjRvUG5NQkIwX25udm1SdDRMTTgxM3M0VkpvVnIwd0tYdEcta3lJcE1vTEs1S2JWbU5xcUtHSDZwYTVDOUpEYVJwZE5OV0k0NllGU1dpbWVMZGVPTjNlWDlCR1J3VkVR?oc=5",
-      "sourceName": "CoinCodex",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinCodex); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-7a1562b5423dec0d3f22",
@@ -1458,21 +1473,6 @@
       "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-cab0a563aa6a6eb6a506",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Animoca Brands partners with Soneium by Sony Block Solutions Labs to develop Moca Network’s identity layer and launch San FranTokyo’s anime initiatives on Soneium - Decrypt",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWVBneTNkWWNyNkJ2bUVDZ3dQYUp6YVlDY09GWVdkSldRbnViZkRqZ2tGYUZtQlRIY3oxaW94RUhPOHlEeEs4Q1REV3BTWXZ1dTg4VnIyM0NqUS1MTVBlRUJHY0lHNVVCbEh4RG5iMnNFX2dfVVdWdy1ZX3J4SzdONGZOQ2dhdjJSTDRlVFlDdG5ub2x6MkdISGZxZXA4bDBXVnRHVHF0d2RnYVZUU3dKTmNheHNPblNLZ2xaWTYwUS02allOc0dLelI2VjR3cGJkQTBtRnljSHdTSVYtNjhSWllxMnNJd3FNYUloelNDNk5TakliT1VqX3VTYTRPbmpfRDd6Z3kwb2RQUXptY183TFJRTlM?oc=5",
-      "sourceName": "Decrypt",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-69abb1ef0bbed2723cea",
       "projectId": "base",
       "project": "Base",
@@ -1576,6 +1576,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-5cd0cb34bf7604d59c89",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
+      "status": "Unconfirmed",
+      "date": "2025-02-26",
+      "publishedAt": "2025-02-26T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
+      "sourceName": "Digital Music News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-eb2e6dafae692c32686b",
@@ -1998,21 +2013,6 @@
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-dc0f4e0b48cc65f7e380",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
-      "sourceName": "BitPinas",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-377f22c41d52940e8ed0",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2026,6 +2026,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-dc0f4e0b48cc65f7e380",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Unveils Soneium Blockchain | Weekly News Recap - BitPinas",
+      "status": "Unconfirmed",
+      "date": "2024-08-27",
+      "publishedAt": "2024-08-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZaWRyTGdOeFJwcGxGTzZUZ1NSNkJPN3hBUkhVX1dmeU9oT3dYMGlDYWIzNVpibXQtbEExOFZ3N3E4NmdFN05rRnVyTHdVSnlfSnJDaENIdVV6djVFLTM3aVRiRVdBM3UzYWxieW44S2xjUFE?oc=5",
+      "sourceName": "BitPinas",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-173aeb82fe738ffa035b",
