@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:33:45Z",
+  "updated_at": "2026-12-18T05:21:57Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -46,6 +46,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-3fb3204e2fd6929ea4de",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Fave launches fan IP licensing platform built on Soneium - Cryptonews.net",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5",
+      "sourceName": "Cryptonews.net",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Cryptonews.net); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -1443,6 +1458,21 @@
       "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-cab0a563aa6a6eb6a506",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Animoca Brands partners with Soneium by Sony Block Solutions Labs to develop Moca Network’s identity layer and launch San FranTokyo’s anime initiatives on Soneium - Decrypt",
+      "status": "Unconfirmed",
+      "date": "2025-03-27",
+      "publishedAt": "2025-03-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWVBneTNkWWNyNkJ2bUVDZ3dQYUp6YVlDY09GWVdkSldRbnViZkRqZ2tGYUZtQlRIY3oxaW94RUhPOHlEeEs4Q1REV3BTWXZ1dTg4VnIyM0NqUS1MTVBlRUJHY0lHNVVCbEh4RG5iMnNFX2dfVVdWdy1ZX3J4SzdONGZOQ2dhdjJSTDRlVFlDdG5ub2x6MkdISGZxZXA4bDBXVnRHVHF0d2RnYVZUU3dKTmNheHNPblNLZ2xaWTYwUS02allOc0dLelI2VjR3cGJkQTBtRnljSHdTSVYtNjhSWllxMnNJd3FNYUloelNDNk5TakliT1VqX3VTYTRPbmpfRDd6Z3kwb2RQUXptY183TFJRTlM?oc=5",
+      "sourceName": "Decrypt",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-69abb1ef0bbed2723cea",
       "projectId": "base",
       "project": "Base",
@@ -1668,21 +1698,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-4902f363ca339c070c26",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony launches its Soneium blockchain - Ledger Insights",
-      "status": "Unconfirmed",
-      "date": "2025-01-14",
-      "publishedAt": "2025-01-14T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bkJIdlIxN0RncXlXUEoyaE0xenlZcG5zelRRR2REMXhZRVFrY2ZYcC1uS3VLenVfclcwanBIQU0tYWVmSWdxMXg3US05SFk5ZUFBalJoaElKMGlZUVd3VUhwb09yOFJpdGVyQWFVaFZzbC1TYUdR?oc=5",
-      "sourceName": "Ledger Insights",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-8a449df9ec059c7d9006",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1893,21 +1908,6 @@
       "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-5633ad06a0b2d04e8369",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Vitalik Buterin Applauds Sony’s Ethereum L2 Soneium — ‘Great for Businesses and Users’ - CCN.com",
-      "status": "Unconfirmed",
-      "date": "2024-10-14",
-      "publishedAt": "2024-10-14T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazV5X3dHSEl1N3UyR3NRSXNSMnp0RUhUamtPbEJVZDc3dzNOQkIzOGZpN2dOTGpXVDdHcjJqMU1FU2tMcGp3b0doa0RGSGgyMU8tTWpIVkcwbWZyWUdYYmI3dFd6TjVKcEFTbkp3S2ZkWlhaeVk4SlFBXzBDeDVTUU5UME03RzVlRnRzLUZUSjFCQkQ3VjBoN2o2allxRHhfMkZVM1NaSzJMZjctZWhOR0w3VQ?oc=5",
-      "sourceName": "CCN.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-bfe599cf7e3680937df7",
       "projectId": "base",
       "project": "Base",
@@ -1998,21 +1998,6 @@
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-377f22c41d52940e8ed0",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Rolls Out Testnet for It’s Soneium Blockchain - Binance",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Ul9ONG5wdlU5TkU0bXpJTlYzVUtkdGhYbWR1VFQ0MU1yOGtGZ3lwS1JjTVRJQ3czUWNXbFBNN0hpRlhSXzFrUnNCcW85bVpFbXRQUDVyVlpFRFU3eV9XTFNyX1Z2ZUE?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-dc0f4e0b48cc65f7e380",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2026,6 +2011,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-377f22c41d52940e8ed0",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Rolls Out Testnet for It’s Soneium Blockchain - Binance",
+      "status": "Unconfirmed",
+      "date": "2024-08-27",
+      "publishedAt": "2024-08-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Ul9ONG5wdlU5TkU0bXpJTlYzVUtkdGhYbWR1VFQ0MU1yOGtGZ3lwS1JjTVRJQ3czUWNXbFBNN0hpRlhSXzFrUnNCcW85bVpFbXRQUDVyVlpFRFU3eV9XTFNyX1Z2ZUE?oc=5",
+      "sourceName": "Binance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-173aeb82fe738ffa035b",
