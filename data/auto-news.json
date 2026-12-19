@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19T14:10:10Z",
+  "updated_at": "2026-12-19T19:49:55Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-5eb8bfd2f3d41d4cd8fc",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Tokenomics Revealed: The General-Purpose L2 Playbook Is Over as Kraken Seeks Another Path - PANews",
+      "status": "Unconfirmed",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:30:00Z",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGhCdk9TQW4tUmphN3lyaTZEbTFKRlEwVFE4blhqc0F1WGdSN3B3RUMzYTY3ZUt2REJBb19yTnN6REJ6ZlVFQ05TU3F1b1lFaG1SUC1ubmRPS3RMM3VtVHdQYWNlcTk4c29kUWllS0VJWHN2MGxicHFqMlJtYjg?oc=5",
+      "sourceName": "PANews",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (PANews); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-be09f6a5314204203ca4",
       "projectId": "base",
@@ -61,6 +76,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-2924c05641613cd97503",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Bitcoin Loans: Kraken Launches Onchain Borrowing Against BTC Holdings - Coinpaper",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:11:25Z",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVVaZkJLYks4YmxEdDZIMkNwVk53a25TTzVqLW1CODZNZHdIalI5bEZLLTlHc1RwS3FfVmRVNjBsSkVQa3RVcWpDSHZyRE93Y3ZoSUVTOWxpM1h4TkJMUVRjeWFOVm1mRDBzclZ4eHpuVEk1Q3JoSlpQT18wTlhmZlJ6ME15WnFZQ1ZDZ1BuZWY3Mm9oY2plc0lYcXE?oc=5",
+      "sourceName": "Coinpaper",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coinpaper); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -258,6 +288,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-71d49fdd5d617debccdc",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx",
+      "status": "Unconfirmed",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNendaVllueGtDek5uT1h2YjY0Y2l0bDZhRFBQVXZwVF91VElxaXVMb2FfZnJBNzlYa09OTnllNjRId20wSzlMWU8wbDRPZDE3MmowWFRSZkpqelFjQm81Znl0dy02WGZQcEM4VnVJVnFZakdIUU5xZnAtUzE0SWcxamRzTG9mRWZSVk9PR1ZMSGd5ZXBRdXVkUnlReWQ5VG9xeEg2MV9rV2YzRzY0RmRnRzZpcDhYODFGX2d4YW1Ya1hiQQ?oc=5",
+      "sourceName": "OneBullEx",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-066d138e2926f4ab5f22",
       "projectId": "base",
       "project": "Base",
@@ -301,21 +346,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (grafa.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-06128ce3a8b777ded6a1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon",
-      "status": "Unconfirmed",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5",
-      "sourceName": "HackerNoon",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -783,21 +813,6 @@
       "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-f429c033c978ffbd264c",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase Launches 24/7 Stock Perpetual Futures - Blockchainreporter",
-      "status": "Unconfirmed",
-      "date": "2026-04-13",
-      "publishedAt": "2026-04-13T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXJtUHluNi1Ic05rTVRudEw5QnU0aHF4V3BpbTBkZnlaQzZXX0QzbVZpdEdpNkJ3Q3FIS2VmS1ZCWUtEdnkzekhZTmxveDlhbDU0TDE4Q1BtRW9SY1NOaEh2ajVVNWNtT3k0MmtjaVZucGxmd1NKSEZIYjd4LUZGZXRZSnB4UVo2bkJHMnNoZ1VJSXJibmw4M29ReWM5TG9MVVE1ZjIzUFE?oc=5",
-      "sourceName": "Blockchainreporter",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-5c904f6c256413c00640",
       "projectId": "base",
       "project": "Base",
@@ -1021,6 +1036,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-fb47ad04fb332f08ad50",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "JPMorgan Launches JPM Coin on Base for 24/7 Institutional Payments - FinanceFeeds",
+      "status": "Unconfirmed",
+      "date": "2025-11-12",
+      "publishedAt": "2025-11-12T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcmg5djJaa3JXRFkxQkQ1NXNIV3l1eXpFdWstdXJYTTBvSk9MQld6SXZoa2lFbk9ORmhiM21EeXF4NldDdmJwUWRYeWxUcTRweUc5a0U2V3B2VnYyQTgxTzJHMk13dw?oc=5",
+      "sourceName": "FinanceFeeds",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a64f061f726ad05931b7",
@@ -1923,21 +1953,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-70dbff58930437a7d0e8",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Set to Launch Ink Blockchain, Aims To Disrupt DeFi In 2025 - The Coin Republic",
-      "status": "Unconfirmed",
-      "date": "2024-10-25",
-      "publishedAt": "2024-10-25T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkhYdF95RXFaS0xtZEJhcTJZZWZpc2dMTTg3ZjgyRDFacVZFZFNSXzJBODBGQWtTUUdDQXlLRkxOTmpWV2tTNkVKOUZMUDhzblBhV1ZjQ3piUWdSNWFfb3Zmc2NBcVN5QmZUTTk3NmdhMUs4cF8xNmJvLVV3UkY4U28yYmE1MUw4OGNyYjNXbTNCSmxpcVZzVzR6TEgwNGtUeVV1S1VuRC1aMHFo0gGyAUFVX3lxTFBZenc4ZnU1b3pud3NtQ3JJNTJTbTgwYWltb2RJd2IwaHpwSDVzVTJWNHFxQjNCU3M2ZjhwU29VQTJpNC1kc1dhVWxMcU9xY2prRDlnUHAxelV0QVBsNFRvUVE5VDRneVdVVkFuUnBSQTA5bGM5RHhxNGdiVWhRaEl6T09DcE9TYWNyNU13WE9mVlNiaThTbVotQ3pCb05IZGN2NE9ra2JldDFhWGhvbk0yVlE?oc=5",
-      "sourceName": "The Coin Republic",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Coin Republic); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-1e751b1f9c106750b8f0",
       "projectId": "ink",
       "project": "Ink",
@@ -2056,6 +2071,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-1ef7fd0578009a599805",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Why is Sony Launching Its Own Blockchain Platform? - Technology Magazine",
+      "status": "Unconfirmed",
+      "date": "2024-08-27",
+      "publishedAt": "2024-08-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0ZHdGUxSTRTcEN2Z29NdnhyQ0FDZFlwc0w4SEs4RWxVVmMzUzRMc05NMGRtWmU5RkdyUHBhVnB3c1Y3NnlpUkliT0lEMlJxY0lVeGZ4bnRKejg0QjBsaTdYV3RvbDRtNHhqVmZpSkZiQTNOVVpjVGplZE5SdzMxZktTNFlmUzBRcEs2Y3owWHJwR28?oc=5",
+      "sourceName": "Technology Magazine",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Technology Magazine); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dc0f4e0b48cc65f7e380",
