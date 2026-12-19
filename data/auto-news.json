@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:31:19Z",
+  "updated_at": "2026-12-19T05:11:03Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -16,6 +16,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-77b77997c81003158956",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Base's AI security flywheel",
+      "status": "Confirmed",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "https://www.base.org/blog/ai-security-flywheel",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
       "id": "auto-6bc03dc759171d23b9fc",
@@ -39,8 +54,8 @@
       "category": "News",
       "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
       "status": "Unconfirmed",
-      "date": "2026-12-11",
-      "publishedAt": "2026-12-11T12:32:24Z",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T23:48:35Z",
       "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
       "sourceName": "BeInCrypto",
       "sourceType": "news-index",
@@ -498,6 +513,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-295bc901fe94190c430e",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Chain Guide for Beginners: How to Get Started With Kraken’s Ethereum Layer 2 - Gizmo Times",
+      "status": "Unconfirmed",
+      "date": "2026-08-24",
+      "publishedAt": "2026-08-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRF9TNzc2TE1wc01lRU9ucHBDT0VOSDhqRFplaFduNDdiNWdoTkw2QWkwRU81ZExHcEN4YlM2WGg2N250RzRBS2VEb1NQb0VVNkFHckpTY0hiVGVFOVBTXzNUQzFlYldHaExXWUhIY3pHRnl3QWNvUWUzQ21jM2h1TXYwQWdsdGdpcGgza1F4bnBxdw?oc=5",
+      "sourceName": "Gizmo Times",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Gizmo Times); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-3de6f01df90931a300bd",
       "projectId": "base",
       "project": "Base",
@@ -541,6 +571,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-4399ff14e0c1a8b72206",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2026-07-21",
+      "publishedAt": "2026-07-21T02:54:42Z",
+      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1d7eff35e7bcbdf33d5a",
@@ -1113,21 +1158,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-e0931dce610bd20adc3e",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Zepz and Circle Join Forces to Reimagine Global Remittances with Stablecoin Technology - FF News",
-      "status": "Unconfirmed",
-      "date": "2025-07-27",
-      "publishedAt": "2025-07-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWGNySFEwYWVuRHZFcmt3TEItRGlMbUhBTUZEbVZDd0FrLVJLWXpSaWJ4RmxFQXZyWktPaEEtXzRsSC1rSFNwVkZST0NDaGVOUzg4NXdFbHBYWE5Ea21GTVdVNm9xX2c3RlE?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-e16cff9672dcd1967001",
       "projectId": "base",
       "project": "Base",
@@ -1203,6 +1233,36 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-c02c8cc68cdfc49d8033",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Surge in Activity on Kraken’s Ink Network Ahead of Token Airdrop - ForkLog",
+      "status": "Unconfirmed",
+      "date": "2025-06-23",
+      "publishedAt": "2025-06-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS28xbTQzcjZFdEdOYWJtLVZoWHFMdGdWeFk2UDJXbUtrTW5KVU8yR2pVTkhhYTNKREFPcndaTThPN083c21rSkhZcnR5WTlzTTd3SEdDcE0yeGQ4cFdQb2JBcTlaSjYzOU45S1R1QkNVbFE1RnRoRGw5RkN6RlpVYlRzOFNYczVMNjIyS05SV1A?oc=5",
+      "sourceName": "ForkLog",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5d95e9d077c2f9d633a3",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Kraken’s INK Foundation Airdrop Confirmed: Here’s How to Qualify For Free INK Token - CoinGape",
+      "status": "Unconfirmed",
+      "date": "2025-06-18",
+      "publishedAt": "2025-06-18T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWRFRGhNZ0VabkFxVDJwZGhxYzkwLWI0UGIyamRpV2N6SVd4QjgybkVEOEdwbU04OEhiZkxzYUJjTUFnX3JuUVBLbExKTVNMQ3pndGV1dU04MXNLbWhOWm5YTmlDYjlFRnJhZ1BTYXNYTnJJSU1WUUl4UjJkM09hdXZuWUR2enZyN3p5bGJvZXFqT0Ywa2hiU2pSM1hiRlNub2IyNWUwZUJpZVRLdEhDMA?oc=5",
+      "sourceName": "CoinGape",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-fad30668147f81217087",
       "projectId": "base",
       "project": "Base",
@@ -1216,6 +1276,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f6d26ced4012041e1ece",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken's Ethereum Layer-2 Ink Network Is Launching a Token - Decrypt",
+      "status": "Unconfirmed",
+      "date": "2025-06-17",
+      "publishedAt": "2025-06-17T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sczRMeTBqbmhFZjU3QUNUX0JWYnNsak5lQldZcHRlZ01xV0VHUEtLcVFUX1dJSzBJWkVBZTNUeWZQaUVwRURyc0g5dTZWWkxubjVLM3lCWGRsVFYxZ0VxalBpWlNFR0RKN3dmQm1fWW5id0RlcTNWNA?oc=5",
+      "sourceName": "Decrypt",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f8a7518394738cc27b13",
@@ -1261,6 +1336,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-ca38dd96555d63c65b7d",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "What Is Soneium? Inside Sony’s Layer-2 Blockchain for Web3 - CCN.com",
+      "status": "Unconfirmed",
+      "date": "2025-05-28",
+      "publishedAt": "2025-05-28T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWlMTm14Rlo4aGN1azZNODBCX2lPVk42S3Y0QmxGOVRYdzdyb043WFFsLXVQV0JDdk1SUkhsa1R5bFpoNk5VZFdIRi1pUHNBcV9WR25JSTNVMkwzaWFocEw1Q1NDTDdyY2N1eGF6ZkU4dWtGcHIzR05LTnVoZHdkSVp3VHprUQ?oc=5",
+      "sourceName": "CCN.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ed271ee0576382bd668a",
@@ -1653,6 +1743,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-4902f363ca339c070c26",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony launches its Soneium blockchain - Ledger Insights",
+      "status": "Unconfirmed",
+      "date": "2025-01-14",
+      "publishedAt": "2025-01-14T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bkJIdlIxN0RncXlXUEoyaE0xenlZcG5zelRRR2REMXhZRVFrY2ZYcC1uS3VLenVfclcwanBIQU0tYWVmSWdxMXg3US05SFk5ZUFBalJoaElKMGlZUVd3VUhwb09yOFJpdGVyQWFVaFZzbC1TYUdR?oc=5",
+      "sourceName": "Ledger Insights",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-8a449df9ec059c7d9006",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1728,6 +1833,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-aca3d8414bd5fa11e0bf",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain: Coins, NFTs, Exchanges & More - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2024-12-20",
+      "publishedAt": "2024-12-20T09:21:50Z",
+      "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91RlpJSnB3RnFxbjVEekNkYjkwQUJyVGt5cjlqdUphNi11SGg3cjBIdW5uQnAzYkszRlhxbkJDYk4xeGtweUVZU3F3ZzJuV2NC?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-653de286c200044124ea",
       "projectId": "base",
       "project": "Base",
@@ -1758,6 +1878,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-15f1610c906450c2e23a",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Fraxtal: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2024-12-11",
+      "publishedAt": "2024-12-11T13:12:56Z",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsVlhnN29QeTBmd3Ixd0VxeUJzdF9RQXJBU2ZDQjBDSVQyYS1XTVg5dzExMGJjWURxWDlfZEpkSWlfQXlZWVFSbGV4TQ?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-4f87b8a6006bb6ab08dd",
       "projectId": "base",
       "project": "Base",
@@ -1786,6 +1921,51 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-70dbff58930437a7d0e8",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Set to Launch Ink Blockchain, Aims To Disrupt DeFi In 2025 - The Coin Republic",
+      "status": "Unconfirmed",
+      "date": "2024-10-25",
+      "publishedAt": "2024-10-25T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkhYdF95RXFaS0xtZEJhcTJZZWZpc2dMTTg3ZjgyRDFacVZFZFNSXzJBODBGQWtTUUdDQXlLRkxOTmpWV2tTNkVKOUZMUDhzblBhV1ZjQ3piUWdSNWFfb3Zmc2NBcVN5QmZUTTk3NmdhMUs4cF8xNmJvLVV3UkY4U28yYmE1MUw4OGNyYjNXbTNCSmxpcVZzVzR6TEgwNGtUeVV1S1VuRC1aMHFo0gGyAUFVX3lxTFBZenc4ZnU1b3pud3NtQ3JJNTJTbTgwYWltb2RJd2IwaHpwSDVzVTJWNHFxQjNCU3M2ZjhwU29VQTJpNC1kc1dhVWxMcU9xY2prRDlnUHAxelV0QVBsNFRvUVE5VDRneVdVVkFuUnBSQTA5bGM5RHhxNGdiVWhRaEl6T09DcE9TYWNyNU13WE9mVlNiaThTbVotQ3pCb05IZGN2NE9ra2JldDFhWGhvbk0yVlE?oc=5",
+      "sourceName": "The Coin Republic",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Coin Republic); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-1e751b1f9c106750b8f0",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken unveils new Ethereum L2 built on Optimism’s Superchain - Blockworks",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pYy1DQnhCQVB3LWNCU3h4bmhuNFp2cnlFT2tKZmxjUHJ1UWFaMGZGaE9KdTFTT2F0VDhsSnFFU2dwSWZLN01zSEtPZ0ZZTFJnU1FZUlBiTm1ZNk9ISF9JWkFDeW5vQ09wakkzcXVMQQ?oc=5",
+      "sourceName": "Blockworks",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-8380ab48038c1dab4668",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken set to launch blockchain ‘ink’ for decentralized finance applications - Dimsum Daily",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlNGYnBzN3BYSUhPc2N6QkxMU1N4SFJ3SVAtRk9ONnZyQUtfeEc4NVdTZ25pVUhRYzRFazVNSUxOYjVoa0JBSzdKcFo2S29Bakg3NnZCR3NsbjhkOFdmNUlXYlVxbUJ5WHV3YXN2eDlKQXFHT2d1VWRVRUl5WnRQOW43SVQ5LUtQcU9DdFlUY1Rkbi1qUVUwbC1BN0xKc0lVTUxSdQ?oc=5",
+      "sourceName": "Dimsum Daily",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bfe599cf7e3680937df7",
@@ -1876,21 +2056,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-377f22c41d52940e8ed0",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Rolls Out Testnet for It’s Soneium Blockchain - Binance",
-      "status": "Unconfirmed",
-      "date": "2024-08-27",
-      "publishedAt": "2024-08-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Ul9ONG5wdlU5TkU0bXpJTlYzVUtkdGhYbWR1VFQ0MU1yOGtGZ3lwS1JjTVRJQ3czUWNXbFBNN0hpRlhSXzFrUnNCcW85bVpFbXRQUDVyVlpFRFU3eV9XTFNyX1Z2ZUE?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dc0f4e0b48cc65f7e380",
@@ -2253,21 +2418,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-0b1304b9deba3b63ac6b",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Progresses European Expansion, Secures EU E-Money License - FF News",
-      "status": "Unconfirmed",
-      "date": "2023-09-26",
-      "publishedAt": "2023-09-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlpZ2JIMmg5eFk0R3pleVpmSzBENGFEbG1SZmowQmx3YUVkSnR0UWowOGpfdjJhanNNN3RMTmE4RHFqMlRia1ZDWkVlQjZKaXRyUFdid1A5REMyc0tQbWljV2QwOUtSUVBxUHphS0wya2t2WG1IMzBJZ28zcTd5R0lfLVBLQ3BwVElfV2ZtblY?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-94b3007ff85166c687e3",
       "projectId": "base",
       "project": "Base",
@@ -2596,6 +2746,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-1ffd3ec16ffeb0dff099",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Project Overview ‹ Invisible Ink - MIT Media Lab",
+      "status": "Unconfirmed",
+      "date": "2016-12-20",
+      "publishedAt": "2016-12-20T06:36:25Z",
+      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SZlNMSUp6SjJKZzBhY1BqMkNrZzY1MFd6em1US2pVMDhMcjk4X3NtcHBxWERvdlJub2xQZjhneDRyc2YxN3lzbWNLcTg3cTZiVGx3b3FBRkxqVzhpczNwbWt4MDlCV19sbGc?oc=5",
+      "sourceName": "MIT Media Lab",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (MIT Media Lab); not an official confirmation. Verify with the project before acting."
     }
   ]
 }

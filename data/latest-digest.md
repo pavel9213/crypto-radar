@@ -1,28 +1,30 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-18T20:31:19Z
+> Feed updated: 2026-12-19T05:11:03Z
 
 ## Overview
 
-- Total signals: **173**
+- Total signals: **184**
 - Projects represented: **3**
-- Confirmed source-origin items: **126**
-- Unconfirmed items: **47**
+- Confirmed source-origin items: **127**
+- Unconfirmed items: **57**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 3
-- News: 163
+- Airdrop: 5
+- News: 172
 - Partnership: 7
 
 ## Latest signals
 
 - **[Unconfirmed] Base · News · 2026-12-18** — Binance Post-Quantum Roadmap: Jan. 31 Deadline - Blockchainreporter
   Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVh3aTBXblVyaHNUQ1NLeTJwWmJSa0F5aXpEd0NLSERoc0wxaVYyZ1g0bHE1aFk1dHJBNkZhMjJJWlJHZnhrTmZETWZGRW84dWJGY3JzckNCX0RtOHhqVzdHOWpkZVVaXzhCb0NMTHpHc21PUXRJNFpjeWFVNWItNG13?oc=5>
+- **[Confirmed] Base · News · 2026-12-18** — Base's AI security flywheel
+  Source: <https://www.base.org/blog/ai-security-flywheel>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
   Source: <https://www.base.org/blog/post-quantum-working-group>
-- **[Unconfirmed] Soneium · News · 2026-12-11** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
+- **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
@@ -56,8 +58,6 @@
   Source: <https://news.google.com/rss/articles/CBMif0FVX3lxTE11VkNjdlA3bkh2X3VFZWN3SEVDOEhyaFlhbU9Fai1XeGZMeEtOOUJrdkZjZ0NranFpQV9vNVFEeE92ejl6dHVqclU3dkk2c0hUUHI0MDRxTmpraGJMTDVGakZJNE5yVjc4UC1lNmU3SDA2X0dYM2VzTUFDSVhBVXM?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-10-28** — Sony launches global onchain entertainment incubation programme - grafa.com
   Source: <https://news.google.com/rss/articles/CBMinAFBVV95cUxPVktUbWgyUU9uc1NRVFZlYXZPWXlUajVXdHlocDhiM2VTZ2VSZEVMODhhMUpUZ1U2WDlzWHZzMGhHaGloZkRsRnc5bFVTblg1eXFTY2QzeGJFRkVqdjVVaUk0TnR1QUtjbUM1bDdhdWhyZFpMS1pMRnpXcmQ3V0tmVWRDVmNwVFA5OEZOaVFpcGtqcWxKcVJDejEtMDM?oc=5>
-- **[Unconfirmed] Soneium · News · 2026-10-27** — Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon
-  Source: <https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
