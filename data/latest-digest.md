@@ -1,27 +1,25 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-19T19:49:55Z
+> Feed updated: 2026-12-19T23:00:53Z
 
 ## Overview
 
-- Total signals: **185**
+- Total signals: **175**
 - Projects represented: **3**
 - Confirmed source-origin items: **127**
-- Unconfirmed items: **58**
+- Unconfirmed items: **48**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 5
-- News: 173
+- News: 163
 - Partnership: 7
 
 ## Latest signals
 
 - **[Unconfirmed] Ink · News · 2026-12-19** — Ink Tokenomics Revealed: The General-Purpose L2 Playbook Is Over as Kraken Seeks Another Path - PANews
   Source: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGhCdk9TQW4tUmphN3lyaTZEbTFKRlEwVFE4blhqc0F1WGdSN3B3RUMzYTY3ZUt2REJBb19yTnN6REJ6ZlVFQ05TU3F1b1lFaG1SUC1ubmRPS3RMM3VtVHdQYWNlcTk4c29kUWllS0VJWHN2MGxicHFqMlJtYjg?oc=5>
-- **[Unconfirmed] Base · News · 2026-12-18** — Binance Post-Quantum Roadmap: Jan. 31 Deadline - Blockchainreporter
-  Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVh3aTBXblVyaHNUQ1NLeTJwWmJSa0F5aXpEd0NLSERoc0wxaVYyZ1g0bHE1aFk1dHJBNkZhMjJJWlJHZnhrTmZETWZGRW84dWJGY3JzckNCX0RtOHhqVzdHOWpkZVVaXzhCb0NMTHpHc21PUXRJNFpjeWFVNWItNG13?oc=5>
 - **[Confirmed] Base · News · 2026-12-18** — Base's AI security flywheel
   Source: <https://www.base.org/blog/ai-security-flywheel>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
@@ -58,6 +56,8 @@
   Source: <https://www.base.org/blog/base-batches-004-cohort>
 - **[Unconfirmed] Soneium · News · 2026-10-29** — Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx
   Source: <https://news.google.com/rss/articles/CBMiwgFBVV95cUxNendaVllueGtDek5uT1h2YjY0Y2l0bDZhRFBQVXZwVF91VElxaXVMb2FfZnJBNzlYa09OTnllNjRId20wSzlMWU8wbDRPZDE3MmowWFRSZkpqelFjQm81Znl0dy02WGZQcEM4VnVJVnFZakdIUU5xZnAtUzE0SWcxamRzTG9mRWZSVk9PR1ZMSGd5ZXBRdXVkUnlReWQ5VG9xeEg2MV9rV2YzRzY0RmRnRzZpcDhYODFGX2d4YW1Ya1hiQQ?oc=5>
+- **[Confirmed] Base · News · 2026-10-29** — How Shopify brought stablecoin payments to checkout on Base
+  Source: <https://www.base.org/customers/shopify>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
