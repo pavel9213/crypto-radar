@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:11:03Z",
+  "updated_at": "2026-12-19T14:10:10Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -783,6 +783,21 @@
       "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-f429c033c978ffbd264c",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Coinbase Launches 24/7 Stock Perpetual Futures - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-04-13",
+      "publishedAt": "2026-04-13T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXJtUHluNi1Ic05rTVRudEw5QnU0aHF4V3BpbTBkZnlaQzZXX0QzbVZpdEdpNkJ3Q3FIS2VmS1ZCWUtEdnkzekhZTmxveDlhbDU0TDE4Q1BtRW9SY1NOaEh2ajVVNWNtT3k0MmtjaVZucGxmd1NKSEZIYjd4LUZGZXRZSnB4UVo2bkJHMnNoZ1VJSXJibmw4M29ReWM5TG9MVVE1ZjIzUFE?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-5c904f6c256413c00640",
       "projectId": "base",
       "project": "Base",
@@ -1156,21 +1171,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-e16cff9672dcd1967001",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "What is BRETT coin​ and how high can it go by 2030? - AMBCrypto",
-      "status": "Unconfirmed",
-      "date": "2025-07-26",
-      "publishedAt": "2025-07-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTF92a0RpZ2NVN2NPekQ3Tkd0VHdnbnkycWF2OTdXd0h5UUplNGFWYldPTUFiNFdOZTNfOGZmT2JiS29KMjU3cWVVUFBSZVZzTW4xWEFUaHVzNjA5TkdyS2xJRWFzOXo2c1pWS0I1RjBUZEhzZXl6SUlPUms?oc=5",
-      "sourceName": "AMBCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (AMBCrypto); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0f4761b3da15050dc34c",
@@ -2071,21 +2071,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-173aeb82fe738ffa035b",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Announces Development of “Soneium” Blockchain - DIGIT.FYI",
-      "status": "Unconfirmed",
-      "date": "2024-08-23",
-      "publishedAt": "2024-08-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EQ0l6SG1vSVVzYUNvZExlVVpONkxnZS0tX2FSNGhscFQyNVZfZDl2TGlHQ1k3VUc3M3FKcEpidlN2bnZrZ19FTXUybUlMcE5KRm5vYkhZc0Z4RTQyVFVBd20zNWxudnFzNHQxc1JxWUVOd2Q4Nmt1VFZJSQ?oc=5",
-      "sourceName": "DIGIT.FYI",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (DIGIT.FYI); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-480374903b4966a9d608",
