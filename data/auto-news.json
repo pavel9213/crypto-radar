@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:31:39Z",
+  "updated_at": "2026-12-20T20:04:29Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -693,21 +693,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-7469873a965276cf139c",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken, xStocks, and Ink to Support Incrypted Conference 2026 - Incrypted",
-      "status": "Unconfirmed",
-      "date": "2026-06-06",
-      "publishedAt": "2026-06-06T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2kzNXgtX21JWlZ0S29fS29iVlhlX1hEeksxNnVPWWUxTnhfMUx1Z01aMURHMTJ1REhBQ01EMXhvWGc1MWd5bUNWUDhhNnV2V05OdW11TVNOOTlfRFhKallmUHZ5UXA3d1JERDJMWUJZQjFYQlJleU1XdlBBcUY2REIzVEhIVk55UGtIZ0p3?oc=5",
-      "sourceName": "Incrypted",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-6dd9d72e893ae716affd",
       "projectId": "base",
       "project": "Base",
@@ -751,6 +736,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-7a1562b5423dec0d3f22",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "How to Farm the Base Airdrop in 2026: A Step-by-Step Guide - Bitget",
+      "status": "Unconfirmed",
+      "date": "2026-05-12",
+      "publishedAt": "2026-05-12T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITUlYekpPcTBuM1ROQWtvVC1IQ242UVJpbFJuTllLOUFHaTM2ano4Nm5BdnZLNWlpS0E5RWlRRUtRaEZjejE1U29zRmVLVW9lbjB4UV9IR3BkMlZPVWc?oc=5",
+      "sourceName": "Bitget",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-7a05f46b5ac7d5f23db3",
@@ -1036,6 +1036,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-66a61bbcdda193271a19",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Japan's Startale unveils super-app for Sony's Soneium blockchain ecosystem - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-11-11",
+      "publishedAt": "2025-11-11T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZDWFVUM2JjLXlSTnItRWZjQ1A1LU9TRTFUQ1VwWnNBYlhEY2pXZDU4dm85QUp0WE1NaGlqdGhsOGJrd1FHOXNKWFJweFV4b1hQYVFIajZUZUlFTFF2X2VEVlRHelJqSWtPQUFZelJpV1VvNWtwU3pHYmpGN0hMdGtGR1ZvbVZFVnFNa3M5WWdkdjV1Umc?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a64f061f726ad05931b7",
@@ -1773,6 +1788,21 @@
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-8a449df9ec059c7d9006",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Soneium blockchain launches as Sony dives deeper into NFT and crypto space - CryptoSlate",
+      "status": "Unconfirmed",
+      "date": "2025-01-14",
+      "publishedAt": "2025-01-14T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTlwSDFUbzhZekhFWHFqLTRfdGlJLUM1cmNCVkR3eGFGQ1JFZWFPTXBWSWpsVFBQRlRJVXBZYl9hSlJUMXY1bmNXYUNaN3RDNlRidV8tLUdfY1E3YVFXZUdmeGtvWWhCcnBvY2ZENFltOUdPVDV3VTE3aVlhaEd0NVBIaGhaWlcwUlUxMlloalYwZF8wbUpreEgwT0xJcklh?oc=5",
+      "sourceName": "CryptoSlate",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-952116bb243f30d2bbc3",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2208,6 +2238,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-55c1f933433cb8e2dbfc",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "#nft Community Insights & Market Sentiment | Binance Square - Binance",
+      "status": "Unconfirmed",
+      "date": "2024-03-17",
+      "publishedAt": "2024-03-17T10:56:39Z",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeWxBc2MtUnBXMVZZSWJBX2pRWGtVNnlFRjBmRU9DdzJxR3p4UkdJemxrZUFoVTNXeWYyWXNMaVdmVklWbnhkTGMyTWF0NElvVnZZVHpubXA?oc=5",
+      "sourceName": "Binance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-fb91f1337a1d61cf9950",
       "projectId": "base",
       "project": "Base",
@@ -2401,21 +2446,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-0b1304b9deba3b63ac6b",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Progresses European Expansion, Secures EU E-Money License - FF News",
-      "status": "Unconfirmed",
-      "date": "2023-09-26",
-      "publishedAt": "2023-09-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlpZ2JIMmg5eFk0R3pleVpmSzBENGFEbG1SZmowQmx3YUVkSnR0UWowOGpfdjJhanNNN3RMTmE4RHFqMlRia1ZDWkVlQjZKaXRyUFdid1A5REMyc0tQbWljV2QwOUtSUVBxUHphS0wya2t2WG1IMzBJZ28zcTd5R0lfLVBLQ3BwVElfV2ZtblY?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-94b3007ff85166c687e3",
