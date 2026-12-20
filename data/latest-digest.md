@@ -1,25 +1,25 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-19T23:00:53Z
+> Feed updated: 2026-12-20T04:58:47Z
 
 ## Overview
 
-- Total signals: **175**
+- Total signals: **186**
 - Projects represented: **3**
 - Confirmed source-origin items: **127**
-- Unconfirmed items: **48**
+- Unconfirmed items: **59**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 5
-- News: 163
+- Airdrop: 4
+- News: 175
 - Partnership: 7
 
 ## Latest signals
 
-- **[Unconfirmed] Ink · News · 2026-12-19** — Ink Tokenomics Revealed: The General-Purpose L2 Playbook Is Over as Kraken Seeks Another Path - PANews
-  Source: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGhCdk9TQW4tUmphN3lyaTZEbTFKRlEwVFE4blhqc0F1WGdSN3B3RUMzYTY3ZUt2REJBb19yTnN6REJ6ZlVFQ05TU3F1b1lFaG1SUC1ubmRPS3RMM3VtVHdQYWNlcTk4c29kUWllS0VJWHN2MGxicHFqMlJtYjg?oc=5>
+- **[Unconfirmed] Base · News · 2026-12-19** — Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter
+  Source: <https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-18** — Base's AI security flywheel
   Source: <https://www.base.org/blog/ai-security-flywheel>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
