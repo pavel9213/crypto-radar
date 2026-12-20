@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:58:47Z",
+  "updated_at": "2026-12-20T14:31:39Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -91,6 +91,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-d6d6acfc00b26dd16547",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:39:43Z",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-3fb3204e2fd6929ea4de",
@@ -766,21 +781,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5707222400c55108db13",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "The Financial Techniques of Crypto Giant Kraken - Binance",
-      "status": "Unconfirmed",
-      "date": "2026-04-19",
-      "publishedAt": "2026-04-19T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVUp5WmZuTm9VYTNoMXNaY05DTkt2UGZOeWlOdWdkTFdoSVVzUUlndFlfQk1qS2RVVERxSGg0RFNSdk1ZVzlaSFF1YmthZ08zbzVOSEhVYkE3aFhJU1RjWkJfR2w?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ed537061cc7dae94fe29",
@@ -1473,21 +1473,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-1281879b08957dba15e7",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Animoca Brands Partners With Soneium by Sony Block Solutions Labs to Develop Moca Network’s Identity Layer - FF News",
-      "status": "Unconfirmed",
-      "date": "2025-03-28",
-      "publishedAt": "2025-03-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXZWbjFuMFk2T0d5X1ROWEk2NFJ2RGxrS3dYU3ZZcDdGclE5YWVFWXNBWlNjRjdLUlRNRHJ0d2R6djEyMVd2UmpPeU0yeGFfMjVreUs1ZW81Q08tS0JVVlI4WlpjaHpwdDROMzFUNUNVNDVSd3NnTXZWU2d1Z1FCR3BQQW5KdEpxdVAzZUtldnNHYVZaOThuU3N3bW94VFNfWjZFdVhXWXBKYW5pblBYbllFeFpSWUVZZXUwSG5TcmlsaXhFdXllYQ?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-e5fe31c124a7d3dc63cb",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1786,21 +1771,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-8a449df9ec059c7d9006",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium blockchain launches as Sony dives deeper into NFT and crypto space - CryptoSlate",
-      "status": "Unconfirmed",
-      "date": "2025-01-14",
-      "publishedAt": "2025-01-14T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTlwSDFUbzhZekhFWHFqLTRfdGlJLUM1cmNCVkR3eGFGQ1JFZWFPTXBWSWpsVFBQRlRJVXBZYl9hSlJUMXY1bmNXYUNaN3RDNlRidV8tLUdfY1E3YVFXZUdmeGtvWWhCcnBvY2ZENFltOUdPVDV3VTE3aVlhaEd0NVBIaGhaWlcwUlUxMlloalYwZF8wbUpreEgwT0xJcklh?oc=5",
-      "sourceName": "CryptoSlate",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoSlate); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-952116bb243f30d2bbc3",

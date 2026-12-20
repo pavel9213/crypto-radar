@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-20T04:58:47Z
+> Feed updated: 2026-12-20T14:31:39Z
 
 ## Overview
 
-- Total signals: **186**
+- Total signals: **184**
 - Projects represented: **3**
 - Confirmed source-origin items: **127**
-- Unconfirmed items: **59**
+- Unconfirmed items: **57**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 175
+- News: 173
 - Partnership: 7
 
 ## Latest signals
@@ -30,6 +30,8 @@
   Source: <https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVVaZkJLYks4YmxEdDZIMkNwVk53a25TTzVqLW1CODZNZHdIalI5bEZLLTlHc1RwS3FfVmRVNjBsSkVQa3RVcWpDSHZyRE93Y3ZoSUVTOWxpM1h4TkJMUVRjeWFOVm1mRDBzclZ4eHpuVEk1Q3JoSlpQT18wTlhmZlJ6ME15WnFZQ1ZDZ1BuZWY3Mm9oY2plc0lYcXE?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
+- **[Unconfirmed] Ink · News · 2026-12-08** — BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News
+  Source: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Cryptonews.net
   Source: <https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
@@ -56,8 +58,6 @@
   Source: <https://www.base.org/blog/base-batches-004-cohort>
 - **[Unconfirmed] Soneium · News · 2026-10-29** — Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx
   Source: <https://news.google.com/rss/articles/CBMiwgFBVV95cUxNendaVllueGtDek5uT1h2YjY0Y2l0bDZhRFBQVXZwVF91VElxaXVMb2FfZnJBNzlYa09OTnllNjRId20wSzlMWU8wbDRPZDE3MmowWFRSZkpqelFjQm81Znl0dy02WGZQcEM4VnVJVnFZakdIUU5xZnAtUzE0SWcxamRzTG9mRWZSVk9PR1ZMSGd5ZXBRdXVkUnlReWQ5VG9xeEg2MV9rV2YzRzY0RmRnRzZpcDhYODFGX2d4YW1Ya1hiQQ?oc=5>
-- **[Confirmed] Base · News · 2026-10-29** — How Shopify brought stablecoin payments to checkout on Base
-  Source: <https://www.base.org/customers/shopify>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
