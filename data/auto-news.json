@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-21T05:39:11Z",
+  "updated_at": "2026-12-21T17:54:47Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-0765fac15f4995dc3436",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "How Steakhouse Financial curates onchain lending on Base",
+      "status": "Confirmed",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "https://www.base.org/customers/steakhouse-financial",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-ce49a70da8be982e9756",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
+      "status": "Unconfirmed",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T09:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
+      "sourceName": "Crypto Economy",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-29a5d2554716d74c624f",
       "projectId": "base",
@@ -421,6 +451,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f0f03131e8dffe80dd6d",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Soneium and DayOneDream partner to bring K-pop IP onchain - The Next Web",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2Zyclh0R19NNWROSnFvS1ViX2dZTWI3bHpSYVUyclZCZG9CNVJzd0JsaEowZEdUc2xqNjBDeFFVcEdqeE1ZUGNuVENPaWVOZGlPb1RqcjBZd2g5QllMV0pySUpUbG9EVVkwazRmWXZKR2hBT1NkaHNtbXU4NFNZV3JfLVVHc0Zv?oc=5",
+      "sourceName": "The Next Web",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Next Web); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8ccbd79ec4c5f349320b",
@@ -993,6 +1038,21 @@
       "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-66a61bbcdda193271a19",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Japan's Startale unveils super-app for Sony's Soneium blockchain ecosystem - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-11-11",
+      "publishedAt": "2025-11-11T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZDWFVUM2JjLXlSTnItRWZjQ1A1LU9TRTFUQ1VwWnNBYlhEY2pXZDU4dm85QUp0WE1NaGlqdGhsOGJrd1FHOXNKWFJweFV4b1hQYVFIajZUZUlFTFF2X2VEVlRHelJqSWtPQUFZelJpV1VvNWtwU3pHYmpGN0hMdGtGR1ZvbVZFVnFNa3M5WWdkdjV1Umc?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-a64f061f726ad05931b7",
       "projectId": "base",
       "project": "Base",
@@ -1351,6 +1411,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-9fb83723c0a9713c1e88",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-04-30",
+      "publishedAt": "2025-04-30T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f2dfe124f1c0b7e6e67b",
@@ -1981,6 +2056,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (PR Newswire); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-c22b4d2b2f83e5979015",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Pictures and Music to Help Launch Incubator for Web3 Push - The Hollywood Reporter",
+      "status": "Unconfirmed",
+      "date": "2024-08-27",
+      "publishedAt": "2024-08-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzlNVE9RRnFkVjRhQ0pHN2pid0pwSk1jVkxLRTlJTGJUUXZPc2xqSTdSWWQ2aTRKWF8wamwtNXFZMnhsdUp3UXBfSjZZcUQwMzByM1Q1aVZYRDJXQlJnVkdualZtWll1dkdCdC1MX0tqS0hkMktISnE2Ti1aQ2hDLXZKcFpicy1EZ3A0U1ZId0c4QTE1RkhPQi1rZV9NVVBBeG1PMlVVa0J3cWRKaTVHbUp2bWNhaThHdjczNU5fY2w?oc=5",
+      "sourceName": "The Hollywood Reporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Hollywood Reporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1ef7fd0578009a599805",
