@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:33:36Z",
+  "updated_at": "2026-12-21T05:39:11Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -421,21 +421,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-f0f03131e8dffe80dd6d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Soneium and DayOneDream partner to bring K-pop IP onchain - The Next Web",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV2Zyclh0R19NNWROSnFvS1ViX2dZTWI3bHpSYVUyclZCZG9CNVJzd0JsaEowZEdUc2xqNjBDeFFVcEdqeE1ZUGNuVENPaWVOZGlPb1RqcjBZd2g5QllMV0pySUpUbG9EVVkwazRmWXZKR2hBT1NkaHNtbXU4NFNZV3JfLVVHc0Zv?oc=5",
-      "sourceName": "The Next Web",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Next Web); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8ccbd79ec4c5f349320b",
@@ -1068,6 +1053,21 @@
       "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-1def45c7c167448c4c60",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Coinbase-incubated Base network 'beginning to explore' native token, creator Jesse Pollak says - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-09-15",
+      "publishedAt": "2025-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWGRPdGdCemRWeG1CejdXQ1NSVUJNUVFtRTN5T1AwUUVGbU1yTzQ5dV9CV1RZUFM4NGVyYnZnYloxSnFBSzY5WHRDSUVWNFotczhxQmd5RXZyd1Q5Znc2SmFJRzR5N2dJTnpIanY1QTAtWV9CZG5hYnM4aEpMVTB4Z3E5Yl82eUswNUl4MzNuN1l6a2ZLTXdnYUpqMlVQUFJzbUFTT3MzWklfRDVvcVBJOU1RQk9rUEVrUlhfQjAwWXZUN3QzXzJJV1FOS1phaGlXZ2VfdHdmeXRHZG1UbFZyb2VkRQ?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-b6da4f33473e97fd05fb",
       "projectId": "base",
       "project": "Base",
@@ -1321,21 +1321,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-ca38dd96555d63c65b7d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "What Is Soneium? Inside Sony’s Layer-2 Blockchain for Web3 - CCN.com",
-      "status": "Unconfirmed",
-      "date": "2025-05-28",
-      "publishedAt": "2025-05-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWlMTm14Rlo4aGN1azZNODBCX2lPVk42S3Y0QmxGOVRYdzdyb043WFFsLXVQV0JDdk1SUkhsa1R5bFpoNk5VZFdIRi1pUHNBcV9WR25JSTNVMkwzaWFocEw1Q1NDTDdyY2N1eGF6ZkU4dWtGcHIzR05LTnVoZHdkSVp3VHprUQ?oc=5",
-      "sourceName": "CCN.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CCN.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ed271ee0576382bd668a",
@@ -2386,21 +2371,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-0b1304b9deba3b63ac6b",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Progresses European Expansion, Secures EU E-Money License - FF News",
-      "status": "Unconfirmed",
-      "date": "2023-09-26",
-      "publishedAt": "2023-09-26T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlpZ2JIMmg5eFk0R3pleVpmSzBENGFEbG1SZmowQmx3YUVkSnR0UWowOGpfdjJhanNNN3RMTmE4RHFqMlRia1ZDWkVlQjZKaXRyUFdid1A5REMyc0tQbWljV2QwOUtSUVBxUHphS0wya2t2WG1IMzBJZ28zcTd5R0lfLVBLQ3BwVElfV2ZtblY?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-94b3007ff85166c687e3",
