@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-21T17:54:47Z",
+  "updated_at": "2026-12-22T02:08:49Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-ce49a70da8be982e9756",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
+      "status": "Unconfirmed",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:55:27Z",
+      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
+      "sourceName": "Crypto Economy",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-0765fac15f4995dc3436",
       "projectId": "base",
@@ -16,21 +31,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-ce49a70da8be982e9756",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
-      "status": "Unconfirmed",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T09:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
-      "sourceName": "Crypto Economy",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-29a5d2554716d74c624f",
@@ -91,6 +91,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-2924c05641613cd97503",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Bitcoin Loans: Kraken Launches Onchain Borrowing Against BTC Holdings - Coinpaper",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:11:25Z",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVVaZkJLYks4YmxEdDZIMkNwVk53a25TTzVqLW1CODZNZHdIalI5bEZLLTlHc1RwS3FfVmRVNjBsSkVQa3RVcWpDSHZyRE93Y3ZoSUVTOWxpM1h4TkJMUVRjeWFOVm1mRDBzclZ4eHpuVEk1Q3JoSlpQT18wTlhmZlJ6ME15WnFZQ1ZDZ1BuZWY3Mm9oY2plc0lYcXE?oc=5",
+      "sourceName": "Coinpaper",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coinpaper); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -363,19 +378,19 @@
       "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-f19e1502b987ed8fa96c",
+      "id": "auto-06128ce3a8b777ded6a1",
       "projectId": "soneium",
       "project": "Soneium",
       "category": "News",
-      "title": "Sony launches global onchain entertainment incubation programme - grafa.com",
+      "title": "Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon",
       "status": "Unconfirmed",
-      "date": "2026-10-28",
-      "publishedAt": "2026-10-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVktUbWgyUU9uc1NRVFZlYXZPWXlUajVXdHlocDhiM2VTZ2VSZEVMODhhMUpUZ1U2WDlzWHZzMGhHaGloZkRsRnc5bFVTblg1eXFTY2QzeGJFRkVqdjVVaUk0TnR1QUtjbUM1bDdhdWhyZFpMS1pMRnpXcmQ3V0tmVWRDVmNwVFA5OEZOaVFpcGtqcWxKcVJDejEtMDM?oc=5",
-      "sourceName": "grafa.com",
+      "date": "2026-10-27",
+      "publishedAt": "2026-10-27T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5",
+      "sourceName": "HackerNoon",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (grafa.com); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -526,6 +541,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-a631e08ef1de8cf8a103",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Introduces Yield-Earning Vaults for Tokenized Nvidia (NVDA) Shares and ETFs - Blockonomi",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0pIcGNYdVlzRlppMF9HdjM3UVYyUDRpR3pNR2JGRmNqUUxsLUc3LXZNM3RMVkZ3SUpzc3g3dW8wYkFzazVTTUh6a3lRcXNDTUdWSlZPM2RXZE1pTml6U0dqMjlqY21teTZtaklOR2pFaWctelFtX25TTFVjZjFCVXZxVEI1RWd4NEYwYWtWc2NsOFpQRk5jUk51UU94bkp3QkJBNm1CSQ?oc=5",
+      "sourceName": "Blockonomi",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -1212,6 +1242,21 @@
       "date": "2025-07-27",
       "publishedAt": "2025-07-27T07:00:00Z",
       "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWGNySFEwYWVuRHZFcmt3TEItRGlMbUhBTUZEbVZDd0FrLVJLWXpSaWJ4RmxFQXZyWktPaEEtXzRsSC1rSFNwVkZST0NDaGVOUzg4NXdFbHBYWE5Ea21GTVdVNm9xX2c3RlE?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-8bb730a423eb6c8b9cd2",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Kraken to Integrate $INK Token and Ink Layer-2 Protocols Into Core Products, INK Airdrop to Follow - FF News",
+      "status": "Unconfirmed",
+      "date": "2025-07-24",
+      "publishedAt": "2025-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZWJRbzdUSzRreTlFMzdTaWdFN3pSX3NqVlBMdXV1ZVZCNGtaOU1feUlNbXVtRWZyWkZDMTVMZGJJbXUzN0dPUzRCVG9LRWExRHd1eFFqXzZPQlU?oc=5",
       "sourceName": "FF News",
       "sourceType": "news-index",
       "automatic": true,
@@ -2251,21 +2296,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-55c1f933433cb8e2dbfc",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "#nft Community Insights & Market Sentiment | Binance Square - Binance",
-      "status": "Unconfirmed",
-      "date": "2024-03-17",
-      "publishedAt": "2024-03-17T10:56:39Z",
-      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeWxBc2MtUnBXMVZZSWJBX2pRWGtVNnlFRjBmRU9DdzJxR3p4UkdJemxrZUFoVTNXeWYyWXNMaVdmVklWbnhkTGMyTWF0NElvVnZZVHpubXA?oc=5",
-      "sourceName": "Binance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-fb91f1337a1d61cf9950",
