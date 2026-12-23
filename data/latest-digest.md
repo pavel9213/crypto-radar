@@ -1,25 +1,23 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-22T19:18:59Z
+> Feed updated: 2026-12-23T00:29:01Z
 
 ## Overview
 
-- Total signals: **194**
+- Total signals: **178**
 - Projects represented: **3**
 - Confirmed source-origin items: **128**
-- Unconfirmed items: **66**
+- Unconfirmed items: **50**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 5
-- News: 181
+- Airdrop: 4
+- News: 166
 - Partnership: 8
 
 ## Latest signals
 
-- **[Unconfirmed] Ink · News · 2026-12-21** — Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy
-  Source: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5>
 - **[Confirmed] Base · News · 2026-12-21** — How Steakhouse Financial curates onchain lending on Base
   Source: <https://www.base.org/customers/steakhouse-financial>
 - **[Unconfirmed] Base · News · 2026-12-19** — Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter
@@ -44,8 +42,6 @@
   Source: <https://www.base.org/blog/post-quantum-roadmap>
 - **[Confirmed] Base · News · 2026-12-04** — This Week on Base: Tokenized stocks, B20, and milestones
   Source: <https://www.base.org/blog/weekly-update-2026-12-04>
-- **[Unconfirmed] Ink · News · 2026-12-03** — Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News
-  Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5>
 - **[Confirmed] Base · News · 2026-12-01** — How Bankr helps builders launch and fund projects on Base
   Source: <https://www.base.org/customers/bankr>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
@@ -58,6 +54,10 @@
   Source: <https://www.base.org/customers/exa>
 - **[Confirmed] Base · News · 2026-11-05** — Introducing Base Denim
   Source: <https://www.base.org/blog/denim>
+- **[Confirmed] Base · News · 2026-11-04** — How Spiko makes yield universal on Base
+  Source: <https://www.base.org/customers/spiko>
+- **[Confirmed] Base · News · 2026-11-03** — Meet the Base Batches 004 cohort
+  Source: <https://www.base.org/blog/base-batches-004-cohort>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
