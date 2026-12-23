@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-23T11:28:20Z
+> Feed updated: 2026-12-23T18:58:56Z
 
 ## Overview
 
-- Total signals: **193**
+- Total signals: **194**
 - Projects represented: **3**
-- Confirmed source-origin items: **128**
+- Confirmed source-origin items: **129**
 - Unconfirmed items: **65**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 5
-- News: 180
+- News: 181
 - Partnership: 8
 
 ## Latest signals
@@ -28,6 +28,8 @@
   Source: <https://www.base.org/blog/ai-security-flywheel>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
   Source: <https://www.base.org/blog/post-quantum-working-group>
+- **[Confirmed] Base · News · 2026-12-17** — What we shipped in 2026
+  Source: <https://www.base.org/chain/2026>
 - **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-12-10** — Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust
@@ -56,8 +58,6 @@
   Source: <https://www.base.org/customers/wintermute>
 - **[Confirmed] Base · News · 2026-11-12** — How Exa lets AI agents buy search on demand
   Source: <https://www.base.org/customers/exa>
-- **[Confirmed] Base · News · 2026-11-05** — Introducing Base Denim
-  Source: <https://www.base.org/blog/denim>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
