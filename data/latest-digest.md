@@ -1,23 +1,25 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-23T00:29:01Z
+> Feed updated: 2026-12-23T11:28:20Z
 
 ## Overview
 
-- Total signals: **178**
+- Total signals: **193**
 - Projects represented: **3**
 - Confirmed source-origin items: **128**
-- Unconfirmed items: **50**
+- Unconfirmed items: **65**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 4
-- News: 166
+- Airdrop: 5
+- News: 180
 - Partnership: 8
 
 ## Latest signals
 
+- **[Unconfirmed] Ink · News · 2026-12-21** — Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy
+  Source: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5>
 - **[Confirmed] Base · News · 2026-12-21** — How Steakhouse Financial curates onchain lending on Base
   Source: <https://www.base.org/customers/steakhouse-financial>
 - **[Unconfirmed] Base · News · 2026-12-19** — Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter
@@ -32,16 +34,18 @@
   Source: <https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
+- **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
+  Source: <https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5>
 - **[Unconfirmed] Ink · News · 2026-12-08** — BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News
   Source: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5>
-- **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Cryptonews.net
-  Source: <https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
   Source: <https://www.base.org/customers/venice>
 - **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027
   Source: <https://www.base.org/blog/post-quantum-roadmap>
 - **[Confirmed] Base · News · 2026-12-04** — This Week on Base: Tokenized stocks, B20, and milestones
   Source: <https://www.base.org/blog/weekly-update-2026-12-04>
+- **[Unconfirmed] Ink · News · 2026-12-03** — Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News
+  Source: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5>
 - **[Confirmed] Base · News · 2026-12-01** — How Bankr helps builders launch and fund projects on Base
   Source: <https://www.base.org/customers/bankr>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
@@ -54,10 +58,6 @@
   Source: <https://www.base.org/customers/exa>
 - **[Confirmed] Base · News · 2026-11-05** — Introducing Base Denim
   Source: <https://www.base.org/blog/denim>
-- **[Confirmed] Base · News · 2026-11-04** — How Spiko makes yield universal on Base
-  Source: <https://www.base.org/customers/spiko>
-- **[Confirmed] Base · News · 2026-11-03** — Meet the Base Batches 004 cohort
-  Source: <https://www.base.org/blog/base-batches-004-cohort>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.

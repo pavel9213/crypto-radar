@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T00:29:01Z",
+  "updated_at": "2026-12-23T11:28:20Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-ce49a70da8be982e9756",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
+      "status": "Unconfirmed",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:55:27Z",
+      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
+      "sourceName": "Crypto Economy",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-0765fac15f4995dc3436",
       "projectId": "base",
@@ -85,7 +100,7 @@
       "title": "Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust",
       "status": "Unconfirmed",
       "date": "2026-12-10",
-      "publishedAt": "2026-12-10T07:52:28Z",
+      "publishedAt": "2026-12-10T08:00:00Z",
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5",
       "sourceName": "CoinTrust",
       "sourceType": "news-index",
@@ -108,6 +123,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-f25cbd5809e82cce1019",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Fave launches fan IP licensing platform built on Soneium - Finbold",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5",
+      "sourceName": "Finbold",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-d6d6acfc00b26dd16547",
       "projectId": "ink",
       "project": "Ink",
@@ -121,21 +151,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-3fb3204e2fd6929ea4de",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Fave launches fan IP licensing platform built on Soneium - Cryptonews.net",
-      "status": "Unconfirmed",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYnByUHdPY3UyS3pZa0t0Mm9iOG9VaXkwZ2lZYzBDdExtRzJ5TEtVNE9xbTNDMWJyNndZblNTZEhDdVNaVEVEYXYyRl80UVZHTjFhc254ZzM0TkNl?oc=5",
-      "sourceName": "Cryptonews.net",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Cryptonews.net); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -181,6 +196,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-10b0c795be6acf76b1cb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Binance Expands to Stocks and ETFs, Integrating Multi-Asset Trading - Blockchain News",
+      "status": "Unconfirmed",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:42:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd5bG9uWUhaVnAzTnA2Nk1Gby1BUzdjVXdBamJ3YzZSR0ZOdFF3UUhfX0l5ZjM5eEl4aThCelYySjd5d1JfQ2RwRTRvUlFiakhiR0Z0T2VGYkg1cThta3p2Vk1jZlRHUTRoamNOZU1laXZHbkpwQTRETEdWc3ItQlNR?oc=5",
+      "sourceName": "Blockchain News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchain News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a29ee76e28d7867e9317",
@@ -528,6 +558,36 @@
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-5b763ce14236dd3d7acb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
+      "sourceName": "BigGo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-a631e08ef1de8cf8a103",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Introduces Yield-Earning Vaults for Tokenized Nvidia (NVDA) Shares and ETFs - Blockonomi",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0pIcGNYdVlzRlppMF9HdjM3UVYyUDRpR3pNR2JGRmNqUUxsLUc3LXZNM3RMVkZ3SUpzc3g3dW8wYkFzazVTTUh6a3lRcXNDTUdWSlZPM2RXZE1pTml6U0dqMjlqY21teTZtaklOR2pFaWctelFtX25TTFVjZjFCVXZxVEI1RWd4NEYwYWtWc2NsOFpQRk5jUk51UU94bkp3QkJBNm1CSQ?oc=5",
+      "sourceName": "Blockonomi",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-f16d630ad94e9d8dd451",
       "projectId": "base",
       "project": "Base",
@@ -571,6 +631,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-295bc901fe94190c430e",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Chain Guide for Beginners: How to Get Started With Kraken’s Ethereum Layer 2 - Gizmo Times",
+      "status": "Unconfirmed",
+      "date": "2026-08-24",
+      "publishedAt": "2026-08-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRF9TNzc2TE1wc01lRU9ucHBDT0VOSDhqRFplaFduNDdiNWdoTkw2QWkwRU81ZExHcEN4YlM2WGg2N250RzRBS2VEb1NQb0VVNkFHckpTY0hiVGVFOVBTXzNUQzFlYldHaExXWUhIY3pHRnl3QWNvUWUzQ21jM2h1TXYwQWdsdGdpcGgza1F4bnBxdw?oc=5",
+      "sourceName": "Gizmo Times",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Gizmo Times); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-3de6f01df90931a300bd",
@@ -618,6 +693,36 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-2a935f61d336b3989186",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken gave token holders a vote, and quietly solved tokenized equity’s biggest legal gap - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2026-08-07",
+      "publishedAt": "2026-08-07T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWWROek1KZ2NHbC1BZEplS0laNmJzOGE5UTRHZm9LRDl5MFdSbTFoYUFUSnllRUxkZ2pNS25lUUh0NDBpOFU1c0YwM29JVThMZTB2QzJIYVZwM0JnOEpIME53RUREU3Nkc3ppZUktSWwzUWEz?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-4399ff14e0c1a8b72206",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "TeQoin: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2026-07-21",
+      "publishedAt": "2026-07-21T02:54:42Z",
+      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoRjE0RjN5UzdFX0JtMk5ZNWJrNFVfRzZuTkdLdERvOFJkbUFDZ1NGc08tWEJUR3VuX2VzUTc1dlY3RDBtNW1Hakdn?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1d7eff35e7bcbdf33d5a",
       "projectId": "base",
       "project": "Base",
@@ -661,6 +766,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-b68fee7e568f09d3e554",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken’s Ink L2 Network Has Moved to Governance Under OP Enterprise Fully Managed - Incrypted",
+      "status": "Unconfirmed",
+      "date": "2026-06-25",
+      "publishedAt": "2026-06-25T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1wYzBkem5zNDE0VHBJR3Vlek9mZG1KandMclhDR1l1NVV4T0NVMG5vb00tM3pKMUdER3pTMHJDeTZfSDBLVGhJTUI2SEF6cjJybFppaVBBWEhydE8yek1ZVjlPQllmLUNBMU91cDB0dUtDTU1EWDcxVFFjQ3JJZm1MRnR4aDV2QllHOE12UURSZWt4Yk94TkpZbUdtZlg2M3N4ZFRpMTJFdw?oc=5",
+      "sourceName": "Incrypted",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-afbb4389e57ecd246c7f",
@@ -1083,6 +1203,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-f472367aa7f929613565",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken launches tokenised US stocks in EU as competition with Robinhood intensifies - dlnews.com",
+      "status": "Unconfirmed",
+      "date": "2025-09-10",
+      "publishedAt": "2025-09-10T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW0xUmVYbHZRYXdJOGlpVjd6dVJsUnk5VElIV3VvYk9FdXdVSER5UU9NX21tSS1hOFNaSUpzZGJkblY3NGtDWXNhdVZIOFlERXhUV01tWnBubkFlQ1V3ekJxQ2ZKd0ljTGFqckdhRXlWTmotNk1sakh1Yl9JVnpUY29BQUIzLTNJX0dzTDUxZkYzQkhjYWc?oc=5",
+      "sourceName": "dlnews.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (dlnews.com); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-cbaa7eecad044fcc16f9",
       "projectId": "base",
       "project": "Base",
@@ -1096,21 +1231,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-d0af617fefcbcac1ef79",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Completes Major Acquisition of Breakout to Offer Prop Trading to Clients Globally - FF News",
-      "status": "Unconfirmed",
-      "date": "2025-09-04",
-      "publishedAt": "2025-09-04T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0JiV2NHTmQ3WHZhX0lrMFhISU94ZGE5aFlYVVdXMjVHeDMySzIxUmV5R2NqNTMxbzVKazMzVElhSEZwOC1TWU5TQXNxczdpUGZ4NUFkODdqLWc0cFRLT0VDckxCTEVjaGVsc09xM3VpcE5fMEZrNTFlNi1mR0VYT1dZOU1TRVEtT01QQldxZGU3c0RBbXRjazRScnIzTVdnOWR1ZmpQV3R1em4xR3VKNlRB?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-0001f58a7a683d603e2d",
@@ -1263,6 +1383,21 @@
       "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-5d95e9d077c2f9d633a3",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "Airdrop",
+      "title": "Kraken’s INK Foundation Airdrop Confirmed: Here’s How to Qualify For Free INK Token - CoinGape",
+      "status": "Unconfirmed",
+      "date": "2025-06-18",
+      "publishedAt": "2025-06-18T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWRFRGhNZ0VabkFxVDJwZGhxYzkwLWI0UGIyamRpV2N6SVd4QjgybkVEOEdwbU04OEhiZkxzYUJjTUFnX3JuUVBLbExKTVNMQ3pndGV1dU04MXNLbWhOWm5YTmlDYjlFRnJhZ1BTYXNYTnJJSU1WUUl4UjJkM09hdXZuWUR2enZyN3p5bGJvZXFqT0Ywa2hiU2pSM1hiRlNub2IyNWUwZUJpZVRLdEhDMA?oc=5",
+      "sourceName": "CoinGape",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGape); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-fad30668147f81217087",
       "projectId": "base",
       "project": "Base",
@@ -1276,6 +1411,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f6d26ced4012041e1ece",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken's Ethereum Layer-2 Ink Network Is Launching a Token - Decrypt",
+      "status": "Unconfirmed",
+      "date": "2025-06-17",
+      "publishedAt": "2025-06-17T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sczRMeTBqbmhFZjU3QUNUX0JWYnNsak5lQldZcHRlZ01xV0VHUEtLcVFUX1dJSzBJWkVBZTNUeWZQaUVwRURyc0g5dTZWWkxubjVLM3lCWGRsVFYxZ0VxalBpWlNFR0RKN3dmQm1fWW5id0RlcTNWNA?oc=5",
+      "sourceName": "Decrypt",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Decrypt); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f8a7518394738cc27b13",
@@ -1456,21 +1606,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Animoca Brands); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-0175a89ad0f5b6eaf89d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium Partners with Animoca Brands to Bring Anime Fans to the Sony-backed Layer 2 - The Defiant",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGZ1UlN2Z00yd1JzSnBUUW44ZHI4SkU4NXVYTjJrcDBkbGk2QkYzZlkxRHYtMWowRF9HaUFlOTFFYlJzT3R3Y19nSmxkZGk4d21telc5TzVWZ3gtTi1TV3NwNlowbDh0cG9KOVUyZHlYdl9aVjRmLThzWldHc2Z1MUUzR1dkNTFPNTJmYmIwdTl1QVdPWTI0cHNrYVlYSFVSR1VvTEJ1N3IyYVdLUnJwYnZ1RkxPQV93ZXd4aklfUTlSQQ?oc=5",
-      "sourceName": "The Defiant",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-69abb1ef0bbed2723cea",
@@ -1788,6 +1923,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-aca3d8414bd5fa11e0bf",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain: Coins, NFTs, Exchanges & More - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2024-12-20",
+      "publishedAt": "2024-12-20T09:21:50Z",
+      "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91RlpJSnB3RnFxbjVEekNkYjkwQUJyVGt5cjlqdUphNi11SGg3cjBIdW5uQnAzYkszRlhxbkJDYk4xeGtweUVZU3F3ZzJuV2NC?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-653de286c200044124ea",
       "projectId": "base",
       "project": "Base",
@@ -1818,6 +1968,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-15f1610c906450c2e23a",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Fraxtal: Funding, Investors, Team and Key Events - CryptoRank",
+      "status": "Unconfirmed",
+      "date": "2024-12-11",
+      "publishedAt": "2024-12-11T13:12:56Z",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsVlhnN29QeTBmd3Ixd0VxeUJzdF9RQXJBU2ZDQjBDSVQyYS1XTVg5dzExMGJjWURxWDlfZEpkSWlfQXlZWVFSbGV4TQ?oc=5",
+      "sourceName": "CryptoRank",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-4f87b8a6006bb6ab08dd",
       "projectId": "base",
       "project": "Base",
@@ -1846,6 +2011,51 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-26edcc4e1e8c602287d5",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Chiliz’s Socios.com Bags Malta’s In-Principle Approval for Crypto Services - DailyCoin",
+      "status": "Unconfirmed",
+      "date": "2024-10-25",
+      "publishedAt": "2024-10-25T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjlKVU9xZHlJamJwMVduajA0MU1STS0zV05XQ1RfZTBQUjk3UnoyZWFaZzEzeWVpZm1IMVNyU1Z0QzlGOTNUakF1LUJnZFppZEJQZXY2bjJPWTlhc054NmdiSUZzVmpNNkp0Znl0SDZ1dmVvcDZnYTBuTW5EZXlmbWpvLVhfVGJ1NEtUd0NuR1ZaeEp4b01FWU9Law?oc=5",
+      "sourceName": "DailyCoin",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (DailyCoin); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-1e751b1f9c106750b8f0",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken unveils new Ethereum L2 built on Optimism’s Superchain - Blockworks",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pYy1DQnhCQVB3LWNCU3h4bmhuNFp2cnlFT2tKZmxjUHJ1UWFaMGZGaE9KdTFTT2F0VDhsSnFFU2dwSWZLN01zSEtPZ0ZZTFJnU1FZUlBiTm1ZNk9ISF9JWkFDeW5vQ09wakkzcXVMQQ?oc=5",
+      "sourceName": "Blockworks",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-8380ab48038c1dab4668",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken set to launch blockchain ‘ink’ for decentralized finance applications - Dimsum Daily",
+      "status": "Unconfirmed",
+      "date": "2024-10-24",
+      "publishedAt": "2024-10-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlNGYnBzN3BYSUhPc2N6QkxMU1N4SFJ3SVAtRk9ONnZyQUtfeEc4NVdTZ25pVUhRYzRFazVNSUxOYjVoa0JBSzdKcFo2S29Bakg3NnZCR3NsbjhkOFdmNUlXYlVxbUJ5WHV3YXN2eDlKQXFHT2d1VWRVRUl5WnRQOW43SVQ5LUtQcU9DdFlUY1Rkbi1qUVUwbC1BN0xKc0lVTUxSdQ?oc=5",
+      "sourceName": "Dimsum Daily",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bfe599cf7e3680937df7",
@@ -2671,6 +2881,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-1ffd3ec16ffeb0dff099",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Project Overview ‹ Invisible Ink - MIT Media Lab",
+      "status": "Unconfirmed",
+      "date": "2016-12-20",
+      "publishedAt": "2016-12-20T06:36:25Z",
+      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SZlNMSUp6SjJKZzBhY1BqMkNrZzY1MFd6em1US2pVMDhMcjk4X3NtcHBxWERvdlJub2xQZjhneDRyc2YxN3lzbWNLcTg3cTZiVGx3b3FBRkxqVzhpczNwbWt4MDlCV19sbGc?oc=5",
+      "sourceName": "MIT Media Lab",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (MIT Media Lab); not an official confirmation. Verify with the project before acting."
     }
   ]
 }
