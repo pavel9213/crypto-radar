@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:28:23Z",
+  "updated_at": "2026-12-24T18:44:04Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -121,6 +121,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-6bd3fb1cf46baf73ba03",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-61c3f889f5ad5c012ff0",
@@ -558,21 +573,6 @@
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-5b763ce14236dd3d7acb",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
-      "status": "Unconfirmed",
-      "date": "2026-09-15",
-      "publishedAt": "2026-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
-      "sourceName": "BigGo Finance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-a631e08ef1de8cf8a103",
       "projectId": "ink",
       "project": "Ink",
@@ -586,6 +586,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5b763ce14236dd3d7acb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-09-14",
+      "publishedAt": "2026-09-14T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
+      "sourceName": "BigGo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -691,6 +706,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-2a935f61d336b3989186",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken gave token holders a vote, and quietly solved tokenized equity’s biggest legal gap - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2026-08-07",
+      "publishedAt": "2026-08-07T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWWROek1KZ2NHbC1BZEplS0laNmJzOGE5UTRHZm9LRDl5MFdSbTFoYUFUSnllRUxkZ2pNS25lUUh0NDBpOFU1c0YwM29JVThMZTB2QzJIYVZwM0JnOEpIME53RUREU3Nkc3ppZUktSWwzUWEz?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-4399ff14e0c1a8b72206",
@@ -1518,21 +1548,6 @@
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-9fb83723c0a9713c1e88",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-04-30",
-      "publishedAt": "2025-04-30T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-f9707eff4e0da6322218",
       "projectId": "base",
       "project": "Base",
@@ -2266,21 +2281,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-1e948c74e3478fd235a2",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
-      "status": "Unconfirmed",
-      "date": "2024-07-24",
-      "publishedAt": "2024-07-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
-      "sourceName": "PYMNTS.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
