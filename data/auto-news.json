@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T18:58:56Z",
+  "updated_at": "2026-12-24T00:20:43Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-3d52fd6acc7b5be9529f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "How Efra supports around-the-clock markets on Base",
+      "status": "Confirmed",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "https://www.base.org/customers/efra",
+      "sourceName": "www.base.org",
+      "sourceType": "official",
+      "automatic": true,
+      "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
     {
       "id": "auto-ce49a70da8be982e9756",
       "projectId": "ink",
@@ -78,7 +93,7 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-884f40777fab1e63fd59",
+      "id": "auto-00f6c66ce481dae3467b",
       "projectId": "base",
       "project": "Base",
       "category": "News",
@@ -86,7 +101,7 @@
       "status": "Confirmed",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "https://www.base.org/chain/2026",
+      "source": "https://www.base.org/chain",
       "sourceName": "www.base.org",
       "sourceType": "official",
       "automatic": true,
@@ -106,6 +121,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-6bd3fb1cf46baf73ba03",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-61c3f889f5ad5c012ff0",
@@ -1203,21 +1233,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f472367aa7f929613565",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken launches tokenised US stocks in EU as competition with Robinhood intensifies - dlnews.com",
-      "status": "Unconfirmed",
-      "date": "2025-09-10",
-      "publishedAt": "2025-09-10T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW0xUmVYbHZRYXdJOGlpVjd6dVJsUnk5VElIV3VvYk9FdXdVSER5UU9NX21tSS1hOFNaSUpzZGJkblY3NGtDWXNhdVZIOFlERXhUV01tWnBubkFlQ1V3ekJxQ2ZKd0ljTGFqckdhRXlWTmotNk1sakh1Yl9JVnpUY29BQUIzLTNJX0dzTDUxZkYzQkhjYWc?oc=5",
-      "sourceName": "dlnews.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (dlnews.com); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-cbaa7eecad044fcc16f9",
       "projectId": "base",
       "project": "Base",
@@ -2281,21 +2296,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-1e948c74e3478fd235a2",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
-      "status": "Unconfirmed",
-      "date": "2024-07-24",
-      "publishedAt": "2024-07-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
-      "sourceName": "PYMNTS.com",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
