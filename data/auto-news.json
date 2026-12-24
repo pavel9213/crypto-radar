@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:20:43Z",
+  "updated_at": "2026-12-24T11:28:23Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -18,21 +18,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-ce49a70da8be982e9756",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
-      "status": "Unconfirmed",
-      "date": "2026-12-21",
-      "publishedAt": "2026-12-21T17:55:27Z",
-      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
-      "sourceName": "Crypto Economy",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-0765fac15f4995dc3436",
       "projectId": "base",
       "project": "Base",
@@ -46,6 +31,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-ce49a70da8be982e9756",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy",
+      "status": "Unconfirmed",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T09:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5",
+      "sourceName": "Crypto Economy",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-29a5d2554716d74c624f",
@@ -121,21 +121,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-6bd3fb1cf46baf73ba03",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter",
-      "status": "Unconfirmed",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5",
-      "sourceName": "Blockchainreporter",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-61c3f889f5ad5c012ff0",
@@ -423,21 +408,6 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-e2d3680acc06ffdd900e",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Ramps Up Soneium Ecosystem: Launches Global On-Chain Entertainment Incubation Program, Opens Music, Film & TV, and… - 深潮TechFlow",
-      "status": "Unconfirmed",
-      "date": "2026-10-28",
-      "publishedAt": "2026-10-28T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03M09RZi1FSTk3Y2l2alNUUWd0TWFSblN6TUg5ZDgzaldhTmFVZFlsX1R0VUNMOTdpRXgyZ2s1Y3FXdjRablp4YUpHUDJsa0pIVEpIRlFTTjFKUXkz?oc=5",
-      "sourceName": "深潮TechFlow",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (深潮TechFlow); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-06128ce3a8b777ded6a1",
       "projectId": "soneium",
       "project": "Soneium",
@@ -723,21 +693,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-2a935f61d336b3989186",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken gave token holders a vote, and quietly solved tokenized equity’s biggest legal gap - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-08-07",
-      "publishedAt": "2026-08-07T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWWROek1KZ2NHbC1BZEplS0laNmJzOGE5UTRHZm9LRDl5MFdSbTFoYUFUSnllRUxkZ2pNS25lUUh0NDBpOFU1c0YwM29JVThMZTB2QzJIYVZwM0JnOEpIME53RUREU3Nkc3ppZUktSWwzUWEz?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-4399ff14e0c1a8b72206",
       "projectId": "ink",
       "project": "Ink",
@@ -991,6 +946,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-5722be7507b78a7c1c3c",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
+      "status": "Unconfirmed",
+      "date": "2026-01-28",
+      "publishedAt": "2026-01-28T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b7b1f679e527e13623d4",
@@ -1533,21 +1503,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-9fb83723c0a9713c1e88",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-04-30",
-      "publishedAt": "2025-04-30T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-f2dfe124f1c0b7e6e67b",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1561,6 +1516,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Ledger Insights); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-9fb83723c0a9713c1e88",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Sony’s Soneium blockchain and Plume partner to offer access to RWA products - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-04-30",
+      "publishedAt": "2025-04-30T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1CMmswZ201ajgtcW9abjFIQlhrOVNrc0ZuT2hQODlhUC0zMUJPZzVlbWJTVTlkVnNhUkxVRVM3aHlSQXJfQXFBbjlQSHhyMFZMZnNsdVJ4ckFzeGZkZlVpU3JpOFJQMVV3My04MmZ6eXdvUnduV1N6WTZRb25vNl83Q1VGOC1uQkFjUURuUVAwdkxWN3Y4aGJmUjF4SktSQ1AxN0xxZFVFRGVRaWIyTm5OSDVEdEdRZDNwQk95a2kzdVhfcE05dVZjeUQ?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f9707eff4e0da6322218",
@@ -2296,6 +2266,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-1e948c74e3478fd235a2",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Report: Coinbase Asset Management Creating Tokenized Money Market Fund - PYMNTS.com",
+      "status": "Unconfirmed",
+      "date": "2024-07-24",
+      "publishedAt": "2024-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2M4WmxheGpobTFxdWhSX3JweV9iOTFDTHNwZGwyNk9SQnAzbHJkN3BuUmNDVUFrdXVLb0VJcVNTeW42NlJfZm1MMUZneUZGWTE0V1VxVEZUeVNDTmdEZVBXbFhEbUlkM3hKc3lPTkFmNjcxYWNETGp4azAzb1c0eENicWZ3Y1c0UUJjNWZoSXUtSzNtX1RhdGZZU09UckM4NHFybGxhVzNuNjFiNWR2dVdsMA?oc=5",
+      "sourceName": "PYMNTS.com",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (PYMNTS.com); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-8e12b6a1f1b8594d91fa",
