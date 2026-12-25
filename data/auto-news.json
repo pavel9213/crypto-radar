@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:09:17Z",
+  "updated_at": "2026-12-25T15:43:15Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -46,21 +46,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-29a5d2554716d74c624f",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter",
-      "status": "Unconfirmed",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-19T18:32:08Z",
-      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5",
-      "sourceName": "Blockchainreporter",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-77b77997c81003158956",
@@ -121,21 +106,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-31ef3ce2e4dfd0a34096",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
-      "status": "Unconfirmed",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T23:48:35Z",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
-      "sourceName": "BeInCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6bd3fb1cf46baf73ba03",
@@ -438,19 +408,19 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-06128ce3a8b777ded6a1",
+      "id": "auto-76d4dfb5f0c2147b620c",
       "projectId": "soneium",
       "project": "Soneium",
       "category": "News",
-      "title": "Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon",
+      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - Yahoo Finance",
       "status": "Unconfirmed",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5",
-      "sourceName": "HackerNoon",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlU0NWNFTVBLRGxVM2x0cmRWQzFRUTBzMjFDdVlha29oeWs3VWh4bWJQeHVYVUt4bTNwMDJPYUkxUll0UWtuVkNiOERDb3B2bUVMdzRScWhVLW1iUm9RR2RzVkIzZlRYcVU2eElTYVY4RUJCaFBQUHh6S1o2ek1pSmIzc2pET1RtckYzc2luMWRxWFZBTXY3N3lpbw?oc=5",
+      "sourceName": "Yahoo Finance",
       "sourceType": "news-index",
       "automatic": true,
-      "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
+      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ec005ae3f1085d170524",
@@ -588,6 +558,21 @@
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-5b763ce14236dd3d7acb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
+      "sourceName": "BigGo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-a631e08ef1de8cf8a103",
       "projectId": "ink",
       "project": "Ink",
@@ -601,21 +586,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Blockonomi); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-5b763ce14236dd3d7acb",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
-      "status": "Unconfirmed",
-      "date": "2026-09-14",
-      "publishedAt": "2026-09-14T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
-      "sourceName": "BigGo Finance",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-f16d630ad94e9d8dd451",
@@ -811,6 +781,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-29cfc5e301a9bc29ac75",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Agentic AI & ‘crypto’: Chocolate & peanut butter, or nuts & gum? - CoinGeek",
+      "status": "Unconfirmed",
+      "date": "2026-06-16",
+      "publishedAt": "2026-06-16T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVuY3NyZ2x5N1pYdXpWNVVoY0VUZUpXdjl2NTI0Qkx5Q0QzU2x4NFlFMmFzNXZUbkJ5VVY0NGJ4NUFSZ01RRGdOaW1TYnphYzJTanB5NjUzU2hfdE9aTUprVzh6RHBUb2lVTWI5cEVwYXdLUGtxeWlHUDJta1lPQw?oc=5",
+      "sourceName": "CoinGeek",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6dd9d72e893ae716affd",
