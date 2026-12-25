@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:44:04Z",
+  "updated_at": "2026-12-25T00:14:43Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -706,21 +706,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-2a935f61d336b3989186",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken gave token holders a vote, and quietly solved tokenized equity’s biggest legal gap - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-08-07",
-      "publishedAt": "2026-08-07T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWWROek1KZ2NHbC1BZEplS0laNmJzOGE5UTRHZm9LRDl5MFdSbTFoYUFUSnllRUxkZ2pNS25lUUh0NDBpOFU1c0YwM29JVThMZTB2QzJIYVZwM0JnOEpIME53RUREU3Nkc3ppZUktSWwzUWEz?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-4399ff14e0c1a8b72206",
