@@ -1,6 +1,6 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-25T00:14:43Z
+> Feed updated: 2026-12-25T06:09:17Z
 
 ## Overview
 
@@ -13,8 +13,9 @@
 ## Categories
 
 - Airdrop: 5
-- News: 180
+- News: 179
 - Partnership: 7
+- TGE: 1
 
 ## Latest signals
 
@@ -28,6 +29,8 @@
   Source: <https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-18** — Base's AI security flywheel
   Source: <https://www.base.org/blog/ai-security-flywheel>
+- **[Unconfirmed] Ink · TGE · 2026-12-17** — Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant
+  Source: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5>
 - **[Confirmed] Base · News · 2026-12-17** — Introducing the Base Post-Quantum Working Group
   Source: <https://www.base.org/blog/post-quantum-working-group>
 - **[Confirmed] Base · News · 2026-12-17** — What we shipped in 2026
@@ -56,8 +59,6 @@
   Source: <https://www.base.org/customers/bankr>
 - **[Confirmed] Base · News · 2026-11-24** — How Base is secured in layers
   Source: <https://www.base.org/blog/secured-in-layers>
-- **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
-  Source: <https://www.base.org/blog/weekly-update-2026-11-20>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
