@@ -1,6 +1,6 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-25T15:43:15Z
+> Feed updated: 2026-12-25T21:19:11Z
 
 ## Overview
 
@@ -33,6 +33,8 @@
   Source: <https://www.base.org/blog/post-quantum-working-group>
 - **[Confirmed] Base · News · 2026-12-17** — What we shipped in 2026
   Source: <https://www.base.org/chain>
+- **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
+  Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
 - **[Unconfirmed] Base · News · 2026-12-16** — Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter
   Source: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5>
 - **[Unconfirmed] Soneium · News · 2026-12-10** — Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust
@@ -57,8 +59,6 @@
   Source: <https://www.base.org/blog/secured-in-layers>
 - **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
   Source: <https://www.base.org/blog/weekly-update-2026-11-20>
-- **[Confirmed] Base · News · 2026-11-19** — How Wintermute makes markets on Base
-  Source: <https://www.base.org/customers/wintermute>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
