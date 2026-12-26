@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:52:00Z",
+  "updated_at": "2026-12-26T14:54:04Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -798,6 +798,21 @@
       "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-7469873a965276cf139c",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken, xStocks, and Ink to Support Incrypted Conference 2026 - Incrypted",
+      "status": "Unconfirmed",
+      "date": "2026-06-06",
+      "publishedAt": "2026-06-06T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2kzNXgtX21JWlZ0S29fS29iVlhlX1hEeksxNnVPWWUxTnhfMUx1Z01aMURHMTJ1REhBQ01EMXhvWGc1MWd5bUNWUDhhNnV2V05OdW11TVNOOTlfRFhKallmUHZ5UXA3d1JERDJMWUJZQjFYQlJleU1XdlBBcUY2REIzVEhIVk55UGtIZ0p3?oc=5",
+      "sourceName": "Incrypted",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Incrypted); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-6dd9d72e893ae716affd",
       "projectId": "base",
       "project": "Base",
@@ -1548,6 +1563,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-12e5c4195fd0029c8afe",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Singapore Embraces USDC Payments in Online Store - ForkLog",
+      "status": "Unconfirmed",
+      "date": "2025-04-02",
+      "publishedAt": "2025-04-02T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1ptcllhbEsyWkRtTFpjbko2U1A2YlEzRFltM1p6aTkwcmppdHZIdnVlbHhKR0ZPM1dOZG9sbHFFWmRVdXdsUDdydTZHSTJlMWcxSHI5Q0VCMTdOV0VXeXQ1Z0RfSFU4RG5RNGc2aXNMNWVhUlpKQXk0SjJUZEdCUV9xUQ?oc=5",
+      "sourceName": "ForkLog",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-e5fe31c124a7d3dc63cb",
       "projectId": "soneium",
       "project": "Soneium",
@@ -1788,21 +1818,6 @@
       "notes": "Secondary source (BitPinas); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-6a3a6af40e04c4b9404d",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "The week in crypto: bitcoin tops $105,000, Trump’s memecoin and record mining difficulty - ForkLog",
-      "status": "Unconfirmed",
-      "date": "2025-01-19",
-      "publishedAt": "2025-01-19T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm9ZSXBOcTZTbl9DMEM0MENicmZwblNGcVpXYUp4ZXlzTmtnaUIxM204YWM5MzNKYk5fajlCZGlma3pUNllRVjdZVDN3YmUxMnFWSkdHSlMzT2I1LU1aOF9RalJEV2dZa0hQZFBhUDNYNFo1cUYycHE5Nks0WTE2VUkwcEdMaXk0aFVlRmNXZ20xaEtjTzZuU3dOUm0wZ3FNMEx2MUVRbmtrNE0?oc=5",
-      "sourceName": "ForkLog",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-5ec80fc80ea0029c4ca3",
       "projectId": "soneium",
       "project": "Soneium",
@@ -2011,21 +2026,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Blockworks); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-8380ab48038c1dab4668",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Kraken set to launch blockchain ‘ink’ for decentralized finance applications - Dimsum Daily",
-      "status": "Unconfirmed",
-      "date": "2024-10-24",
-      "publishedAt": "2024-10-24T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlNGYnBzN3BYSUhPc2N6QkxMU1N4SFJ3SVAtRk9ONnZyQUtfeEc4NVdTZ25pVUhRYzRFazVNSUxOYjVoa0JBSzdKcFo2S29Bakg3NnZCR3NsbjhkOFdmNUlXYlVxbUJ5WHV3YXN2eDlKQXFHT2d1VWRVRUl5WnRQOW43SVQ5LUtQcU9DdFlUY1Rkbi1qUVUwbC1BN0xKc0lVTUxSdQ?oc=5",
-      "sourceName": "Dimsum Daily",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Dimsum Daily); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-bfe599cf7e3680937df7",
