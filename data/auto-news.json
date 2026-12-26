@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:19:11Z",
+  "updated_at": "2026-12-26T05:52:00Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -423,21 +423,6 @@
       "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-06128ce3a8b777ded6a1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony’s Soneium Brings Access to $549 Million Royalties Fund Onchain - HackerNoon",
-      "status": "Unconfirmed",
-      "date": "2026-10-27",
-      "publishedAt": "2026-10-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3M3ZldpMlNzYXhNS3NCT2NJWklWa1Z6cE5ObFp2LS0wQS0wM1F1Smt3S254MUZMaHdURHd5NTEzVlZWejYxSmE2WWpqZDJsTVROTWE5VzNTNHdjdUh3OUpzR1U2Njh0MUVhelJWb3NRVWRJLWoxbmx2ZTBSNVltQi15UW1CejVLOW9LaXdUai13SG8?oc=5",
-      "sourceName": "HackerNoon",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (HackerNoon); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-ec005ae3f1085d170524",
       "projectId": "base",
       "project": "Base",
@@ -571,6 +556,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (unchainedcrypto.com); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-5b763ce14236dd3d7acb",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Kraken Rolls Out DeFi Lending Vaults for Tokenized Nvidia Stock and Major ETFs - BigGo Finance",
+      "status": "Unconfirmed",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSWxKdENYYUZ6MDBiOWtQakpudFotdU1rUW05NTkxUW1EaGo4dTdDM2wtVVROb2Mza3hETTFGQmZyMEJtUTE0TEg2Mnp3MVZ0NjVFR0ktZXhKZjZCYXFrTk4xVUFhb0d4d1hpVGNvaHBkYzlrUVE?oc=5",
+      "sourceName": "BigGo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BigGo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a631e08ef1de8cf8a103",
@@ -843,6 +843,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-5084c31ad6ecc7b7b337",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Revolutionizing Institutional Lending: Meet Maple Finance 🍁 - Binance",
+      "status": "Unconfirmed",
+      "date": "2026-05-09",
+      "publishedAt": "2026-05-09T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qUW5kejc5YzI0NTQ0UkJDcUcxZDNpNlN3MDJSZVVkU2N0aTJ4MmhfQVN6U0pYYUptMF90MUxjWlVENTluT2NQNjF1MEZDSjJrb29DYWdXdC1xT2cwMlJjWlZwVERwQ3dN?oc=5",
+      "sourceName": "Binance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Binance); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-7a05f46b5ac7d5f23db3",
       "projectId": "ink",
       "project": "Ink",
@@ -1113,21 +1128,6 @@
       "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-66a61bbcdda193271a19",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Japan's Startale unveils super-app for Sony's Soneium blockchain ecosystem - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-11-11",
-      "publishedAt": "2025-11-11T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZDWFVUM2JjLXlSTnItRWZjQ1A1LU9TRTFUQ1VwWnNBYlhEY2pXZDU4dm85QUp0WE1NaGlqdGhsOGJrd1FHOXNKWFJweFV4b1hQYVFIajZUZUlFTFF2X2VEVlRHelJqSWtPQUFZelJpV1VvNWtwU3pHYmpGN0hMdGtGR1ZvbVZFVnFNa3M5WWdkdjV1Umc?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-a64f061f726ad05931b7",
       "projectId": "base",
       "project": "Base",
@@ -1366,21 +1366,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-c02c8cc68cdfc49d8033",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "Airdrop",
-      "title": "Surge in Activity on Kraken’s Ink Network Ahead of Token Airdrop - ForkLog",
-      "status": "Unconfirmed",
-      "date": "2025-06-23",
-      "publishedAt": "2025-06-23T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS28xbTQzcjZFdEdOYWJtLVZoWHFMdGdWeFk2UDJXbUtrTW5KVU8yR2pVTkhhYTNKREFPcndaTThPN083c21rSkhZcnR5WTlzTTd3SEdDcE0yeGQ4cFdQb2JBcTlaSjYzOU45S1R1QkNVbFE1RnRoRGw5RkN6RlpVYlRzOFNYczVMNjIyS05SV1A?oc=5",
-      "sourceName": "ForkLog",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-5d95e9d077c2f9d633a3",
@@ -1711,21 +1696,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5cd0cb34bf7604d59c89",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
-      "status": "Unconfirmed",
-      "date": "2025-02-26",
-      "publishedAt": "2025-02-26T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
-      "sourceName": "Digital Music News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-eb2e6dafae692c32686b",
