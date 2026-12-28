@@ -1,19 +1,19 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-28T06:30:36Z
+> Feed updated: 2026-12-28T19:00:04Z
 
 ## Overview
 
-- Total signals: **174**
+- Total signals: **182**
 - Projects represented: **3**
 - Confirmed source-origin items: **130**
-- Unconfirmed items: **44**
+- Unconfirmed items: **52**
 - Rumors: **0**
 
 ## Categories
 
-- Airdrop: 4
-- News: 162
+- Airdrop: 3
+- News: 171
 - Partnership: 7
 - TGE: 1
 
@@ -37,10 +37,14 @@
   Source: <https://www.base.org/chain>
 - **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
+- **[Unconfirmed] Base · News · 2026-12-16** — Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter
+  Source: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
   Source: <https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5>
+- **[Unconfirmed] Ink · News · 2026-12-08** — BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News
+  Source: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5>
 - **[Confirmed] Base · News · 2026-12-07** — How Venice is building private AI on Base
   Source: <https://www.base.org/customers/venice>
 - **[Confirmed] Base · News · 2026-12-04** — How Base Is Moving to Post-Quantum Security in 2027
@@ -55,10 +59,6 @@
   Source: <https://www.base.org/blog/secured-in-layers>
 - **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
   Source: <https://www.base.org/blog/weekly-update-2026-11-20>
-- **[Confirmed] Base · News · 2026-11-19** — How Wintermute makes markets on Base
-  Source: <https://www.base.org/customers/wintermute>
-- **[Confirmed] Base · News · 2026-11-12** — How Exa lets AI agents buy search on demand
-  Source: <https://www.base.org/customers/exa>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
