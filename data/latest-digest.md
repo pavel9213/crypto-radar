@@ -1,24 +1,26 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-27T20:39:40Z
+> Feed updated: 2026-12-28T06:30:36Z
 
 ## Overview
 
-- Total signals: **186**
+- Total signals: **174**
 - Projects represented: **3**
 - Confirmed source-origin items: **130**
-- Unconfirmed items: **56**
+- Unconfirmed items: **44**
 - Rumors: **0**
 
 ## Categories
 
 - Airdrop: 4
-- News: 175
-- Partnership: 6
+- News: 162
+- Partnership: 7
 - TGE: 1
 
 ## Latest signals
 
+- **[Unconfirmed] Ink · News · 2026-12-28** — Primordia Price | PRIM Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank
+  Source: <https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OVG14cTdWRFA1NkpzU1RrVFUxdDgxNFJLa215ZDZRUmxLWkxRNS05RFVvdjE5LTk3OHVUS3BQYmJsaDhNbWpVRVVIWXJNUQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-23** — How Efra supports around-the-clock markets on Base
   Source: <https://www.base.org/customers/efra>
 - **[Confirmed] Base · News · 2026-12-21** — How Steakhouse Financial curates onchain lending on Base
@@ -35,10 +37,6 @@
   Source: <https://www.base.org/chain>
 - **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
-- **[Unconfirmed] Base · News · 2026-12-16** — Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter
-  Source: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5>
-- **[Unconfirmed] Soneium · News · 2026-12-10** — Fave Launches Blockchain-Based Fan Merchandise Licensing Platform - CoinTrust
-  Source: <https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3dDVWtIa2RsZklCMVNDWEI2eWlVSUdPTzVxTk5KZEpKc28xbDRaQWdfN21jUzBWVkVZdi1Ua3ZGeE5xYm5YSktNOVBNdkdrSWNxN3Vybk44STgzRDhySTNrY2RmYm9wcHo5LXNzNXNwSHhINm5HaUoyeGlsUGx1azNBUjBwTUJLVUdpWlU5d1JxcjA5aVNRWUg3MVpndnE3MDhxWXdB0gGrAUFVX3lxTE01WEUxMkhWWkNMTHE4c3dZSjFTbW1PM0xjM3Nibk9GR29Zc0lGQ1VFc0t5SVM3Xy04RXlObllOS0ZPYkhpV0R4bXl2QzJfa2hKSnc1Q21TZ01idG1XaTEyQ2FSSXdyUl92Tm54OEVrZGZRamdaSklKR1VkR2tuTzZrV09PR1pmRE96STJIMkd3RkdVSVk0SWpiX0dJRHJmTDJZX2U0OVFKV2IxSQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
@@ -59,6 +57,8 @@
   Source: <https://www.base.org/blog/weekly-update-2026-11-20>
 - **[Confirmed] Base · News · 2026-11-19** — How Wintermute makes markets on Base
   Source: <https://www.base.org/customers/wintermute>
+- **[Confirmed] Base · News · 2026-11-12** — How Exa lets AI agents buy search on demand
+  Source: <https://www.base.org/customers/exa>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
