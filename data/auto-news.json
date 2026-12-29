@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-28T19:00:04Z",
+  "updated_at": "2026-12-29T02:57:07Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
-    {
-      "id": "auto-0d21e121ea5890f7db43",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Primordia Price | PRIM Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank",
-      "status": "Unconfirmed",
-      "date": "2026-12-28",
-      "publishedAt": "2026-12-28T00:22:10Z",
-      "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OVG14cTdWRFA1NkpzU1RrVFUxdDgxNFJLa215ZDZRUmxLWkxRNS05RFVvdjE5LTk3OHVUS3BQYmJsaDhNbWpVRVVIWXJNUQ?oc=5",
-      "sourceName": "CryptoRank",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CryptoRank); not an official confirmation. Verify with the project before acting."
-    },
     {
       "id": "auto-3d52fd6acc7b5be9529f",
       "projectId": "base",
@@ -61,6 +46,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-29a5d2554716d74c624f",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T18:32:08Z",
+      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-77b77997c81003158956",
@@ -136,21 +136,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-6bd3fb1cf46baf73ba03",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter",
-      "status": "Unconfirmed",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5",
-      "sourceName": "Blockchainreporter",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -1666,6 +1651,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-5cd0cb34bf7604d59c89",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Music Publishing Jumps Into… NFTs? - Digital Music News",
+      "status": "Unconfirmed",
+      "date": "2025-02-26",
+      "publishedAt": "2025-02-26T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0FWdmpJbnZyWnNxM2ptQktNVERCYkotWGZoZ2FPWlY5WjBsZTFScmpvYjNrVGVKMDRXUF85eEJrU3pMSzZNa2JBTnNhZ05Da3Z4MVRzdWpmS2JHZ3B4djlldVJHeV9DSmwwTVVvOFFSWFF1TjNKRVJRTzZhY0l5Yi1idUxGVEN2bmc?oc=5",
+      "sourceName": "Digital Music News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1847f492ef95884c66f3",

@@ -1,6 +1,6 @@
 # Crypto Radar — Signal Digest
 
-> Feed updated: 2026-12-28T19:00:04Z
+> Feed updated: 2026-12-29T02:57:07Z
 
 ## Overview
 
@@ -19,14 +19,14 @@
 
 ## Latest signals
 
-- **[Unconfirmed] Ink · News · 2026-12-28** — Primordia Price | PRIM Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank
-  Source: <https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OVG14cTdWRFA1NkpzU1RrVFUxdDgxNFJLa215ZDZRUmxLWkxRNS05RFVvdjE5LTk3OHVUS3BQYmJsaDhNbWpVRVVIWXJNUQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-23** — How Efra supports around-the-clock markets on Base
   Source: <https://www.base.org/customers/efra>
 - **[Confirmed] Base · News · 2026-12-21** — How Steakhouse Financial curates onchain lending on Base
   Source: <https://www.base.org/customers/steakhouse-financial>
 - **[Unconfirmed] Ink · News · 2026-12-20** — Ink Blockchain Review: Why This Innovative Layer 2 Is Gaining so much Attention? - Crypto Economy
   Source: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YRklfNld4Q3BTc05US1pFVTl0M25wT2lNNXVaUTVLLV95VmpJdmI0WVA1c1FsS2JxdHJxUzBBQ0YwNVY4cWRXYWd1M2EzMHFUMmVuSA?oc=5>
+- **[Unconfirmed] Base · News · 2026-12-19** — Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter
+  Source: <https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5>
 - **[Confirmed] Base · News · 2026-12-18** — Base's AI security flywheel
   Source: <https://www.base.org/blog/ai-security-flywheel>
 - **[Unconfirmed] Ink · TGE · 2026-12-17** — Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant
@@ -37,8 +37,6 @@
   Source: <https://www.base.org/chain>
 - **[Unconfirmed] Soneium · News · 2026-12-16** — Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto
   Source: <https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5>
-- **[Unconfirmed] Base · News · 2026-12-16** — Coinbase’s Second Bitcoin Wallet Rotation Starts Today. Single-Use Keys Keep the Key Hidden Until a Coin Moves - Blockchainreporter
-  Source: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmNxTUY5YlVTMlVYS0ZEOERFNU1LN0VVRGpfZl9nTXNvb2VyZmE1R0FpRS1xajFTV1FzTmZYTDhSMHp4WkZwRlBFQ2hST0Vvb19EOTJVaXJ4d3plRWRHdmt4RzdPYzRCejRDLVhnREN5YWRrbnQ3dmVjZ25NUUJTNWRUOE1qNzA?oc=5>
 - **[Confirmed] Base · News · 2026-12-10** — How AWS lets AI agents transact on Base
   Source: <https://www.base.org/customers/aws>
 - **[Unconfirmed] Soneium · News · 2026-12-08** — Fave launches fan IP licensing platform built on Soneium - Finbold
@@ -59,6 +57,8 @@
   Source: <https://www.base.org/blog/secured-in-layers>
 - **[Confirmed] Base · News · 2026-11-20** — What’s happening on Base: week of November 20, 2026
   Source: <https://www.base.org/blog/weekly-update-2026-11-20>
+- **[Confirmed] Base · News · 2026-11-19** — How Wintermute makes markets on Base
+  Source: <https://www.base.org/customers/wintermute>
 
 ---
 Automatically generated from data/auto-news.json. Labels indicate source confidence, not investment advice.
