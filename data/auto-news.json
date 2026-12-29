@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:32:11Z",
+  "updated_at": "2026-12-29T22:13:09Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -48,21 +48,6 @@
       "notes": "Secondary source (Crypto Economy); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-29a5d2554716d74c624f",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Coinbase Cuts Identity Vendor AU10TIX After Customer Data Incident - Blockchainreporter",
-      "status": "Unconfirmed",
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-19T18:32:08Z",
-      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNLZk9pZEM1UjBtUEtNYUhkelBxS2ZTcFhoVG1lVW8wbnhwT1V3UVczTWgwTE80RnJiUFJ2d3YyUXF0dVhCVlV0ZW1qM184R290RS1qZDI1WFV4dGNSb0ViZHRkV1RVUXhoX1ZKNVNMMktubERidjV6UVNFOXF3VmJZZjU5QQ?oc=5",
-      "sourceName": "Blockchainreporter",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-77b77997c81003158956",
       "projectId": "base",
       "project": "Base",
@@ -76,21 +61,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-d4a4fc96c26076d28620",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "TGE",
-      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant",
-      "status": "Unconfirmed",
-      "date": "2026-12-17",
-      "publishedAt": "2026-12-17T03:24:29Z",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5",
-      "sourceName": "The Defiant",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6bc03dc759171d23b9fc",
@@ -138,6 +108,21 @@
       "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-d4a4fc96c26076d28620",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "TGE",
+      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale - The Defiant",
+      "status": "Unconfirmed",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWJPUFlTVG5hVjNRdldwOUp3WnJqUGN3WEhVR0tjT09TMndFWk9XdkVNczFCd1N5UkFqZ1UzRkkxbThvTlhDZjZvTmxGbVJEdjRWOGtYbms4ZVFGemh0TmJDeHF1cG01bVVtbG9sOEpwZVNmbVpYSFZ4WktxYmxKWmR6WGJIMEZfZzRiWg?oc=5",
+      "sourceName": "The Defiant",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-b580d61194fbe6067d77",
       "projectId": "base",
       "project": "Base",
@@ -166,21 +151,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-d6d6acfc00b26dd16547",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "BlindPay Bridges TradFi and Crypto with New Visa and Mastercard Card Funding for Stablecoins - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T14:39:43Z",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejJEeDZ3T1FVUVQ2VXdrZGdlSzhkLVp5eVlHazV5NVQwaE1TbTBWUGo4eGU5QmRlaG0xbWdWY0ItWWU0WTVMTkJyRG90WktFR2lWYk4tMXdnRkd4clZkc0x2eUxHTG5SLXJzTTNtQTJRTU9ESTRYdmVmY2xmN2ZwV29JT1NSSjhydzFqMVdvTnlqOGJLZ0h4aUdmZXdBeFhqVDAxUWdQNWo?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -361,6 +331,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-f093718bd4e0aa1584e3",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Launches Global Soneium Incubation Program For Onchain Entertainment Startups - OneBullEx",
+      "status": "Unconfirmed",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenlOZk1OaExkVXFkcG14Tk9UaVZaejhxWjl2V3NkemlMdUp4TEIwRnQ1cWh4alhiZm5idmVVTUZyX24xXzRQUnJDQVlmd1Mxek5ldDBqZXZTckJkQWp5dW9tcGp6LUZxNmZaTkVTRklIbDEtZ3gyUU96cE9sTjdFTXZzWnZiOFJNcGpxSDBZVDFla2hCdGFkcG5Sb1k1dmE5Zkp6M1ZBbnhXSDhPdVlNSVNXS0xMNV9jZlAwX1Exc3BBdw?oc=5",
+      "sourceName": "OneBullEx",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (OneBullEx); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-066d138e2926f4ab5f22",
@@ -1098,6 +1083,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-b5e2d711584f0bde8f89",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "What is PING Crypto? Complete Guide to x402 Protocol's First Token - MEXC",
+      "status": "Unconfirmed",
+      "date": "2025-10-23",
+      "publishedAt": "2025-10-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmxibjhXcWlaM2NlSmJEX25ONl9pSm8wTmEyUGVLRHVEVjM2T0tTTVJoYWZSNmY2VHczR01HTlJJVzVXUTRqek9LTG5uYW9vZ1hPM1hVY2h5SlhDTC15STlrM1hWMXFhQkpyVjhvYkhwZjJWWldVckdtOV9lWlZHYXpIUTNrQjBYNTlVS0Rob1U1dEpwSHhQOExfSkgwLWVnR3VB?oc=5",
+      "sourceName": "MEXC",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (MEXC); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-63deab66b69fea67ad3f",
       "projectId": "base",
       "project": "Base",
@@ -1593,6 +1593,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-b1246c47f6adf44a690f",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Japanese Tech Giants Sony and LINE Join Forces in Blockchain Deal - CoinDesk",
+      "status": "Unconfirmed",
+      "date": "2025-03-12",
+      "publishedAt": "2025-03-12T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRiWmlsS20wd3FoRWV2WWtFZ0t1UXFQMzNVNHkyNGhfLUc0MFkySmE4dUhzS293TFFZTGQwQVd3ZGRTSHZzcERrdGRGZ0xoR01CSm9zR3JyUkR1UUR0UXpYNjNRTXl4R0hWN3p3UWdjaEJtRDJsMXBqQVplTkFjaTl2aVpzZ0V6TG1hWnExYVJING94RUQ1ODRGZW9yYk81ZjMyT2NvNHRpdw?oc=5",
+      "sourceName": "CoinDesk",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (CoinDesk); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-0c61ee2749098f218fef",
       "projectId": "base",
       "project": "Base",
@@ -1666,6 +1681,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Digital Music News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-eb2e6dafae692c32686b",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Soneium Blockchain Surpasses $45 Million in TVL - games.gg",
+      "status": "Unconfirmed",
+      "date": "2025-02-26",
+      "publishedAt": "2025-02-26T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRFBMakNTMG1rejFWUkJOYWc2UWx3ci1nWDRKd2gtNEZOczhVdEJqNXVzU2VXNy15MDh5RFZDSzdsb3dCUFM4c0JNX1ZTR2dBQ3hiYmxyOEhVdw?oc=5",
+      "sourceName": "games.gg",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (games.gg); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1847f492ef95884c66f3",
