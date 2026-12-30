@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:05:17Z",
+  "updated_at": "2026-12-30T22:04:54Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -1143,21 +1143,6 @@
       "notes": "Secondary source (Bitget); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-1def45c7c167448c4c60",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Coinbase-incubated Base network 'beginning to explore' native token, creator Jesse Pollak says - The Block",
-      "status": "Unconfirmed",
-      "date": "2025-09-15",
-      "publishedAt": "2025-09-15T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWGRPdGdCemRWeG1CejdXQ1NSVUJNUVFtRTN5T1AwUUVGbU1yTzQ5dV9CV1RZUFM4NGVyYnZnYloxSnFBSzY5WHRDSUVWNFotczhxQmd5RXZyd1Q5Znc2SmFJRzR5N2dJTnpIanY1QTAtWV9CZG5hYnM4aEpMVTB4Z3E5Yl82eUswNUl4MzNuN1l6a2ZLTXdnYUpqMlVQUFJzbUFTT3MzWklfRDVvcVBJOU1RQk9rUEVrUlhfQjAwWXZUN3QzXzJJV1FOS1phaGlXZ2VfdHdmeXRHZG1UbFZyb2VkRQ?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-b6da4f33473e97fd05fb",
       "projectId": "base",
       "project": "Base",
@@ -1248,15 +1233,15 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-e0931dce610bd20adc3e",
+      "id": "auto-8bb730a423eb6c8b9cd2",
       "projectId": "ink",
       "project": "Ink",
-      "category": "News",
-      "title": "Zepz and Circle Join Forces to Reimagine Global Remittances with Stablecoin Technology - FF News",
+      "category": "Airdrop",
+      "title": "Kraken to Integrate $INK Token and Ink Layer-2 Protocols Into Core Products, INK Airdrop to Follow - FF News",
       "status": "Unconfirmed",
-      "date": "2025-07-27",
-      "publishedAt": "2025-07-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWGNySFEwYWVuRHZFcmt3TEItRGlMbUhBTUZEbVZDd0FrLVJLWXpSaWJ4RmxFQXZyWktPaEEtXzRsSC1rSFNwVkZST0NDaGVOUzg4NXdFbHBYWE5Ea21GTVdVNm9xX2c3RlE?oc=5",
+      "date": "2025-07-24",
+      "publishedAt": "2025-07-24T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZWJRbzdUSzRreTlFMzdTaWdFN3pSX3NqVlBMdXV1ZVZCNGtaOU1feUlNbXVtRWZyWkZDMTVMZGJJbXUzN0dPUzRCVG9LRWExRHd1eFFqXzZPQlU?oc=5",
       "sourceName": "FF News",
       "sourceType": "news-index",
       "automatic": true,
@@ -1501,21 +1486,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-12e5c4195fd0029c8afe",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Singapore Embraces USDC Payments in Online Store - ForkLog",
-      "status": "Unconfirmed",
-      "date": "2025-04-02",
-      "publishedAt": "2025-04-02T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1ptcllhbEsyWkRtTFpjbko2U1A2YlEzRFltM1p6aTkwcmppdHZIdnVlbHhKR0ZPM1dOZG9sbHFFWmRVdXdsUDdydTZHSTJlMWcxSHI5Q0VCMTdOV0VXeXQ1Z0RfSFU4RG5RNGc2aXNMNWVhUlpKQXk0SjJUZEdCUV9xUQ?oc=5",
-      "sourceName": "ForkLog",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (ForkLog); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-e5fe31c124a7d3dc63cb",
