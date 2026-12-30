@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:24:35Z",
+  "updated_at": "2026-12-30T16:05:17Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -723,6 +723,21 @@
       "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
+      "id": "auto-1643a7dc2e4dec2e1edc",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Nado Statistics: Markets, Trading Volume & Trust Score - Coingecko",
+      "status": "Unconfirmed",
+      "date": "2026-06-10",
+      "publishedAt": "2026-06-10T03:09:21Z",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GenhwMWNjYUphS2ZKbVhLMEpCSGJiekFxYVBUZTBOdzd2eXN4LUV4ZmczMWNTTkdSclZfUkxmRlU0T2xFb0tpZUJoTE9FWjFXLTZQM0hn?oc=5",
+      "sourceName": "Coingecko",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-7469873a965276cf139c",
       "projectId": "ink",
       "project": "Ink",
@@ -916,21 +931,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-5722be7507b78a7c1c3c",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
-      "status": "Unconfirmed",
-      "date": "2026-01-28",
-      "publishedAt": "2026-01-28T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
-      "sourceName": "The Block",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b7b1f679e527e13623d4",
