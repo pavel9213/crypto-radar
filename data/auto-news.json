@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:23:57Z",
+  "updated_at": "2027-01-01T12:48:39Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -121,6 +121,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-3d42b9dc3b4d41443f27",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Circle Expands in Brazil: VASP License Application and New São Paulo Office Announced - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T16:44:54Z",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2FJaE1keGMtVi1UTWtFSjhHc1pnOE0zQ2ZKMlVwLVNHaVZwbW8yUU9ELXoyZTVOZzlmMFhVel9SamFkZE9yeDhRTzJ0bVFZSEVxNmJ2cTFhbmpDR3RFT21yQ2puNFRZMnlFVkJxdFBQbHNORVBJZVFVVFNlYzVrY0RxYkdaczRzWktMZHpfdFFUOTlHTEdZdmtjV3JxQUhaOXE0?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -483,21 +498,6 @@
       "notes": "Secondary source (The Next Web); not an official confirmation. Verify with the project before acting."
     },
     {
-      "id": "auto-70192480a4d067ac58d1",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "Partnership",
-      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
-      "status": "Unconfirmed",
-      "date": "2026-09-29",
-      "publishedAt": "2026-09-29T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
-      "sourceName": "Crypto News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-32ce3c8c0d0b449020b9",
       "projectId": "base",
       "project": "Base",
@@ -721,21 +721,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-1643a7dc2e4dec2e1edc",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Nado Statistics: Markets, Trading Volume & Trust Score - Coingecko",
-      "status": "Unconfirmed",
-      "date": "2026-06-10",
-      "publishedAt": "2026-06-10T03:09:21Z",
-      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GenhwMWNjYUphS2ZKbVhLMEpCSGJiekFxYVBUZTBOdzd2eXN4LUV4ZmczMWNTTkdSclZfUkxmRlU0T2xFb0tpZUJoTE9FWjFXLTZQM0hn?oc=5",
-      "sourceName": "Coingecko",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Coingecko); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6dd9d72e893ae716affd",
