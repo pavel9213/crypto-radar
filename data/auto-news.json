@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:48:39Z",
+  "updated_at": "2027-01-01T22:15:06Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
+    {
+      "id": "auto-31ef3ce2e4dfd0a34096",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
+      "status": "Unconfirmed",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
+      "sourceName": "BeInCrypto",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
+    },
     {
       "id": "auto-3d52fd6acc7b5be9529f",
       "projectId": "base",
@@ -63,6 +78,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-92a467a5cdbce9da3df3",
+      "projectId": "ink",
+      "project": "Ink",
+      "category": "News",
+      "title": "Evernorth Holdings Surpasses 500 Million XRP in Treasury and Begins Active Management Strategy - FF News",
+      "status": "Unconfirmed",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:21:28Z",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkhUT3JycnU1RklBQjZxM281Yk5aMmFVNUlUZVRxeDAtUkpXbmNNVWJmSFJnWkM1MUVmMkh3MG5LbFFfN29fU29vb0pESDJSRUU5SXFJelBmRHVETUVaRnpJTjg3cHV0MUNKTXg5RjNIRDJKVlBDRFJXU3ZncHJrYnhIeFp4ckZBRVpKOFBDOVVpU2JhSmllUENZYzA4OVJkdUtKZjNDclEtNGNXVGtTQWhGOA?oc=5",
+      "sourceName": "FF News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-6bc03dc759171d23b9fc",
       "projectId": "base",
       "project": "Base",
@@ -93,21 +123,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-31ef3ce2e4dfd0a34096",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Sony's Blockchain Plans New Token and AI Royalties. Will It Recover? - BeInCrypto",
-      "status": "Unconfirmed",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T23:48:35Z",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EWWpvbEx0UEhXRzVoV1AxaXNRT2ZSeTBPU3dtUUp2NGZmWVJtb1hxU3M3NzhyaTAtYkF5clBlc21kNFVXNEl6bmxnTmkxNm4zbThFeFd0Znc2UXExUXpyczh1NEsxajJGUjBXSkZxNA?oc=5",
-      "sourceName": "BeInCrypto",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (BeInCrypto); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d4a4fc96c26076d28620",
       "projectId": "ink",
       "project": "Ink",
@@ -121,21 +136,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-3d42b9dc3b4d41443f27",
-      "projectId": "ink",
-      "project": "Ink",
-      "category": "News",
-      "title": "Circle Expands in Brazil: VASP License Application and New São Paulo Office Announced - FF News",
-      "status": "Unconfirmed",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T16:44:54Z",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2FJaE1keGMtVi1UTWtFSjhHc1pnOE0zQ2ZKMlVwLVNHaVZwbW8yUU9ELXoyZTVOZzlmMFhVel9SamFkZE9yeDhRTzJ0bVFZSEVxNmJ2cTFhbmpDR3RFT21yQ2puNFRZMnlFVkJxdFBQbHNORVBJZVFVVFNlYzVrY0RxYkdaczRzWktMZHpfdFFUOTlHTEdZdmtjV3JxQUhaOXE0?oc=5",
-      "sourceName": "FF News",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-b580d61194fbe6067d77",
@@ -153,21 +153,6 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
-      "id": "auto-f25cbd5809e82cce1019",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Fave launches fan IP licensing platform built on Soneium - Finbold",
-      "status": "Unconfirmed",
-      "date": "2026-12-08",
-      "publishedAt": "2026-12-08T15:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5",
-      "sourceName": "Finbold",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
-    },
-    {
       "id": "auto-d6d6acfc00b26dd16547",
       "projectId": "ink",
       "project": "Ink",
@@ -181,6 +166,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (FF News); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-f25cbd5809e82cce1019",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Fave launches fan IP licensing platform built on Soneium - Finbold",
+      "status": "Unconfirmed",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElUYWM0WHdWQ0szeHRvOXRUbE5WMEgwVmJ3amI5a2NMa0I2OV9NUnE2NTNwcGp5WVJPN0Q0UzZjZXNIQnVHUGdZSGNHb0swQ0wtU3ZBb0VHaVdTQXVSOUNHNUZ4eG9oeU9HZUtGMGRyV2xkcV9XVEhBSW1seHRuOUhiTQ?oc=5",
+      "sourceName": "Finbold",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Finbold); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-dbc13e26e40b9ac8f7b1",
@@ -496,6 +496,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (The Next Web); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-70192480a4d067ac58d1",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "Partnership",
+      "title": "Soneium and DayOneDream partner to tokenize K-pop IP - Crypto News",
+      "status": "Unconfirmed",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ0tzODAzandiTllXRkJGUW1RVWFqSVRIZFFkR0pjVUt1UUR4MTAzMWpCeWV4R0J5Rloxci1kMVlNVi1acW1yRHpRMGh6ZXJvMU1jQ1BOVkd0VXZlQ245dDBDaFpNb3FEeGM2aXczUUhNNngxU3VaOGtsWThYdw?oc=5",
+      "sourceName": "Crypto News",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Crypto News); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-32ce3c8c0d0b449020b9",
@@ -888,6 +903,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-5722be7507b78a7c1c3c",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
+      "status": "Unconfirmed",
+      "date": "2026-01-28",
+      "publishedAt": "2026-01-28T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-b7b1f679e527e13623d4",
       "projectId": "base",
       "project": "Base",
@@ -1021,6 +1051,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-66a61bbcdda193271a19",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Japan's Startale unveils super-app for Sony's Soneium blockchain ecosystem - The Block",
+      "status": "Unconfirmed",
+      "date": "2025-11-11",
+      "publishedAt": "2025-11-11T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZDWFVUM2JjLXlSTnItRWZjQ1A1LU9TRTFUQ1VwWnNBYlhEY2pXZDU4dm85QUp0WE1NaGlqdGhsOGJrd1FHOXNKWFJweFV4b1hQYVFIajZUZUlFTFF2X2VEVlRHelJqSWtPQUFZelJpV1VvNWtwU3pHYmpGN0hMdGtGR1ZvbVZFVnFNa3M5WWdkdjV1Umc?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-a64f061f726ad05931b7",
@@ -1501,21 +1546,6 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Animoca Brands); not an official confirmation. Verify with the project before acting."
-    },
-    {
-      "id": "auto-0175a89ad0f5b6eaf89d",
-      "projectId": "soneium",
-      "project": "Soneium",
-      "category": "News",
-      "title": "Soneium Partners with Animoca Brands to Bring Anime Fans to the Sony-backed Layer 2 - The Defiant",
-      "status": "Unconfirmed",
-      "date": "2025-03-27",
-      "publishedAt": "2025-03-27T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGZ1UlN2Z00yd1JzSnBUUW44ZHI4SkU4NXVYTjJrcDBkbGk2QkYzZlkxRHYtMWowRF9HaUFlOTFFYlJzT3R3Y19nSmxkZGk4d21telc5TzVWZ3gtTi1TV3NwNlowbDh0cG9KOVUyZHlYdl9aVjRmLThzWldHc2Z1MUUzR1dkNTFPNTJmYmIwdTl1QVdPWTI0cHNrYVlYSFVSR1VvTEJ1N3IyYVdLUnJwYnZ1RkxPQV93ZXd4aklfUTlSQQ?oc=5",
-      "sourceName": "The Defiant",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (The Defiant); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-69abb1ef0bbed2723cea",
