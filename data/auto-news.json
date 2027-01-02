@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:12:00Z",
+  "updated_at": "2027-01-02T15:19:22Z",
   "source_mode": "official feeds + secondary news index + X API",
   "events": [
     {
@@ -603,6 +603,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-a4b1ae28cdae1f1c3ec9",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Circle Renews Coinbase USDC Deal, Rules Out Quarterly Payouts - Blockchainreporter",
+      "status": "Unconfirmed",
+      "date": "2026-08-06",
+      "publishedAt": "2026-08-06T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnNiTHdpLUx4WC01eGY2M2VHQThDZkNfREkxcUhnQlc1SHVpOExhQ1E0NFJkNC1fNTQxaXp6NE1JaHd4VDU5Mi1BaWttbEpNbXFJTkpmd1ZoZHB5Ym02U0xicm5kaE5qcVBnZF9sdGt6OWNYdnB1Q2xVRHdYTXZySlQ4TldHMHFiN2FjcjBEcDRSNTl5LUVR?oc=5",
+      "sourceName": "Blockchainreporter",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Blockchainreporter); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-1d7eff35e7bcbdf33d5a",
       "projectId": "base",
       "project": "Base",
@@ -676,21 +691,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-29cfc5e301a9bc29ac75",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "Agentic AI & ‘crypto’: Chocolate & peanut butter, or nuts & gum? - CoinGeek",
-      "status": "Unconfirmed",
-      "date": "2026-06-16",
-      "publishedAt": "2026-06-16T07:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnVuY3NyZ2x5N1pYdXpWNVVoY0VUZUpXdjl2NTI0Qkx5Q0QzU2x4NFlFMmFzNXZUbkJ5VVY0NGJ4NUFSZ01RRGdOaW1TYnphYzJTanB5NjUzU2hfdE9aTUprVzh6RHBUb2lVTWI5cEVwYXdLUGtxeWlHUDJta1lPQw?oc=5",
-      "sourceName": "CoinGeek",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (CoinGeek); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-6dd9d72e893ae716affd",
@@ -858,6 +858,21 @@
       "notes": "Published by an official project source; check the linked announcement for exact details."
     },
     {
+      "id": "auto-5722be7507b78a7c1c3c",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Innovation Fund invests $13 million in Soneium co-developer Startale Group, kicking off its Series A fundraising - The Block",
+      "status": "Unconfirmed",
+      "date": "2026-01-28",
+      "publishedAt": "2026-01-28T08:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1pBeDVYZ1RxdHpkclc2ekRLZFVpQktmV1VuQ0F5Z3ZYd3d3YTI1bk90NldEay1nZXZOYU1aTzFiaVVSNVExM3pnVjZITHZTQjM2c2pPWC10VjR6bzRiMEszSzl3QkVtZ2FCdkhXUkM0OWF1TnAtVnBKVk80V25iTVdKQ2IzQ1UxNWY4RUFpT1BYTE9ud0Z2dG5ONFpwV0dhbkM0LTh1RU8tY2tjWUVoUHRVZnVfVFBkOEVLN3BmdUEwQ0NlVzF5VkRfQnhkTlk?oc=5",
+      "sourceName": "The Block",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (The Block); not an official confirmation. Verify with the project before acting."
+    },
+    {
       "id": "auto-b7b1f679e527e13623d4",
       "projectId": "base",
       "project": "Base",
@@ -976,21 +991,6 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
-    },
-    {
-      "id": "auto-fb47ad04fb332f08ad50",
-      "projectId": "base",
-      "project": "Base",
-      "category": "News",
-      "title": "JPMorgan Launches JPM Coin on Base for 24/7 Institutional Payments - FinanceFeeds",
-      "status": "Unconfirmed",
-      "date": "2025-11-12",
-      "publishedAt": "2025-11-12T08:00:00Z",
-      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcmg5djJaa3JXRFkxQkQ1NXNIV3l1eXpFdWstdXJYTTBvSk9MQld6SXZoa2lFbk9ORmhiM21EeXF4NldDdmJwUWRYeWxUcTRweUc5a0U2V3B2VnYyQTgxTzJHMk13dw?oc=5",
-      "sourceName": "FinanceFeeds",
-      "sourceType": "news-index",
-      "automatic": true,
-      "notes": "Secondary source (FinanceFeeds); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-66a61bbcdda193271a19",
@@ -1171,6 +1171,21 @@
       "sourceType": "official",
       "automatic": true,
       "notes": "Published by an official project source; check the linked announcement for exact details."
+    },
+    {
+      "id": "auto-79c3b05501583dcc9901",
+      "projectId": "base",
+      "project": "Base",
+      "category": "News",
+      "title": "Shiba Inu Burns 600 Million SHIB In Single Day: What Is Going On? - Yahoo Finance",
+      "status": "Unconfirmed",
+      "date": "2025-07-29",
+      "publishedAt": "2025-07-29T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3QWdRUmNjOWhfX1JvZTlUMGZYOUVIVzZHNzlEd2hHbFlLenAzUzlyV0FCdmh5akttNmlCSW5jSDg0Q1ptcDVjbnBLckdPYl9HUWpEY1FlLVBRcGNZNzlYWV9uTFB6U2lYc2lCanhMRkl0QUtkY3J2THp0ZDZJdw?oc=5",
+      "sourceName": "Yahoo Finance",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (Yahoo Finance); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-ab5a7a20e7749032d15e",
@@ -2011,6 +2026,21 @@
       "sourceType": "news-index",
       "automatic": true,
       "notes": "Secondary source (Technology Magazine); not an official confirmation. Verify with the project before acting."
+    },
+    {
+      "id": "auto-173aeb82fe738ffa035b",
+      "projectId": "soneium",
+      "project": "Soneium",
+      "category": "News",
+      "title": "Sony Announces Development of “Soneium” Blockchain - digit.fyi",
+      "status": "Unconfirmed",
+      "date": "2024-08-23",
+      "publishedAt": "2024-08-23T07:00:00Z",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EQ0l6SG1vSVVzYUNvZExlVVpONkxnZS0tX2FSNGhscFQyNVZfZDl2TGlHQ1k3VUc3M3FKcEpidlN2bnZrZ19FTXUybUlMcE5KRm5vYkhZc0Z4RTQyVFVBd20zNWxudnFzNHQxc1JxWUVOd2Q4Nmt1VFZJSQ?oc=5",
+      "sourceName": "digit.fyi",
+      "sourceType": "news-index",
+      "automatic": true,
+      "notes": "Secondary source (digit.fyi); not an official confirmation. Verify with the project before acting."
     },
     {
       "id": "auto-1476cf7ad96e91ceaed6",
